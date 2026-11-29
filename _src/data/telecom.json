@@ -1,6 +1,6 @@
 {
  "_help": "SIM and internet offers shown on sim-internet.html. Updated weekly by a scheduled Claude task that reads each company's official website. Every plan must come from the company's own site: name, price (number, as shown by the company), currency, data, calls, validity, kind (prepaid|postpaid|data|home|esim), url (the official page it was read from), note (e.g. 'incl. VAT'). checked_at: UTC time the company's site was last checked. Never estimate a price. affiliate_url: only a real referral link the Manager has received from that company's programme.",
- "updated_at": "2026-11-22T13:40:27Z",
+ "updated_at": "2026-11-29T00:19:55Z",
  "countries": {
   "sa": [
    {
@@ -15,7 +15,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-11-22T00:21:29Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
      "text": "baity fiber prepaid 6/12-month packages: 1-2 extra months free, free modem and installation",
      "url": "https://www.stc.com.sa/en/personal/homepackages/baity-fiber-packages.html"
@@ -102,7 +102,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-11-22T00:21:29Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
      "text": "Home Fiber Postpaid 400: SAR 207/month for the first 3 months for new subscribers (then SAR 345), until 11 Dec 2026",
      "url": "https://mobily.com.sa/web/en/personal/home/fiber-postpaid/fiber-postpaid-400"
@@ -177,11 +177,8 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-11-22T00:21:29Z",
-    "offer": {
-     "text": "Postpaid 250 discounted to SAR 225/month (was SAR 250)",
-     "url": "https://shop.sa.zain.com/en/mobile-plans/voice/postpaid-voice-plans/postpaid"
-    },
+    "checked_at": "2026-11-29T00:30:00Z",
+    "offer": null,
     "affiliate_url": null,
     "plans": [
      {
@@ -189,7 +186,7 @@
       "price": 49,
       "currency": "SAR",
       "data": "2GB + 2GB social",
-      "calls": "100+150 local minutes",
+      "calls": "250 local minutes",
       "validity": "4 weeks",
       "kind": "prepaid",
       "url": "https://shop.sa.zain.com/en/product/prepaid-voice-shabab-digital",
@@ -263,7 +260,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-11-22T00:21:29Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -334,7 +331,7 @@
      "postpaid",
      "data"
     ],
-    "checked_at": "2026-11-22T00:21:29Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -417,7 +414,7 @@
      "data",
      "esim"
     ],
-    "checked_at": "2026-11-22T00:21:29Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -519,10 +516,10 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-11-22T00:12:19Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
-     "text": "Prepaid SIM for AED 40 (was AED 55) with AED 40 credit included; up to 50% off for 6 months on selected Freedom postpaid plans",
-     "url": "https://www.eand.ae/en/c/mobile/plans/prepaid-plans.html"
+     "text": "Prepaid SIM for AED 40 (was AED 55) with AED 40 credit included; 25% off for 6 months on selected New Freedom postpaid plans plus 6 months free STARZPLAY",
+     "url": "https://www.eand.ae/eshop/mobile-plans/postpaid/plans/postpaid-plans?subCategory=cat1970015&category=cat1970020&lang=en"
     },
     "affiliate_url": null,
     "plans": [
@@ -585,7 +582,7 @@
       "name": "eLife Family",
       "price": 287,
       "currency": "AED",
-      "data": "Unlimited, 429 Mbps",
+      "data": "Unlimited, 423 Mbps",
       "calls": "",
       "validity": "monthly, 24-month commitment",
       "kind": "home",
@@ -606,9 +603,9 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-11-22T00:12:19Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
-     "text": "Up to 50% off Power Plans for 6 months; 50% off yearly Prepaid Flexi plans plus a free special number",
+     "text": "Up to 40% off selected Power Plans for 6 months; 50% off yearly Prepaid Flexi plans plus a free special number",
      "url": "https://shop.du.ae/en/personal/s-du-postpaid-plans"
     },
     "affiliate_url": null,
@@ -655,7 +652,7 @@
       "validity": "monthly, 12-month contract",
       "kind": "data",
       "url": "https://shop.du.ae/en/personal/s-du-datasim-plans",
-      "note": "+ VAT"
+      "note": "+ VAT; was AED 379; OSN+ for 12 months"
      },
      {
       "name": "du Home Starter",
@@ -693,7 +690,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-11-22T00:12:19Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
      "text": "Save 50% on 12-month mobile plans (30% on 6-month); free data upgrade when you buy online",
      "url": "https://www.virginmobile.ae/monthly-plans"
@@ -763,7 +760,7 @@
       "calls": "",
       "validity": "monthly, first 3 months; AED 250/mo after; no contract",
       "kind": "home",
-      "url": "https://virginmobile.ae/home-internet",
+      "url": "https://www.virginmobile.ae/home-internet/",
       "note": "Save 15% first 3 months; site shows 'View prices with 5% VAT' toggle (shown price excl. VAT)"
      }
     ]
@@ -781,7 +778,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-11-22T00:19:15Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
      "text": "Shahry+ exclusive online offer for new lines and prepaid-to-postpaid migrations: save up to QR40/month for the first 4 months (e.g. Shahry+ Go QR130 instead of QR140)",
      "url": "https://www.ooredoo.qa/web/en/postpaid-plans/shahry/"
@@ -867,7 +864,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-11-22T00:19:15Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
      "text": "Vodafone Home 1 Gbps fibre: buy online for QR 290/month (was QR 350)",
      "url": "https://www.vodafone.qa/en/services/home/gigahome"
@@ -875,15 +872,26 @@
     "affiliate_url": null,
     "plans": [
      {
+      "name": "Combo+ 40",
+      "price": 40,
+      "currency": "QAR",
+      "data": "4 GB + 3GB night data (10PM till 4AM)",
+      "calls": "150 local minutes + 50 bonus local minutes + 10 international minutes",
+      "validity": "28 days",
+      "kind": "prepaid",
+      "url": "https://www.vodafone.qa/en/recharge",
+      "note": "1 free pass of your choice (4 GB night data, 2 GB social media data or 200 local mins)"
+     },
+     {
       "name": "New Combo+",
       "price": 65,
       "currency": "QAR",
-      "data": "",
-      "calls": "",
-      "validity": "",
+      "data": "8 GB + 5GB night data (10PM till 4AM) + free 1GB social data, then endless internet @256kbps",
+      "calls": "240 local minutes + 100 bonus local minutes + 20 international minutes + bonus",
+      "validity": "28 days",
       "kind": "prepaid",
-      "url": "https://www.vodafone.qa/en/services/prepaid",
-      "note": "Now with 2 Free passes; T&Cs apply"
+      "url": "https://www.vodafone.qa/en/recharge",
+      "note": "Shown as Combo+ 65 (Best Seller) on the recharge page; 2 free passes of your choice (4 GB night data, 2 GB social media data or 200 local mins); extra 15% bonus only on web & app recharges; T&Cs apply"
      },
      {
       "name": "Postpaid 40GB data & Unlimited local minutes",
@@ -1017,7 +1025,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-11-22T00:12:20Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
      "text": "Limited-time offer: unlimited 5G Advanced home internet (5G Outdoor) from KD 12.5/month on 24-month commitment",
      "url": "https://www.ooredoo.com.kw/en/homeinternet-5g"
@@ -1103,7 +1111,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-11-22T00:12:20Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -1183,7 +1191,7 @@
     "kinds": [
      "prepaid"
     ],
-    "checked_at": "2026-11-22T13:40:27Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -1214,13 +1222,35 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-11-22T00:12:20Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
      "text": "Talk more add-on: pay OMR 3 and get OMR 9 in talk time",
      "url": "https://www.omantel.om/en/personal/mobile-prepaid"
     },
     "affiliate_url": null,
     "plans": [
+     {
+      "name": "Hayyak 3",
+      "price": 3,
+      "currency": "OMR",
+      "data": "2.5 GB",
+      "calls": "35 Flexi Min / Wi-Fi Calling",
+      "validity": "Weekly",
+      "kind": "prepaid",
+      "url": "https://www.omantel.om/en/personal/mobile-prepaid",
+      "note": "all plans 5% VAT inclusive; Flexi minutes for local calls and calls to Bangladesh, India, Pakistan"
+     },
+     {
+      "name": "Hayyak 5",
+      "price": 5,
+      "currency": "OMR",
+      "data": "3.5 GB + 1.5 GB (Social Pass)",
+      "calls": "50 Flexi Min / Wi-Fi Calling",
+      "validity": "4 Weeks",
+      "kind": "prepaid",
+      "url": "https://www.omantel.om/en/personal/mobile-prepaid",
+      "note": "all plans 5% VAT inclusive; data and minutes rollover"
+     },
      {
       "name": "National Calls (unlimited weekly)",
       "price": 3,
@@ -1244,17 +1274,6 @@
       "note": "prepaid data add-on; page states prices exclusive of VAT, 5% VAT added upon purchase"
      },
      {
-      "name": "Hayyak's mobile Internet 10 GB Night Data (Weekly Plan)",
-      "price": 2,
-      "currency": "OMR",
-      "data": "10 GB (Night Data, 9PM to 8AM)",
-      "calls": "",
-      "validity": "Weekly",
-      "kind": "data",
-      "url": "https://www.omantel.om/en/personal/mobile-prepaid/plan-new-hayyak/mobile-internet",
-      "note": "prepaid add-on; page states prices exclusive of VAT, 5% VAT added upon purchase"
-     },
-     {
       "name": "Data-only Baqati 100GB",
       "price": 25,
       "currency": "OMR",
@@ -1266,26 +1285,15 @@
       "note": "excl. 5% VAT; postpaid 5G data-only"
      },
      {
-      "name": "Data-only Baqati 200GB",
-      "price": 35,
+      "name": "100 Mbps Premium - 12 Months",
+      "price": 27,
       "currency": "OMR",
-      "data": "200 GB national data",
-      "calls": "",
-      "validity": "Monthly",
-      "kind": "data",
-      "url": "https://www.omantel.om/en/personal/mobile-postpaid/plan-baqati-data-only",
-      "note": "excl. 5% VAT; postpaid 5G data-only"
-     },
-     {
-      "name": "Data-only Baqati Unlimited",
-      "price": 45,
-      "currency": "OMR",
-      "data": "Unlimited national data",
-      "calls": "",
-      "validity": "Monthly",
-      "kind": "data",
-      "url": "https://www.omantel.om/en/personal/mobile-postpaid/plan-baqati-data-only",
-      "note": "excl. 5% VAT; postpaid 5G data-only"
+      "data": "Unlimited (100 Mbps down / 25 Mbps up)",
+      "calls": "500 free mins to Omantel fixed lines",
+      "validity": "Monthly, 12-month contract",
+      "kind": "home",
+      "url": "https://www.omantel.om/en/personal/home-services",
+      "note": "Baiti Fiber; excl. 5% VAT; installation charges OMR 15"
      }
     ]
    },
@@ -1300,7 +1308,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-11-22T00:12:20Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -1383,7 +1391,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-11-22T00:12:20Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -1464,9 +1472,9 @@
      "prepaid",
      "data"
     ],
-    "checked_at": "2026-11-22T00:12:20Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
-     "text": "5% bonus credit every time you recharge on the Friendi Mobile App",
+     "text": "5% bonus credit when you recharge online via the Friendi Mobile App or website",
      "url": "https://friendi.om/en/offers/"
     },
     "affiliate_url": null,
@@ -1548,7 +1556,7 @@
      "prepaid",
      "esim"
     ],
-    "checked_at": "2026-11-22T00:12:20Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
      "text": "15 OMR: unlimited GB + 50 mins for 2 weeks (limited time)",
      "url": "https://www.redbullmobile.om/en/plans"
@@ -1629,7 +1637,7 @@
     "id": "batelco",
     "name": "Batelco",
     "website": "https://www.batelco.com/",
-    "offers_url": "https://www.batelco.com/latest-batelco-offers/",
+    "offers_url": "https://www.batelco.com/offers-savings",
     "kinds": [
      "prepaid",
      "postpaid",
@@ -1637,7 +1645,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-11-22T00:12:20Z",
+    "checked_at": "2026-11-29T00:30:00Z",
     "offer": {
      "text": "Free Red Box Premium Wi-Fi with new Ultra Home fiber activations/upgrades of 300 Mbps+ (orders 1 Oct - 31 Dec 2026)",
      "url": "https://www.batelco.com/ultra-home/"
@@ -1656,37 +1664,37 @@
       "note": "VAT not stated; FUP applies"
      },
      {
-      "name": "BD2 Weekly Add-On",
-      "price": 2.5,
+      "name": "Prepaid BD 7.5",
+      "price": 7.5,
       "currency": "BHD",
-      "data": "2.5GB",
-      "calls": "Unlimited to Batelco + 125 min other networks",
-      "validity": "Weekly",
-      "kind": "prepaid",
-      "url": "https://batelco.com/bd2-weekly-add-on/",
-      "note": "VAT not stated"
-     },
-     {
-      "name": "Monthly Local Package",
-      "price": 7.8,
-      "currency": "BHD",
-      "data": "16GB + unlimited social media",
-      "calls": "Unlimited to Batelco + 500 local min; up to 30 intl min (GCC, Yemen, Jordan, UK, USA)",
+      "data": "10 GB",
+      "calls": "200 Minutes + 60 IDD Minutes",
       "validity": "30 days",
       "kind": "prepaid",
-      "url": "https://www.batelco.com/monthly-local-package/",
-      "note": "VAT not stated; FUP applies"
+      "url": "https://www.batelco.com/prepaid",
+      "note": "incl. VAT; data carryover on auto-renew; BD1 activation fee except via Batelco App/eShop; hotspot via BD2 add-on"
      },
      {
-      "name": "Postpaid World",
-      "price": 15,
+      "name": "Prepaid Unlimited Data Add-on (UV30)",
+      "price": 10,
       "currency": "BHD",
-      "data": "15GB local & roaming + unlimited local social media",
-      "calls": "Unlimited to Batelco + 150 other local & roaming",
-      "validity": "Monthly, 12-month contract",
+      "data": "30GB unlimited",
+      "calls": "",
+      "validity": "30 days",
+      "kind": "data",
+      "url": "https://www.batelco.com/prepaid",
+      "note": "incl. VAT; FUP: speed reduced to 512 kbps after threshold"
+     },
+     {
+      "name": "Basic International",
+      "price": 11,
+      "currency": "BHD",
+      "data": "30GB Limited",
+      "calls": "500 local minutes + up to 250 international minutes",
+      "validity": "Monthly (contracted)",
       "kind": "postpaid",
-      "url": "https://www.batelco.com/postpaid-world/",
-      "note": "incl. VAT"
+      "url": "https://www.batelco.com/postpaid",
+      "note": "incl. VAT; hotspot via BD2 add-on; BD5.5 new line activation (free registration via digital channels)"
      },
      {
       "name": "Ultra Home 200 Mbps",
@@ -1697,7 +1705,7 @@
       "validity": "Monthly, 24-month contract",
       "kind": "home",
       "url": "https://www.batelco.com/ultra-home/",
-      "note": "incl. VAT; BD11 one-off registration; 200/50 Mbps fiber, free router"
+      "note": "incl. VAT; price shown as \"starting from\" on page; BD11 one-off registration; 200/50 Mbps fiber, free router"
      },
      {
       "name": "Ultra Home 300 Mbps Unlimited",
@@ -1708,7 +1716,7 @@
       "validity": "Monthly, 24-month contract",
       "kind": "home",
       "url": "https://www.batelco.com/ultra-home/",
-      "note": "incl. VAT; BD11 one-off registration; 300/60 Mbps fiber, free router"
+      "note": "incl. VAT; price shown as \"starting from\" on page; BD11 one-off registration; 300/60 Mbps fiber, free router"
      }
     ]
    },
@@ -1723,10 +1731,35 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-11-22T00:12:20Z",
-    "offer": null,
+    "checked_at": "2026-11-29T00:30:00Z",
+    "offer": {
+     "text": "Double data on Wiyana postpaid plans (e.g. Wiyana Intl: 30GB + 30GB additional)",
+     "url": "https://www.bh.zain.com/instant-activation/mobile/postpaid/wiyana-plans"
+    },
     "affiliate_url": null,
     "plans": [
+     {
+      "name": "eeZee Int BD7.5",
+      "price": 7.5,
+      "currency": "BHD",
+      "data": "10GB",
+      "calls": "200 local min + 30 intl min",
+      "validity": "30 days (auto-renew)",
+      "kind": "prepaid",
+      "url": "https://www.bh.zain.com/instant-activation/mobile/prepaid/no-contract",
+      "note": "page states 10% VAT inclusive; hotspot via BD2 add-on (2GB)"
+     },
+     {
+      "name": "eeZee Int BD9.5",
+      "price": 9.5,
+      "currency": "BHD",
+      "data": "20GB",
+      "calls": "400 local min + 60 intl min",
+      "validity": "30 days (auto-renew)",
+      "kind": "prepaid",
+      "url": "https://www.bh.zain.com/instant-activation/mobile/prepaid/no-contract",
+      "note": "page states 10% VAT inclusive; 25% bonus data; hotspot via BD2 add-on (2GB)"
+     },
      {
       "name": "Wiyana Intl",
       "price": 11,
@@ -1758,7 +1791,7 @@
       "validity": "Monthly",
       "kind": "home",
       "url": "https://www.bh.zain.com/instant-activation/broadband/fiber/fiber-plans?utm_ref=broadband",
-      "note": "page states 10% VAT inclusive; 300/60 Mbps; connection BD11 with commitment / BD22 without"
+      "note": "page states 10% VAT inclusive; 300/60 Mbps; 3 mesh routers BD1.5; connection BD11 with commitment / BD22 without"
      },
      {
       "name": "Fiber Basic",
@@ -1784,8 +1817,11 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-11-22T00:12:20Z",
-    "offer": null,
+    "checked_at": "2026-11-29T00:30:00Z",
+    "offer": {
+     "text": "Fiber 19.15 plan includes BD100 cashback or a free/discounted device (24-month contract)",
+     "url": "https://shop.stc.com.bh/index.php?route=product%2Fhbbplans"
+    },
     "affiliate_url": null,
     "plans": [
      {
