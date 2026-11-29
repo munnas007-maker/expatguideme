@@ -1,8 +1,8 @@
 {
   "source": "currencyfreaks.com",
   "base": "USD",
-  "time_last_update_unix": 1795823940,
-  "time_last_update_utc": "Fri, 27 Nov 2026 23:59:00 +0000",
+  "time_last_update_unix": 1795910340,
+  "time_last_update_utc": "Sat, 28 Nov 2026 23:59:00 +0000",
   "rates": {
     "AED": 3.673,
     "AFN": 64.6926,
@@ -53,9 +53,9 @@
     "ZAR": 17.3725
   },
   "gold": {
-    "usd_per_troy_ounce": 3654.72,
-    "usd_per_gram_24k": 117.5019,
-    "updated_at": "2026-11-27T23:59:00Z",
+    "usd_per_troy_ounce": 3654.61,
+    "usd_per_gram_24k": 117.4984,
+    "updated_at": "2026-11-28T23:59:00Z",
     "source": "currencyfreaks.com"
   }
 }
