@@ -57,7 +57,7 @@
  "countries": {
   "sa": {
    "family": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "KSA Visa - Saudi visa platform (linked from Saudi embassy websites)",
@@ -111,6 +111,7 @@
        "If you are a skilled worker getting a new work visa, the family visas can be done at the same time as your work visa.",
        "Your family travels to Saudi Arabia on the entry visa.",
        "Register fingerprints and photo for each family member in Saudi Arabia.",
+       "Do the medical check for each family member at an approved medical centre.",
        "Log in to Absher. Go to Services > Passports > Family Members > Iqama Issuance.",
        "Choose each family member and pay the fees shown. Payment comes from your bank account through Absher."
       ],
@@ -118,6 +119,7 @@
       "validity": "Your family lives in Saudi Arabia on an Iqama linked to yours. You renew it on Absher. No official page we could open states the exact periods you can choose.",
       "after": [
        "Register fingerprints and photo for each family member.",
+       "Each family member must pass a medical check at an approved medical centre before the Iqama is issued. The family member must be inside Saudi Arabia.",
        "Issue an Iqama for each family member on Absher (Services > Passports > Family Members > Iqama Issuance).",
        "Clear all traffic fines first. Absher will not issue the Iqama if there are unpaid traffic fines.",
        "If a baby is born in Saudi Arabia, register the baby on Absher (Civil Affairs Services > Newborn Register) within 30 days of the hospital birth report.",
@@ -176,6 +178,7 @@
        "إذا كنت عاملاً ماهراً وتحصل على تأشيرة عمل جديدة، يمكن إصدار تأشيرات الأسرة في نفس وقت تأشيرة عملك.",
        "تسافر أسرتك إلى السعودية بتأشيرة الدخول.",
        "سجّل البصمات والصورة لكل فرد من الأسرة في السعودية.",
+       "أجرِ الفحص الطبي لكل فرد من العائلة في مركز طبي معتمد.",
        "ادخل إلى Absher. اذهب إلى: خدماتي > الجوازات > أفراد الأسرة > إصدار إقامة.",
        "اختر كل فرد من الأسرة وادفع الرسوم الظاهرة. يتم الدفع من حسابك البنكي عبر Absher."
       ],
@@ -183,6 +186,7 @@
       "validity": "تعيش أسرتك في السعودية بإقامة مرتبطة بإقامتك. تجددها عبر Absher. لم نجد صفحة رسمية تذكر المدد التي يمكنك اختيارها بالضبط.",
       "after": [
        "سجّل البصمات والصورة لكل فرد من الأسرة.",
+       "يجب أن يجتاز كل فرد من العائلة الفحص الطبي في مركز طبي معتمد قبل إصدار الإقامة. ويجب أن يكون فرد العائلة داخل السعودية.",
        "أصدر إقامة لكل فرد من الأسرة عبر Absher (خدماتي > الجوازات > أفراد الأسرة > إصدار إقامة).",
        "ادفع كل المخالفات المرورية أولاً. Absher لن يصدر الإقامة إذا كانت هناك مخالفات مرورية غير مدفوعة.",
        "إذا وُلد طفل في السعودية، سجّله في Absher (خدمات الأحوال المدنية > تسجيل المواليد) خلال 30 يوماً من تبليغ الولادة في المستشفى.",
@@ -241,6 +245,7 @@
        "अगर आप कुशल कर्मचारी हैं और नया वर्क वीज़ा ले रहे हैं, तो परिवार के वीज़ा भी आपके वर्क वीज़ा के साथ ही बन सकते हैं।",
        "आपका परिवार एंट्री वीज़ा पर सऊदी अरब आता है।",
        "सऊदी अरब में परिवार के हर सदस्य का फिंगरप्रिंट और फोटो दर्ज कराएँ।",
+       "परिवार के हर सदस्य का मेडिकल चेक किसी मान्यता प्राप्त (approved) मेडिकल सेंटर में कराएँ।",
        "Absher में लॉग इन करें। Services > Passports > Family Members > Iqama Issuance पर जाएँ।",
        "परिवार के हर सदस्य को चुनें और दिखाई गई फीस भरें। पैसा Absher के ज़रिए आपके बैंक खाते से कटता है।"
       ],
@@ -248,6 +253,7 @@
       "validity": "आपका परिवार सऊदी अरब में आपके Iqama से जुड़े Iqama पर रहता है। आप इसे Absher पर रिन्यू करते हैं। जो सरकारी पेज हम खोल पाए, उनमें यह नहीं लिखा कि आप ठीक-ठीक कितने समय की अवधि चुन सकते हैं।",
       "after": [
        "परिवार के हर सदस्य का फिंगरप्रिंट और फोटो दर्ज कराएँ।",
+       "Iqama बनने से पहले परिवार के हर सदस्य को approved मेडिकल सेंटर में मेडिकल चेक पास करना होगा। परिवार का सदस्य सऊदी अरब के अंदर होना चाहिए।",
        "Absher पर परिवार के हर सदस्य का Iqama बनवाएँ (Services > Passports > Family Members > Iqama Issuance)।",
        "पहले सारे ट्रैफिक जुर्माने भर दें। ट्रैफिक जुर्माना बाकी होने पर Absher Iqama नहीं बनाएगा।",
        "अगर सऊदी अरब में बच्चा पैदा हो, तो अस्पताल की जन्म रिपोर्ट के 30 दिन के अंदर Absher पर बच्चे का रजिस्ट्रेशन करें (Civil Affairs Services > Newborn Register)।",
@@ -306,6 +312,7 @@
        "നിങ്ങൾ പുതിയ വർക്ക് വിസ എടുക്കുന്ന സ്കിൽഡ് ജോലിക്കാരനാണെങ്കിൽ, നിങ്ങളുടെ വർക്ക് വിസയുടെ കൂടെ തന്നെ ഫാമിലി വിസയും ചെയ്യാം.",
        "നിങ്ങളുടെ കുടുംബം എൻട്രി വിസയിൽ സൗദിയിലേക്ക് യാത്ര ചെയ്യുന്നു.",
        "സൗദിയിൽ വെച്ച് ഓരോ കുടുംബാംഗത്തിന്റെയും വിരലടയാളവും ഫോട്ടോയും രജിസ്റ്റർ ചെയ്യുക.",
+       "ഓരോ കുടുംബാംഗത്തിന്റെയും മെഡിക്കൽ പരിശോധന അംഗീകൃത മെഡിക്കൽ സെന്ററിൽ നടത്തുക.",
        "Absher-ൽ ലോഗിൻ ചെയ്യുക. Services > Passports > Family Members > Iqama Issuance എന്നതിലേക്ക് പോകുക.",
        "ഓരോ കുടുംബാംഗത്തെയും തിരഞ്ഞെടുത്ത് കാണിക്കുന്ന ഫീസ് അടയ്ക്കുക. Absher വഴി നിങ്ങളുടെ ബാങ്ക് അക്കൗണ്ടിൽ നിന്നാണ് പണം പോകുന്നത്."
       ],
@@ -313,6 +320,7 @@
       "validity": "നിങ്ങളുടെ Iqama-യുമായി ബന്ധിപ്പിച്ച Iqama-യിലാണ് കുടുംബം സൗദിയിൽ താമസിക്കുന്നത്. Absher-ൽ അത് പുതുക്കാം. എത്ര കാലത്തേക്ക് തിരഞ്ഞെടുക്കാം എന്ന് ഞങ്ങൾ തുറന്നുനോക്കിയ ഒരു ഔദ്യോഗിക പേജിലും കൃത്യമായി പറയുന്നില്ല.",
       "after": [
        "ഓരോ കുടുംബാംഗത്തിന്റെയും വിരലടയാളവും ഫോട്ടോയും രജിസ്റ്റർ ചെയ്യുക.",
+       "Iqama നൽകുന്നതിന് മുമ്പ് ഓരോ കുടുംബാംഗവും അംഗീകൃത മെഡിക്കൽ സെന്ററിൽ മെഡിക്കൽ പരിശോധന പാസാകണം. കുടുംബാംഗം സൗദി അറേബ്യയ്ക്കുള്ളിൽ ആയിരിക്കണം.",
        "Absher-ൽ ഓരോ കുടുംബാംഗത്തിനും Iqama എടുക്കുക (Services > Passports > Family Members > Iqama Issuance).",
        "ആദ്യം എല്ലാ ട്രാഫിക് ഫൈനും അടച്ചുതീർക്കുക. അടയ്ക്കാത്ത ട്രാഫിക് ഫൈൻ ഉണ്ടെങ്കിൽ Absher Iqama തരില്ല.",
        "സൗദിയിൽ കുഞ്ഞ് ജനിച്ചാൽ, ആശുപത്രിയിലെ ജനന റിപ്പോർട്ട് കഴിഞ്ഞ് 30 ദിവസത്തിനുള്ളിൽ Absher-ൽ (Civil Affairs Services > Newborn Register) കുഞ്ഞിനെ രജിസ്റ്റർ ചെയ്യുക.",
@@ -371,6 +379,7 @@
        "तपाईं सीपयुक्त कामदार हो र नयाँ काम भिसा लिँदै हुनुहुन्छ भने, परिवारको भिसा पनि तपाईंको काम भिसासँगै बनाउन सकिन्छ।",
        "तपाईंको परिवार प्रवेश भिसामा साउदी अरब आउँछ।",
        "साउदी अरबमा परिवारका हरेक सदस्यको औंठाछाप र फोटो दर्ता गर्नुहोस्।",
+       "परिवारका हरेक सदस्यको मेडिकल जाँच मान्यता पाएको (approved) मेडिकल सेन्टरमा गराउनुहोस्।",
        "Absher मा लगइन गर्नुहोस्। Services > Passports > Family Members > Iqama Issuance मा जानुहोस्।",
        "परिवारका हरेक सदस्य छान्नुहोस् र देखाएको शुल्क तिर्नुहोस्। पैसा Absher मार्फत तपाईंको बैंक खाताबाट जान्छ।"
       ],
@@ -378,6 +387,7 @@
       "validity": "तपाईंको परिवार तपाईंको Iqama सँग जोडिएको Iqama मा साउदी अरबमा बस्छ। यसलाई Absher मा नवीकरण गर्नुहोस्। कति अवधि छान्न सकिन्छ भनेर कुनै सरकारी पेजमा भेटिएन।",
       "after": [
        "परिवारका हरेक सदस्यको औंठाछाप र फोटो दर्ता गर्नुहोस्।",
+       "Iqama बन्नुअघि परिवारका हरेक सदस्यले approved मेडिकल सेन्टरमा मेडिकल जाँच पास गर्नुपर्छ। परिवारको सदस्य साउदी अरबभित्र हुनुपर्छ।",
        "Absher मा हरेक सदस्यको Iqama बनाउनुहोस् (Services > Passports > Family Members > Iqama Issuance)।",
        "पहिले सबै ट्राफिक जरिवाना तिर्नुहोस्। ट्राफिक जरिवाना बाँकी भए Absher ले Iqama बनाउँदैन।",
        "साउदी अरबमा बच्चा जन्मियो भने, अस्पतालको जन्म रिपोर्टको 30 दिनभित्र Absher मा दर्ता गर्नुहोस् (Civil Affairs Services > Newborn Register)।",
@@ -436,6 +446,7 @@
        "اگر آپ ہنر مند کارکن ہیں اور نیا ورک ویزا لے رہے ہیں تو گھر والوں کے ویزے آپ کے ورک ویزا کے ساتھ ہی بن سکتے ہیں۔",
        "آپ کے گھر والے داخلے کے ویزا پر سعودی عرب آتے ہیں۔",
        "سعودی عرب میں گھر کے ہر فرد کے انگلیوں کے نشان اور تصویر رجسٹر کروائیں۔",
+       "خاندان کے ہر فرد کا میڈیکل چیک کسی منظور شدہ میڈیکل سینٹر میں کروائیں۔",
        "Absher میں لاگ ان کریں۔ Services > Passports > Family Members > Iqama Issuance پر جائیں۔",
        "گھر کا ہر فرد چنیں اور دکھائی گئی فیس ادا کریں۔ پیسے Absher کے ذریعے آپ کے بینک اکاؤنٹ سے کٹتے ہیں۔"
       ],
@@ -443,6 +454,7 @@
       "validity": "آپ کے گھر والے آپ کے Iqama سے جڑے Iqama پر سعودی عرب میں رہتے ہیں۔ آپ اسے Absher پر نیا (رینیو) کرتے ہیں۔ ہمیں کوئی سرکاری صفحہ نہیں ملا جو بتائے کہ آپ کتنی مدت چن سکتے ہیں۔",
       "after": [
        "گھر کے ہر فرد کے انگلیوں کے نشان اور تصویر رجسٹر کروائیں۔",
+       "Iqama جاری ہونے سے پہلے خاندان کے ہر فرد کو منظور شدہ میڈیکل سینٹر میں میڈیکل چیک پاس کرنا ہوگا۔ خاندان کا فرد سعودی عرب کے اندر ہونا چاہیے۔",
        "Absher پر گھر کے ہر فرد کا Iqama بنوائیں (Services > Passports > Family Members > Iqama Issuance)۔",
        "پہلے تمام ٹریفک جرمانے ادا کریں۔ ٹریفک جرمانہ باقی ہو تو Absher Iqama نہیں بنائے گا۔",
        "اگر بچہ سعودی عرب میں پیدا ہو تو ہسپتال کی پیدائش رپورٹ کے 30 دن کے اندر Absher پر بچے کو رجسٹر کروائیں (Civil Affairs Services > Newborn Register)۔",
@@ -501,6 +513,7 @@
        "আপনি যদি দক্ষ কর্মী হন এবং নতুন ওয়ার্ক ভিসা নেন, তাহলে আপনার ওয়ার্ক ভিসার সাথে একই সময়ে পরিবারের ভিসাও করা যায়।",
        "আপনার পরিবার এন্ট্রি ভিসা নিয়ে সৌদি আরবে আসে।",
        "সৌদি আরবে পরিবারের প্রত্যেক সদস্যের আঙুলের ছাপ আর ছবি দিন।",
+       "পরিবারের প্রত্যেক সদস্যের মেডিকেল চেক একটি অনুমোদিত (approved) মেডিকেল সেন্টারে করান।",
        "Absher-এ লগইন করুন। Services > Passports > Family Members > Iqama Issuance-এ যান।",
        "প্রত্যেক সদস্যকে বেছে নিন আর যে ফি দেখায় তা দিন। টাকা Absher দিয়ে আপনার ব্যাংক অ্যাকাউন্ট থেকে কাটে।"
       ],
@@ -508,6 +521,7 @@
       "validity": "আপনার পরিবার আপনার Iqama-র সাথে যুক্ত Iqama নিয়ে সৌদি আরবে থাকে। আপনি Absher-এ এটা নবায়ন করেন। আমরা যে সরকারি পেজ খুলতে পেরেছি, তাতে কত মেয়াদ বেছে নেওয়া যায় তা ঠিকভাবে লেখা নেই।",
       "after": [
        "পরিবারের প্রত্যেক সদস্যের আঙুলের ছাপ আর ছবি দিন।",
+       "Iqama দেওয়ার আগে পরিবারের প্রত্যেক সদস্যকে অনুমোদিত মেডিকেল সেন্টারে মেডিকেল চেক পাস করতে হবে। পরিবারের সদস্যকে সৌদি আরবের ভিতরে থাকতে হবে।",
        "Absher-এ প্রত্যেক সদস্যের Iqama বের করুন (Services > Passports > Family Members > Iqama Issuance)।",
        "আগে সব ট্রাফিক জরিমানা পরিশোধ করুন। ট্রাফিক জরিমানা বাকি থাকলে Absher Iqama দেবে না।",
        "সৌদি আরবে বাচ্চা জন্ম নিলে, হাসপাতালের জন্ম রিপোর্টের 30 দিনের মধ্যে Absher-এ বাচ্চার নাম নিবন্ধন করুন (Civil Affairs Services > Newborn Register)।",
@@ -566,6 +580,7 @@
        "Kung skilled worker ka at kukuha ng bagong work visa, puwedeng isabay ang family visas sa work visa mo.",
        "Bibiyahe ang pamilya mo papuntang Saudi Arabia gamit ang entry visa.",
        "I-register ang fingerprints at photo ng bawat miyembro ng pamilya sa Saudi Arabia.",
+       "Ipa-medical check ang bawat miyembro ng pamilya sa isang aprobadong medical centre.",
        "Mag-log in sa Absher. Pumunta sa Services > Passports > Family Members > Iqama Issuance.",
        "Piliin ang bawat miyembro ng pamilya at bayaran ang fees na nakalagay. Kukunin ang bayad sa bank account mo sa Absher."
       ],
@@ -573,6 +588,7 @@
       "validity": "Titira ang pamilya mo sa Saudi Arabia gamit ang Iqama na naka-link sa Iqama mo. Ire-renew mo ito sa Absher. Wala kaming nabuksang official page na nagsasabi kung anong eksaktong period ang puwede mong piliin.",
       "after": [
        "I-register ang fingerprints at photo ng bawat miyembro ng pamilya.",
+       "Bawat miyembro ng pamilya ay dapat pumasa sa medical check sa aprobadong medical centre bago ilabas ang Iqama. Dapat nasa loob ng Saudi Arabia ang miyembro ng pamilya.",
        "Mag-issue ng Iqama para sa bawat miyembro ng pamilya sa Absher (Services > Passports > Family Members > Iqama Issuance).",
        "Bayaran muna lahat ng traffic fines. Hindi mag-iissue ng Iqama ang Absher kung may hindi pa bayad na traffic fines.",
        "Kung manganak sa Saudi Arabia, i-register ang baby sa Absher (Civil Affairs Services > Newborn Register) sa loob ng 30 araw mula sa birth report ng ospital.",
@@ -606,7 +622,7 @@
     }
    },
    "visit": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "Ministry of Foreign Affairs - Family Visit Request",
@@ -1151,7 +1167,7 @@
   },
   "ae": {
    "family": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "ICP Smart Services (all emirates except Dubai)",
@@ -2191,7 +2207,7 @@
     }
    },
    "visit": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "ICP Smart Services (all emirates except Dubai)",
@@ -3154,7 +3170,7 @@
   },
   "qa": {
    "family": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "Metrash2 app (Ministry of Interior)",
@@ -3172,9 +3188,16 @@
     "sources": [
      "https://www.qna.org.qa/en/News-Area/News/2023-12/03/0044-moi-announces-revised-regulations-for-family-visit,-residence-visas",
      "https://portal.moi.gov.qa/wps/wcm/connect/wcmlib-internet-en/sa-departmentcommittee/generaladministrationofnationalitybordersandexpatriateaffairs/visas/47",
-     "https://portal.moi.gov.qa/wps/portal/MOIInternet/services/inquiries/metrash"
+     "https://portal.moi.gov.qa/wps/portal/MOIInternet/services/inquiries/metrash",
+     "https://hukoomi.gov.qa/en/categories/citizenship-and-residency/renew-residence-permit-for-expatriates"
     ],
-    "fees": [],
+    "fees": [
+     {
+      "item": "Family residence permit renewal (wife, children or other family member), per year",
+      "amount": 500,
+      "currency": "QAR"
+     }
+    ],
     "text": {
      "en": {
       "summary": "A resident worker in Qatar can bring a spouse and children to live with them on a family residence permit. Your salary and job must meet the Ministry of Interior rules, and you apply through the Metrash2 app or the MOI website.",
@@ -3207,7 +3230,7 @@
        "After the medical check-up, fingerprints are taken and the residence permit (QID) is completed."
       ],
       "processing": "",
-      "validity": "No official page we could read states how long the family residence permit is valid. Check the expiry date on each QID.",
+      "validity": "A residence permit can be renewed for 1 to 3 years at a time. Check the expiry date on each QID.",
       "after": [
        "Do the medical check-up within 30 days of entering Qatar on a residence visa.",
        "Give fingerprints after the medical check-up.",
@@ -3216,6 +3239,8 @@
       ],
       "extend": [
        "Renew an expired residence permit within 90 days.",
+       "You can renew up to 3 months before the permit expires.",
+       "Renewal fee for a wife, children or other family member: QAR 500 per year. You get a 20% discount if you renew for 3 years.",
        "Late renewal fine: QAR 10 per day, up to a maximum of QAR 6,000.",
        "You can renew through the Metrash2 app or the MOI website."
       ],
@@ -3263,7 +3288,7 @@
        "بعد الفحص الطبي، تؤخذ البصمات ويتم إكمال الإقامة (QID)."
       ],
       "processing": "",
-      "validity": "لم نجد صفحة رسمية تذكر مدة صلاحية الإقامة العائلية. تحقق من تاريخ الانتهاء على كل بطاقة QID.",
+      "validity": "يمكن تجديد الإقامة لمدة من سنة إلى 3 سنوات في كل مرة. تحقق من تاريخ الانتهاء على بطاقة كل فرد (QID).",
       "after": [
        "أجرِ الفحص الطبي خلال 30 يوماً من دخول قطر بتأشيرة إقامة.",
        "قدّم البصمات بعد الفحص الطبي.",
@@ -3272,6 +3297,8 @@
       ],
       "extend": [
        "جدّد الإقامة المنتهية خلال 90 يوماً.",
+       "يمكنك التجديد قبل انتهاء الإقامة بمدة تصل إلى 3 أشهر.",
+       "رسوم تجديد إقامة الزوجة أو الأبناء أو أي فرد من العائلة: 500 QAR في السنة. تحصل على خصم 20% إذا جددت لمدة 3 سنوات.",
        "غرامة التأخر في التجديد: QAR 10 عن كل يوم، بحد أقصى QAR 6,000.",
        "يمكنك التجديد عبر تطبيق Metrash2 أو موقع وزارة الداخلية."
       ],
@@ -3286,7 +3313,9 @@
        "لم نجد رسوماً رسمية للإقامة العائلية في صفحة استطعنا قراءتها. ادفع فقط الرسوم الظاهرة في Metrash2 أو في بوابة وزارة الداخلية.",
        "للتواصل مع وزارة الداخلية: 2351378، 2351475، 2351345، البريد الإلكتروني aimmig@moi.gov.qa."
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Family residence permit renewal (wife, children or other family member), per year": "تجديد إقامة العائلة (الزوجة أو الأبناء أو فرد آخر)، لكل سنة"
+      }
      },
      "hi": {
       "summary": "Qatar में रहने वाला कर्मचारी अपनी पत्नी या पति और बच्चों को फैमिली रेज़िडेंस परमिट पर साथ रख सकता है। आपकी सैलरी और नौकरी गृह मंत्रालय (Ministry of Interior) के नियमों के अनुसार होनी चाहिए। आप Metrash2 ऐप या MOI वेबसाइट से अप्लाई करते हैं।",
@@ -3319,7 +3348,7 @@
        "मेडिकल जाँच के बाद फिंगरप्रिंट लिए जाते हैं और रेज़िडेंस परमिट (QID) पूरा होता है।"
       ],
       "processing": "",
-      "validity": "जो सरकारी पेज हम पढ़ पाए, उनमें यह नहीं लिखा कि फैमिली रेज़िडेंस परमिट कितने समय के लिए वैध है। हर QID पर खत्म होने की तारीख देखें।",
+      "validity": "रेज़िडेंस परमिट एक बार में 1 से 3 साल के लिए रिन्यू हो सकता है। हर QID पर खत्म होने की तारीख देखें।",
       "after": [
        "रेज़िडेंस वीज़ा पर Qatar आने के 30 दिन के अंदर मेडिकल जाँच कराएँ।",
        "मेडिकल जाँच के बाद फिंगरप्रिंट दें।",
@@ -3328,6 +3357,8 @@
       ],
       "extend": [
        "खत्म हुए रेज़िडेंस परमिट को 90 दिन के अंदर रिन्यू करें।",
+       "परमिट खत्म होने से 3 महीने पहले तक आप रिन्यू कर सकते हैं।",
+       "पत्नी, बच्चों या परिवार के दूसरे सदस्य की रिन्यू फीस: QAR 500 हर साल। 3 साल के लिए रिन्यू करने पर 20% छूट मिलती है।",
        "देर से रिन्यू करने का जुर्माना: हर दिन QAR 10, ज़्यादा से ज़्यादा QAR 6,000।",
        "आप Metrash2 ऐप या MOI वेबसाइट से रिन्यू कर सकते हैं।"
       ],
@@ -3342,7 +3373,9 @@
        "जो पेज हम पढ़ पाए, उनमें फैमिली रेज़िडेंस की कोई सरकारी फीस नहीं मिली। सिर्फ वही फीस भरें जो Metrash2 या MOI पोर्टल पर दिखे।",
        "MOI संपर्क: 2351378, 2351475, 2351345, ईमेल aimmig@moi.gov.qa।"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Family residence permit renewal (wife, children or other family member), per year": "परिवार की रेज़िडेंस परमिट रिन्यू (पत्नी, बच्चे या परिवार का दूसरा सदस्य), हर साल"
+      }
      },
      "ml": {
       "summary": "ഖത്തറിൽ താമസിച്ച് ജോലി ചെയ്യുന്ന ആൾക്ക് ഭാര്യ അല്ലെങ്കിൽ ഭർത്താവ്, മക്കൾ എന്നിവരെ ഫാമിലി റസിഡൻസ് പെർമിറ്റിൽ കൂടെ താമസിപ്പിക്കാൻ കൊണ്ടുവരാം. നിങ്ങളുടെ ശമ്പളവും ജോലിയും ആഭ്യന്തര മന്ത്രാലയത്തിന്റെ (MOI) നിയമങ്ങൾക്ക് ഒത്തതായിരിക്കണം. Metrash2 ആപ്പ് വഴിയോ MOI വെബ്സൈറ്റ് വഴിയോ അപേക്ഷിക്കാം.",
@@ -3375,7 +3408,7 @@
        "മെഡിക്കൽ ചെക്കപ്പിന് ശേഷം വിരലടയാളം എടുക്കും, റസിഡൻസ് പെർമിറ്റ് (QID) പൂർത്തിയാകും."
       ],
       "processing": "",
-      "validity": "ഫാമിലി റസിഡൻസ് പെർമിറ്റിന് എത്ര കാലം കാലാവധി ഉണ്ട് എന്ന് ഞങ്ങൾ വായിച്ച ഒരു ഔദ്യോഗിക പേജിലും പറയുന്നില്ല. ഓരോ QID-യിലെയും എക്സ്പയറി തീയതി നോക്കുക.",
+      "validity": "റെസിഡൻസ് പെർമിറ്റ് ഒരു തവണ 1 മുതൽ 3 വർഷം വരെ പുതുക്കാം. ഓരോ QID-യിലെയും കാലാവധി തീരുന്ന തീയതി നോക്കുക.",
       "after": [
        "റസിഡൻസ് വിസയിൽ ഖത്തറിൽ എത്തി 30 ദിവസത്തിനുള്ളിൽ മെഡിക്കൽ ചെക്കപ്പ് ചെയ്യുക.",
        "മെഡിക്കൽ ചെക്കപ്പിന് ശേഷം വിരലടയാളം കൊടുക്കുക.",
@@ -3384,6 +3417,8 @@
       ],
       "extend": [
        "കാലാവധി കഴിഞ്ഞ റസിഡൻസ് പെർമിറ്റ് 90 ദിവസത്തിനുള്ളിൽ പുതുക്കുക.",
+       "പെർമിറ്റ് തീരുന്നതിന് 3 മാസം മുമ്പ് മുതൽ പുതുക്കാം.",
+       "ഭാര്യ, മക്കൾ അല്ലെങ്കിൽ മറ്റ് കുടുംബാംഗം — പുതുക്കൽ ഫീസ്: വർഷത്തിന് QAR 500. 3 വർഷത്തേക്ക് പുതുക്കിയാൽ 20% ഇളവ് കിട്ടും.",
        "വൈകി പുതുക്കിയാൽ ഫൈൻ: ദിവസം QAR 10, പരമാവധി QAR 6,000 വരെ.",
        "Metrash2 ആപ്പ് വഴിയോ MOI വെബ്സൈറ്റ് വഴിയോ പുതുക്കാം."
       ],
@@ -3398,7 +3433,9 @@
        "ഫാമിലി റസിഡൻസിന്റെ ഔദ്യോഗിക ഫീസ് ഞങ്ങൾ വായിച്ച ഒരു പേജിലും കണ്ടില്ല. Metrash2-ലോ MOI പോർട്ടലിലോ കാണിക്കുന്ന ഫീസ് മാത്രം അടയ്ക്കുക.",
        "MOI കോൺടാക്റ്റ്: 2351378, 2351475, 2351345, ഇമെയിൽ aimmig@moi.gov.qa."
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Family residence permit renewal (wife, children or other family member), per year": "കുടുംബ റെസിഡൻസ് പെർമിറ്റ് പുതുക്കൽ (ഭാര്യ, മക്കൾ അല്ലെങ്കിൽ മറ്റ് കുടുംബാംഗം), വർഷത്തിന്"
+      }
      },
      "ne": {
       "summary": "कतारमा बस्ने कामदारले श्रीमती वा श्रीमान् र छोराछोरीलाई परिवार residence permit मा आफूसँग बस्न ल्याउन सक्छ। तपाईंको तलब र काम गृह मन्त्रालय (Ministry of Interior) को नियमअनुसार हुनुपर्छ, र आवेदन Metrash2 app वा MOI वेबसाइटबाट दिनुहुन्छ।",
@@ -3431,7 +3468,7 @@
        "स्वास्थ्य जाँचपछि औंठाछाप लिइन्छ र residence permit (QID) पूरा हुन्छ।"
       ],
       "processing": "",
-      "validity": "परिवार residence permit कति समय मान्य हुन्छ भनेर पढ्न सकेको कुनै सरकारी पेजमा लेखिएको छैन। हरेक QID मा म्याद सकिने मिति हेर्नुहोस्।",
+      "validity": "रेसिडेन्स परमिट एक पटकमा 1 देखि 3 वर्षसम्मका लागि नवीकरण गर्न सकिन्छ। हरेक QID मा म्याद सकिने मिति हेर्नुहोस्।",
       "after": [
        "residence भिसामा कतार आएको 30 दिनभित्र स्वास्थ्य जाँच गराउनुहोस्।",
        "स्वास्थ्य जाँचपछि औंठाछाप दिनुहोस्।",
@@ -3440,6 +3477,8 @@
       ],
       "extend": [
        "म्याद सकिएको residence permit 90 दिनभित्र नवीकरण गर्नुहोस्।",
+       "परमिटको म्याद सकिनुभन्दा 3 महिना अगाडिदेखि नवीकरण गर्न सक्नुहुन्छ।",
+       "श्रीमती, छोराछोरी वा परिवारका अरू सदस्यको नवीकरण शुल्क: वर्षको QAR 500। 3 वर्षका लागि नवीकरण गरे 20% छुट पाइन्छ।",
        "ढिलो नवीकरणको जरिवाना: दिनको QAR 10, बढीमा QAR 6,000 सम्म।",
        "Metrash2 app वा MOI वेबसाइटबाट नवीकरण गर्न सकिन्छ।"
       ],
@@ -3454,7 +3493,9 @@
        "परिवार residence को सरकारी शुल्क पढ्न सकेको कुनै पेजमा भेटिएन। Metrash2 वा MOI पोर्टलमा देखाएको शुल्क मात्र तिर्नुहोस्।",
        "MOI सम्पर्क: 2351378, 2351475, 2351345, इमेल aimmig@moi.gov.qa।"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Family residence permit renewal (wife, children or other family member), per year": "परिवारको रेसिडेन्स परमिट नवीकरण (श्रीमती, छोराछोरी वा अरू सदस्य), प्रति वर्ष"
+      }
      },
      "ur": {
       "summary": "قطر میں رہنے والا کارکن اپنی بیوی یا شوہر اور بچوں کو فیملی رہائشی پرمٹ پر اپنے پاس رکھ سکتا ہے۔ آپ کی تنخواہ اور نوکری وزارتِ داخلہ (Ministry of Interior) کی شرطوں پر پوری ہونی چاہیے، اور آپ Metrash2 ایپ یا MOI ویب سائٹ سے اپلائی کرتے ہیں۔",
@@ -3487,7 +3528,7 @@
        "میڈیکل چیک اپ کے بعد انگلیوں کے نشان لیے جاتے ہیں اور رہائشی پرمٹ (QID) مکمل ہوتا ہے۔"
       ],
       "processing": "",
-      "validity": "ہمیں کوئی سرکاری صفحہ نہیں ملا جو بتائے کہ فیملی رہائشی پرمٹ کتنی مدت کے لیے درست ہے۔ ہر QID پر ختم ہونے کی تاریخ دیکھیں۔",
+      "validity": "ریزیڈنس پرمٹ ایک وقت میں 1 سے 3 سال کے لیے رینیو ہو سکتا ہے۔ ہر QID پر ختم ہونے کی تاریخ دیکھیں۔",
       "after": [
        "رہائشی ویزا پر قطر آنے کے 30 دن کے اندر میڈیکل چیک اپ کروائیں۔",
        "میڈیکل چیک اپ کے بعد انگلیوں کے نشان دیں۔",
@@ -3496,6 +3537,8 @@
       ],
       "extend": [
        "ختم ہوا رہائشی پرمٹ 90 دن کے اندر رینیو کریں۔",
+       "پرمٹ ختم ہونے سے 3 مہینے پہلے تک آپ رینیو کر سکتے ہیں۔",
+       "بیوی، بچوں یا خاندان کے کسی اور فرد کی رینیول فیس: QAR 500 سالانہ۔ 3 سال کے لیے رینیو کریں تو 20% رعایت ملتی ہے۔",
        "دیر سے رینیو کرنے کا جرمانہ: ہر دن QAR 10، زیادہ سے زیادہ QAR 6,000۔",
        "آپ Metrash2 ایپ یا MOI ویب سائٹ سے رینیو کر سکتے ہیں۔"
       ],
@@ -3510,7 +3553,9 @@
        "جو صفحے ہم پڑھ سکے ان پر فیملی رہائش کی کوئی سرکاری فیس نہیں ملی۔ صرف وہی فیس دیں جو Metrash2 یا MOI پورٹل پر دکھائی جائے۔",
        "MOI سے رابطہ: 2351378، 2351475، 2351345، ای میل aimmig@moi.gov.qa۔"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Family residence permit renewal (wife, children or other family member), per year": "فیملی ریزیڈنس پرمٹ رینیول (بیوی، بچے یا خاندان کا کوئی اور فرد)، سالانہ"
+      }
      },
      "bn": {
       "summary": "কাতারে থাকা একজন কর্মী ফ্যামিলি রেসিডেন্স পারমিটে স্ত্রী বা স্বামী আর সন্তানদের নিজের কাছে এনে রাখতে পারেন। আপনার বেতন আর চাকরি স্বরাষ্ট্র মন্ত্রণালয়ের (Ministry of Interior) নিয়ম মানতে হবে। Metrash2 অ্যাপ বা MOI ওয়েবসাইটে আবেদন করতে হয়।",
@@ -3543,7 +3588,7 @@
        "মেডিকেল চেক-আপের পর আঙুলের ছাপ নেওয়া হয় আর রেসিডেন্স পারমিট (QID) শেষ হয়।"
       ],
       "processing": "",
-      "validity": "আমরা যে সরকারি পেজ পড়তে পেরেছি, তাতে ফ্যামিলি রেসিডেন্স পারমিটের মেয়াদ কত তা লেখা নেই। প্রত্যেক QID-তে মেয়াদ শেষের তারিখ দেখে নিন।",
+      "validity": "রেসিডেন্স পারমিট একবারে 1 থেকে 3 বছরের জন্য নবায়ন করা যায়। প্রতিটি QID-তে মেয়াদ শেষের তারিখ দেখুন।",
       "after": [
        "রেসিডেন্স ভিসায় কাতারে ঢোকার 30 দিনের মধ্যে মেডিকেল চেক-আপ করান।",
        "মেডিকেল চেক-আপের পর আঙুলের ছাপ দিন।",
@@ -3552,6 +3597,8 @@
       ],
       "extend": [
        "মেয়াদ শেষ হওয়া রেসিডেন্স পারমিট 90 দিনের মধ্যে নবায়ন করুন।",
+       "পারমিটের মেয়াদ শেষ হওয়ার 3 মাস আগে থেকেই নবায়ন করতে পারবেন।",
+       "স্ত্রী, সন্তান বা পরিবারের অন্য সদস্যের নবায়ন ফি: বছরে QAR 500। 3 বছরের জন্য নবায়ন করলে 20% ছাড় পাবেন।",
        "দেরিতে নবায়নের জরিমানা: প্রতিদিন QAR 10, সর্বোচ্চ QAR 6,000।",
        "Metrash2 অ্যাপ বা MOI ওয়েবসাইটে নবায়ন করা যায়।"
       ],
@@ -3566,7 +3613,9 @@
        "আমরা যে পেজ পড়তে পেরেছি, তাতে ফ্যামিলি রেসিডেন্সের কোনো সরকারি ফি পাওয়া যায়নি। শুধু Metrash2 বা MOI পোর্টালে দেখানো ফি দিন।",
        "MOI যোগাযোগ: 2351378, 2351475, 2351345, ইমেইল aimmig@moi.gov.qa।"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Family residence permit renewal (wife, children or other family member), per year": "পরিবারের রেসিডেন্স পারমিট নবায়ন (স্ত্রী, সন্তান বা পরিবারের অন্য সদস্য), প্রতি বছর"
+      }
      },
      "tl": {
       "summary": "Ang worker na resident sa Qatar ay puwedeng magdala ng asawa at mga anak para tumira kasama niya gamit ang family residence permit. Dapat pasok ang sahod at trabaho mo sa rules ng Ministry of Interior, at mag-a-apply ka sa Metrash2 app o sa MOI website.",
@@ -3599,7 +3648,7 @@
        "Pagkatapos ng medical check-up, kukunan ng fingerprints at matatapos ang residence permit (QID)."
       ],
       "processing": "",
-      "validity": "Walang official page na nabasa namin na nagsasabi kung gaano katagal valid ang family residence permit. I-check ang expiry date sa bawat QID.",
+      "validity": "Puwedeng i-renew ang residence permit nang 1 hanggang 3 taon bawat beses. Tingnan ang expiry date sa bawat QID.",
       "after": [
        "Mag-medical check-up sa loob ng 30 araw mula pagpasok sa Qatar gamit ang residence visa.",
        "Magbigay ng fingerprints pagkatapos ng medical check-up.",
@@ -3608,6 +3657,8 @@
       ],
       "extend": [
        "I-renew ang expired na residence permit sa loob ng 90 araw.",
+       "Puwede kang mag-renew hanggang 3 buwan bago mag-expire ang permit.",
+       "Renewal fee para sa asawa, mga anak o ibang miyembro ng pamilya: QAR 500 bawat taon. May 20% discount kung 3 taon ang renewal.",
        "Multa sa late renewal: QAR 10 kada araw, hanggang maximum na QAR 6,000.",
        "Puwede kang mag-renew sa Metrash2 app o sa MOI website."
       ],
@@ -3622,12 +3673,14 @@
        "Wala kaming nakitang official fee para sa family residence sa page na nabasa namin. Bayaran lang ang fee na nakalagay sa Metrash2 o sa MOI portal.",
        "MOI contact: 2351378, 2351475, 2351345, email aimmig@moi.gov.qa."
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Family residence permit renewal (wife, children or other family member), per year": "Renewal ng family residence permit (asawa, anak o ibang miyembro ng pamilya), bawat taon"
+      }
      }
     }
    },
    "visit": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "Metrash2 app (Ministry of Interior)",
@@ -3641,9 +3694,16 @@
     "sources": [
      "https://www.qna.org.qa/en/News-Area/News/2023-12/03/0044-moi-announces-revised-regulations-for-family-visit,-residence-visas",
      "https://portal.moi.gov.qa/wps/wcm/connect/wcmlib-internet-en/sa-departmentcommittee/generaladministrationofnationalitybordersandexpatriateaffairs/visas/47",
-     "https://www.qna.org.qa/en/News-Area/News/2023-01/28/0027-moph-announces-applying-health-insurance-system-on-qatar's-visitors-starting-february"
+     "https://www.qna.org.qa/en/News-Area/News/2023-01/28/0027-moph-announces-applying-health-insurance-system-on-qatar's-visitors-starting-february",
+     "https://hukoomi.gov.qa/en/categories/citizenship-and-residency/extend-visa"
     ],
-    "fees": [],
+    "fees": [
+     {
+      "item": "Visit visa extension, per month",
+      "amount": 200,
+      "currency": "QAR"
+     }
+    ],
     "text": {
      "en": {
       "summary": "A resident in Qatar can invite family members to visit on a family visit visa. The visa gives one month of stay, and you apply through the Metrash2 app or the MOI website.",
@@ -3682,6 +3742,7 @@
       ],
       "extend": [
        "To stay longer, the visitor must do a medical check-up before the visa ends, then apply for an extension.",
+       "Extension fee: QAR 200 per month. A family visit extension needs a medical check and fingerprints.",
        "Each extension needs health insurance again. The basic visitor policy is QAR 50 for 30 days (paid to the insurance company).",
        "Overstay fine: QAR 200 per day after the visa ends, up to a maximum of QAR 12,000.",
        "No official page we could read states the maximum number of extensions."
@@ -3737,6 +3798,7 @@
       ],
       "extend": [
        "للبقاء مدة أطول، يجب أن يجري الزائر فحصاً طبياً قبل انتهاء التأشيرة، ثم يقدم طلب التمديد.",
+       "رسوم التمديد: 200 QAR لكل شهر. تمديد الزيارة العائلية يحتاج إلى فحص طبي وبصمات.",
        "كل تمديد يحتاج تأميناً صحياً من جديد. وثيقة التأمين الأساسية للزائر QAR 50 لمدة 30 يوماً (تُدفع لشركة التأمين).",
        "غرامة التأخر: QAR 200 عن كل يوم بعد انتهاء التأشيرة، بحد أقصى QAR 12,000.",
        "لم نجد صفحة رسمية تذكر الحد الأقصى لعدد التمديدات."
@@ -3753,7 +3815,9 @@
        "لم نجد رسوم تأشيرة رسمية في صفحة استطعنا قراءتها. ادفع فقط الرسوم الظاهرة في Metrash2 أو في بوابة وزارة الداخلية.",
        "للتواصل مع وزارة الداخلية: 2351378، 2351475، 2351345، البريد الإلكتروني aimmig@moi.gov.qa."
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Visit visa extension, per month": "تمديد تأشيرة الزيارة، لكل شهر"
+      }
      },
      "hi": {
       "summary": "Qatar में रहने वाला व्यक्ति परिवार के सदस्यों को फैमिली विज़िट वीज़ा पर मिलने बुला सकता है। इस वीज़ा पर एक महीना रुक सकते हैं। आप Metrash2 ऐप या MOI वेबसाइट से अप्लाई करते हैं।",
@@ -3792,6 +3856,7 @@
       ],
       "extend": [
        "ज़्यादा रुकने के लिए विज़िटर को वीज़ा खत्म होने से पहले मेडिकल जाँच करानी होगी, फिर बढ़ाने के लिए अप्लाई करना होगा।",
+       "एक्सटेंशन फीस: QAR 200 हर महीने। फैमिली विज़िट एक्सटेंशन के लिए मेडिकल चेक और फिंगरप्रिंट ज़रूरी हैं।",
        "हर बार बढ़ाने पर फिर से हेल्थ इंश्योरेंस चाहिए। विज़िटर की बेसिक पॉलिसी 30 दिन के लिए QAR 50 है (इंश्योरेंस कंपनी को दी जाती है)।",
        "ज़्यादा रुकने (overstay) का जुर्माना: वीज़ा खत्म होने के बाद हर दिन QAR 200, ज़्यादा से ज़्यादा QAR 12,000।",
        "जो सरकारी पेज हम पढ़ पाए, उनमें यह नहीं लिखा कि ज़्यादा से ज़्यादा कितनी बार बढ़ा सकते हैं।"
@@ -3808,7 +3873,9 @@
        "जो पेज हम पढ़ पाए, उनमें वीज़ा की कोई सरकारी फीस नहीं मिली। सिर्फ वही फीस भरें जो Metrash2 या MOI पोर्टल पर दिखे।",
        "MOI संपर्क: 2351378, 2351475, 2351345, ईमेल aimmig@moi.gov.qa।"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Visit visa extension, per month": "विज़िट वीज़ा एक्सटेंशन, हर महीने"
+      }
      },
      "ml": {
       "summary": "ഖത്തറിൽ താമസിക്കുന്ന ആൾക്ക് കുടുംബാംഗങ്ങളെ ഫാമിലി വിസിറ്റ് വിസയിൽ സന്ദർശനത്തിന് ക്ഷണിക്കാം. ഈ വിസയിൽ ഒരു മാസം താമസിക്കാം. Metrash2 ആപ്പ് വഴിയോ MOI വെബ്സൈറ്റ് വഴിയോ അപേക്ഷിക്കാം.",
@@ -3847,6 +3914,7 @@
       ],
       "extend": [
        "കൂടുതൽ കാലം താമസിക്കാൻ, വിസ തീരുന്നതിന് മുമ്പ് സന്ദർശകൻ മെഡിക്കൽ ചെക്കപ്പ് ചെയ്യണം, അതിന് ശേഷം നീട്ടാൻ അപേക്ഷിക്കണം.",
+       "നീട്ടൽ ഫീസ്: മാസത്തിന് QAR 200. ഫാമിലി വിസിറ്റ് നീട്ടാൻ മെഡിക്കൽ പരിശോധനയും വിരലടയാളവും വേണം.",
        "ഓരോ തവണ നീട്ടുമ്പോഴും വീണ്ടും ഹെൽത്ത് ഇൻഷുറൻസ് വേണം. സന്ദർശകനുള്ള ബേസിക് പോളിസി 30 ദിവസത്തിന് QAR 50 ആണ് (ഇൻഷുറൻസ് കമ്പനിക്കാണ് അടയ്ക്കേണ്ടത്).",
        "ഓവർസ്റ്റേ ഫൈൻ: വിസ തീർന്ന ശേഷം ദിവസം QAR 200, പരമാവധി QAR 12,000 വരെ.",
        "എത്ര തവണ വരെ നീട്ടാം എന്ന് ഞങ്ങൾ വായിച്ച ഒരു ഔദ്യോഗിക പേജിലും പറയുന്നില്ല."
@@ -3863,7 +3931,9 @@
        "ഔദ്യോഗിക വിസ ഫീസ് ഞങ്ങൾ വായിച്ച ഒരു പേജിലും കണ്ടില്ല. Metrash2-ലോ MOI പോർട്ടലിലോ കാണിക്കുന്ന ഫീസ് മാത്രം അടയ്ക്കുക.",
        "MOI കോൺടാക്റ്റ്: 2351378, 2351475, 2351345, ഇമെയിൽ aimmig@moi.gov.qa."
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Visit visa extension, per month": "വിസിറ്റ് വിസ നീട്ടൽ, മാസത്തിന്"
+      }
      },
      "ne": {
       "summary": "कतारमा बस्ने व्यक्तिले परिवारका सदस्यलाई परिवार भेट (family visit) भिसामा भेट्न बोलाउन सक्छ। यो भिसाले एक महिना बस्न दिन्छ, र आवेदन Metrash2 app वा MOI वेबसाइटबाट दिनुहुन्छ।",
@@ -3902,6 +3972,7 @@
       ],
       "extend": [
        "धेरै बस्न, आगन्तुकले भिसा सकिनुअघि स्वास्थ्य जाँच गराउनुपर्छ, अनि म्याद थप्ने आवेदन दिनुपर्छ।",
+       "म्याद थप शुल्क: महिनाको QAR 200। फ्यामिली भिजिट थप गर्न मेडिकल जाँच र औँठाछाप चाहिन्छ।",
        "हरेक म्याद थपमा फेरि स्वास्थ्य बीमा चाहिन्छ। आगन्तुकको आधारभूत बीमा 30 दिनको QAR 50 हो (बीमा कम्पनीलाई तिर्ने)।",
        "बढी बसेको (overstay) जरिवाना: भिसा सकिएपछि दिनको QAR 200, बढीमा QAR 12,000 सम्म।",
        "बढीमा कतिपटक म्याद थप्न सकिन्छ भनेर पढ्न सकेको कुनै सरकारी पेजमा लेखिएको छैन।"
@@ -3918,7 +3989,9 @@
        "भिसाको सरकारी शुल्क पढ्न सकेको कुनै पेजमा भेटिएन। Metrash2 वा MOI पोर्टलमा देखाएको शुल्क मात्र तिर्नुहोस्।",
        "MOI सम्पर्क: 2351378, 2351475, 2351345, इमेल aimmig@moi.gov.qa।"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Visit visa extension, per month": "भिजिट भिसा म्याद थप, प्रति महिना"
+      }
      },
      "ur": {
       "summary": "قطر میں رہنے والا اپنے گھر والوں کو فیملی وزٹ ویزا پر ملنے بلا سکتا ہے۔ اس ویزا پر ایک مہینہ رہ سکتے ہیں، اور آپ Metrash2 ایپ یا MOI ویب سائٹ سے اپلائی کرتے ہیں۔",
@@ -3957,6 +4030,7 @@
       ],
       "extend": [
        "زیادہ رکنے کے لیے مہمان ویزا ختم ہونے سے پہلے میڈیکل چیک اپ کروائے، پھر توسیع کے لیے اپلائی کرے۔",
+       "توسیع کی فیس: QAR 200 ماہانہ۔ فیملی وزٹ کی توسیع کے لیے میڈیکل چیک اور فنگر پرنٹس ضروری ہیں۔",
        "ہر توسیع کے لیے دوبارہ ہیلتھ انشورنس چاہیے۔ مہمان کی بنیادی پالیسی 30 دن کے لیے QAR 50 ہے (انشورنس کمپنی کو دی جاتی ہے)۔",
        "زیادہ رکنے کا جرمانہ: ویزا ختم ہونے کے بعد ہر دن QAR 200، زیادہ سے زیادہ QAR 12,000۔",
        "ہمیں کوئی سرکاری صفحہ نہیں ملا جو بتائے کہ زیادہ سے زیادہ کتنی بار توسیع ہو سکتی ہے۔"
@@ -3973,7 +4047,9 @@
        "جو صفحے ہم پڑھ سکے ان پر ویزا کی کوئی سرکاری فیس نہیں ملی۔ صرف وہی فیس دیں جو Metrash2 یا MOI پورٹل پر دکھائی جائے۔",
        "MOI سے رابطہ: 2351378، 2351475، 2351345، ای میل aimmig@moi.gov.qa۔"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Visit visa extension, per month": "وزٹ ویزا توسیع، ماہانہ"
+      }
      },
      "bn": {
       "summary": "কাতারে থাকা একজন বাসিন্দা ফ্যামিলি ভিজিট ভিসায় পরিবারের সদস্যদের বেড়াতে আনতে পারেন। এই ভিসায় এক মাস থাকা যায়। Metrash2 অ্যাপ বা MOI ওয়েবসাইটে আবেদন করতে হয়।",
@@ -4012,6 +4088,7 @@
       ],
       "extend": [
        "বেশি দিন থাকতে চাইলে ভিসা শেষ হওয়ার আগে অতিথিকে মেডিকেল চেক-আপ করাতে হবে, তারপর মেয়াদ বাড়ানোর আবেদন করতে হবে।",
+       "মেয়াদ বাড়ানোর ফি: প্রতি মাসে QAR 200। ফ্যামিলি ভিজিট বাড়াতে মেডিকেল চেক ও আঙুলের ছাপ লাগবে।",
        "প্রতিবার মেয়াদ বাড়াতে আবার হেলথ ইনস্যুরেন্স লাগে। সাধারণ অতিথি পলিসি 30 দিনের জন্য QAR 50 (বীমা কোম্পানিকে দিতে হয়)।",
        "বেশি দিন থাকার জরিমানা: ভিসা শেষ হওয়ার পর প্রতিদিন QAR 200, সর্বোচ্চ QAR 12,000।",
        "আমরা যে সরকারি পেজ পড়তে পেরেছি, তাতে সর্বোচ্চ কতবার মেয়াদ বাড়ানো যায় তা লেখা নেই।"
@@ -4028,7 +4105,9 @@
        "আমরা যে পেজ পড়তে পেরেছি, তাতে কোনো সরকারি ভিসা ফি পাওয়া যায়নি। শুধু Metrash2 বা MOI পোর্টালে দেখানো ফি দিন।",
        "MOI যোগাযোগ: 2351378, 2351475, 2351345, ইমেইল aimmig@moi.gov.qa।"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Visit visa extension, per month": "ভিজিট ভিসা মেয়াদ বৃদ্ধি, প্রতি মাসে"
+      }
      },
      "tl": {
       "summary": "Ang resident sa Qatar ay puwedeng mag-imbita ng mga miyembro ng pamilya para bumisita gamit ang family visit visa. Isang buwang stay ang binibigay ng visa, at mag-a-apply ka sa Metrash2 app o sa MOI website.",
@@ -4067,6 +4146,7 @@
       ],
       "extend": [
        "Para mag-stay nang mas matagal, dapat mag-medical check-up ang bisita bago mag-expire ang visa, tapos mag-apply ng extension.",
+       "Extension fee: QAR 200 bawat buwan. Kailangan ng medical check at fingerprints para sa extension ng family visit.",
        "Kailangan ulit ng health insurance sa bawat extension. Ang basic visitor policy ay QAR 50 para sa 30 araw (binabayaran sa insurance company).",
        "Overstay fine: QAR 200 kada araw pagkatapos mag-expire ang visa, hanggang maximum na QAR 12,000.",
        "Walang official page na nabasa namin na nagsasabi ng maximum na bilang ng extensions."
@@ -4083,14 +4163,16 @@
        "Wala kaming nakitang official visa fee sa page na nabasa namin. Bayaran lang ang fee na nakalagay sa Metrash2 o sa MOI portal.",
        "MOI contact: 2351378, 2351475, 2351345, email aimmig@moi.gov.qa."
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Visit visa extension, per month": "Extension ng visit visa, bawat buwan"
+      }
      }
     }
    }
   },
   "kw": {
    "family": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "Ministry of Interior - General Department of Residency Affairs",
@@ -4118,7 +4200,8 @@
      "https://www.moi.gov.kw/main/News/Index/111597",
      "https://e.gov.kw/sites/kgoenglish/Pages/Services/MOI/EntryJoinHisFamily.aspx",
      "https://e.gov.kw/sites/kgoenglish/Pages/Services/MOI/FamilyJoiningResidenceArticle22.aspx",
-     "https://e.gov.kw/sites/kgoenglish/Pages/Services/PACI/RenewCivilIDNK.aspx"
+     "https://e.gov.kw/sites/kgoenglish/Pages/Services/PACI/RenewCivilIDNK.aspx",
+     "https://www.moi.gov.kw/main/eservices/residence/procedures/37"
     ],
     "fees": [
      {
@@ -4869,7 +4952,7 @@
     }
    },
    "visit": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "Ministry of Interior - Kuwait Visa platform",
@@ -5338,7 +5421,7 @@
   },
   "om": {
    "family": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "ROP eVisa portal",
@@ -5351,6 +5434,18 @@
      {
       "name": "Royal Oman Police - Online Visa Application Service",
       "url": "https://www.rop.gov.om/OnlineServices/eVisa/en/"
+     },
+     {
+      "name": "Oman e-government (gov.om): Get Joining Relatives Visa",
+      "url": "https://gov.om/en/w/get-joining-relatives-visa"
+     },
+     {
+      "name": "Oman e-government (gov.om): Renew Joining Relatives Visa",
+      "url": "https://gov.om/en/w/renew-joining-relatives-visa"
+     },
+     {
+      "name": "Oman e-government (gov.om): Get Family Visa",
+      "url": "https://gov.om/en/w/get-family-visa"
      }
     ],
     "sources": [
@@ -5358,16 +5453,45 @@
      "https://evisa.rop.gov.om/",
      "https://evisa.rop.gov.om/eVisaSponsoredUnsponsored/help/en/Apply%20for%20Sponsored%20Visa%20v6/Apply_for_Sponsored_Visa_v6/ApplyforSponsoredVisav6.htm",
      "https://evisa.rop.gov.om/en/reach-us",
-     "https://evisa.rop.gov.om/en/types-of-visa"
+     "https://evisa.rop.gov.om/en/types-of-visa",
+     "https://gov.om/en/w/get-joining-relatives-visa",
+     "https://gov.om/en/w/renew-joining-relatives-visa",
+     "https://gov.om/en/w/get-family-visa",
+     "https://gov.om/en/w/renew-family-visa",
+     "https://evisa.rop.gov.om/en/types-of-visa?p_p_id=ViewVisaTypes_WAR_viewvisawizardportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_count=1&_ViewVisaTypes_WAR_viewvisawizardportlet_myaction=viewVisaType&visaType=1",
+     "https://www.rop.gov.om/onlineservices/ExitPenaltyPayment/en/",
+     "https://evisa.rop.gov.om/Evisa-home-theme/faq_pages/faq_en.html"
     ],
-    "fees": [],
+    "fees": [
+     {
+      "item": "Relative Joining Visa (wife, husband, children under 21)",
+      "amount": 30,
+      "currency": "OMR"
+     },
+     {
+      "item": "Renewal of Relative Joining Visa",
+      "amount": 30,
+      "currency": "OMR"
+     },
+     {
+      "item": "Family Joining Visa (parents, brothers, sisters), if approved",
+      "amount": 30,
+      "currency": "OMR"
+     },
+     {
+      "item": "Renewal of Family Joining Visa",
+      "amount": 30,
+      "currency": "OMR"
+     }
+    ],
     "text": {
      "en": {
-      "summary": "The Family Joining Visa lets a person who lives in Oman bring family members to live with them. The sponsor applies and pays online on the Royal Oman Police (ROP) eVisa website.",
+      "summary": "A worker who lives in Oman can bring a wife or husband and children under 21 to live with them. On the ROP eVisa website this is the \"Relative Joining Visa\", and the sponsor applies and pays online.",
       "checklist": [
        "Your valid Oman Civil Number (resident card)",
        "Your eVisa sponsor account login",
        "Family member's passport (new passport, not an extended one)",
+       "Proof that the person is your wife, husband or child",
        "Clear photo of the family member (.jpeg, .jpg or .png)",
        "Other documents the eVisa system asks for (each file 512 KB or smaller)",
        "A bank card for online payment"
@@ -5375,11 +5499,16 @@
       "who": [
        "The sponsor must live in Oman. Only residents of Oman can register as sponsors on ROP eVisa.",
        "The sponsor needs a valid Civil Number.",
-       "Children: ROP accepts family joining applications only for children under 21 years old.",
-       "Minimum salary, job rules and sponsoring parents or other relatives: no official page we could read states these. Check with ROP before you apply."
+       "Who can come: your wife or husband, and your children under 21 years old.",
+       "Your own residence in Oman must be valid.",
+       "Parents, brothers, sisters and other relatives: ROP can give a separate \"Family Joining Visa\" only if it agrees. Your employer must request it and be responsible for the person.",
+       "Minimum salary: no current official page we could read gives one. Check with ROP before you apply."
       ],
       "documents": [
        "A copy of the family member's passport.",
+       "Proof of relationship: a document that shows the person is your wife, husband or child.",
+       "A copy of your own passport and your resident card.",
+       "A letter from your employer saying it is responsible for the family member's visa while they stay in Oman.",
        "A passport with an extended validity is not accepted. Use a new passport.",
        "Other documents asked for in the online form. The eVisa system shows the list for your visa type.",
        "Photo files must be .jpeg, .jpg or .png.",
@@ -5392,7 +5521,7 @@
        "Go to evisa.rop.gov.om and log in with \"PRO / Sponsor login\".",
        "Click \"Apply for Sponsored Visa\".",
        "Choose the sponsor. In the pop-up, choose \"New visa (applicant has no current visa)\". Click \"Next\".",
-       "Choose the Visa Type and Subtype for family joining (or use the Wizard). Click \"Next\", then \"OK\".",
+       "Choose the Visa Type \"Relative Joining Visa\" for a wife, husband or children (or use the Wizard). Click \"Next\", then \"OK\".",
        "Fill in the travel document (passport) details and applicant details. Fields with * are required. Non-Arab passports: write everything in English. Click \"Next\".",
        "Fill in the additional details the form asks for. Click \"Next\".",
        "Upload each required document with \"Browse\". Click \"Next\".",
@@ -5413,7 +5542,8 @@
        "Residence visas can be renewed online on ROP eVisa (\"Renewal of residence visa\").",
        "The person must be inside Oman to apply for renewal.",
        "You pay the fee, plus any penalty, online. Online payment for renewal is not refundable.",
-       "Overstay fine amounts: no official page we could read states them. The eVisa system shows any fines before you pay."
+       "Renewal fee: OMR 30. The passport must be valid for at least 6 months, and the family head's residence must be valid.",
+       "A fine is charged if someone stays more than 30 days after the residence visa ends. A fine is also charged if a baby born in Oman does not get a visa within 180 days of birth. Fine amounts: no current official page we could read states them. The eVisa system shows any fines before you pay."
       ],
       "mistakes": [
        "Using a passport with an extended validity. It is not accepted.",
@@ -5431,11 +5561,12 @@
       "fee_items": {}
      },
      "ar": {
-      "summary": "تأشيرة الالتحاق بعائل تسمح للمقيم في عُمان بإحضار أفراد أسرته ليعيشوا معه. يقدم الكفيل الطلب ويدفع عبر الإنترنت في موقع التأشيرة الإلكترونية لشرطة عُمان السلطانية (ROP eVisa).",
+      "summary": "يمكن للعامل المقيم في عُمان أن يستقدم زوجته أو زوجها وأبناءه تحت 21 سنة للعيش معه. اسمها في موقع ROP eVisa \"تأشيرة التحاق بعائل\"، ويقدّم الكفيل الطلب ويدفع إلكترونياً.",
       "checklist": [
        "رقمك المدني العُماني ساري (بطاقة المقيم)",
        "بيانات دخول حساب الكفيل في eVisa",
        "جواز سفر فرد الأسرة (جواز جديد، ليس جوازاً مُمدداً)",
+       "إثبات أن الشخص زوجتك أو زوجك أو ابنك",
        "صورة واضحة لفرد الأسرة (.jpeg أو .jpg أو .png)",
        "وثائق أخرى يطلبها نظام eVisa (كل ملف 512 KB أو أقل)",
        "بطاقة بنكية للدفع عبر الإنترنت"
@@ -5443,11 +5574,16 @@
       "who": [
        "يجب أن يعيش الكفيل في عُمان. فقط المقيمون في عُمان يمكنهم التسجيل ككفلاء في ROP eVisa.",
        "يحتاج الكفيل رقماً مدنياً سارياً.",
-       "الأبناء: تقبل شرطة عُمان السلطانية طلبات الالتحاق بعائل فقط للأبناء تحت 21 سنة.",
-       "الحد الأدنى للراتب، وشروط المهنة، وكفالة الوالدين أو الأقارب الآخرين: لم نجد صفحة رسمية تذكرها. تحقق من شرطة عُمان السلطانية (ROP) قبل التقديم."
+       "من يمكنه القدوم: زوجتك أو زوجك، وأبناؤك تحت 21 سنة.",
+       "يجب أن تكون إقامتك أنت في عُمان سارية.",
+       "الوالدان والإخوة والأخوات والأقارب الآخرون: يمكن لشرطة عُمان السلطانية منح \"تأشيرة التحاق بأسرة\" منفصلة فقط إذا وافقت. يجب أن يقدّم صاحب العمل الطلب ويكون مسؤولاً عن الشخص.",
+       "الحد الأدنى للراتب: لم نجد صفحة رسمية حالية تذكره. تحقق من شرطة عُمان السلطانية قبل التقديم."
       ],
       "documents": [
        "نسخة من جواز سفر فرد الأسرة.",
+       "إثبات صلة القرابة: مستند يبيّن أن الشخص زوجتك أو زوجك أو ابنك.",
+       "نسخة من جواز سفرك وبطاقة إقامتك.",
+       "رسالة من صاحب العمل يتعهد فيها بمسؤوليته عن تأشيرة فرد العائلة طوال إقامته في عُمان.",
        "الجواز المُمددة صلاحيته غير مقبول. استخدم جوازاً جديداً.",
        "وثائق أخرى يطلبها النموذج الإلكتروني. نظام eVisa يعرض القائمة حسب نوع تأشيرتك.",
        "ملفات الصور يجب أن تكون .jpeg أو .jpg أو .png.",
@@ -5460,7 +5596,7 @@
        "اذهب إلى evisa.rop.gov.om وسجّل الدخول عبر «PRO / Sponsor login».",
        "اضغط «Apply for Sponsored Visa» (طلب تأشيرة بكفالة).",
        "اختر الكفيل. في النافذة المنبثقة، اختر «New visa (applicant has no current visa)» (تأشيرة جديدة، ليس لدى مقدم الطلب تأشيرة حالية). اضغط «Next».",
-       "اختر نوع التأشيرة (Visa Type) والنوع الفرعي (Subtype) للالتحاق بعائل (أو استخدم Wizard). اضغط «Next»، ثم «OK».",
+       "اختر نوع التأشيرة \"Relative Joining Visa\" (التحاق بعائل) للزوجة أو الزوج أو الأبناء (أو استخدم المساعد Wizard). اضغط \"Next\" ثم \"OK\".",
        "املأ بيانات وثيقة السفر (الجواز) وبيانات مقدم الطلب. الحقول التي عليها * مطلوبة. الجوازات غير العربية: اكتب كل شيء بالإنجليزية. اضغط «Next».",
        "املأ البيانات الإضافية التي يطلبها النموذج. اضغط «Next».",
        "ارفع كل وثيقة مطلوبة عبر «Browse». اضغط «Next».",
@@ -5481,7 +5617,8 @@
        "يمكن تجديد تأشيرات الإقامة عبر الإنترنت في ROP eVisa («Renewal of residence visa» - تجديد تأشيرة الإقامة).",
        "يجب أن يكون الشخص داخل عُمان لتقديم طلب التجديد.",
        "تدفع الرسوم، مع أي غرامة، عبر الإنترنت. الدفع الإلكتروني للتجديد غير قابل للاسترداد.",
-       "مبالغ غرامات التأخر: لم نجد صفحة رسمية تذكرها. نظام eVisa يعرض أي غرامات قبل الدفع."
+       "رسوم التجديد: 30 OMR. يجب أن يكون جواز السفر سارياً 6 أشهر على الأقل، وأن تكون إقامة رب الأسرة سارية.",
+       "تُفرض غرامة إذا بقي الشخص أكثر من 30 يوماً بعد انتهاء تأشيرة الإقامة. وتُفرض غرامة أيضاً إذا لم يحصل المولود في عُمان على تأشيرة خلال 180 يوماً من الولادة. مبالغ الغرامات: لم نجد صفحة رسمية حالية تذكرها. يعرض نظام eVisa أي غرامات قبل الدفع."
       ],
       "mistakes": [
        "استخدام جواز مُمددة صلاحيته. هو غير مقبول.",
@@ -5496,14 +5633,20 @@
        "يجب على حاملي التأشيرة الالتزام بقوانين عُمان.",
        "المساعدة من ROP eVisa (24 ساعة): اتصل على 80080011 (مجاني، داخل عُمان) أو +968 22848200 (خارج عُمان)، أو راسل Info-OmaneVisa@rop.gov.om."
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Relative Joining Visa (wife, husband, children under 21)": "تأشيرة التحاق بعائل (الزوجة، الزوج، الأبناء تحت 21)",
+       "Renewal of Relative Joining Visa": "تجديد تأشيرة التحاق بعائل",
+       "Family Joining Visa (parents, brothers, sisters), if approved": "تأشيرة التحاق بأسرة (الوالدان، الإخوة، الأخوات)، عند الموافقة",
+       "Renewal of Family Joining Visa": "تجديد تأشيرة التحاق بأسرة"
+      }
      },
      "hi": {
-      "summary": "Family Joining Visa से Oman में रहने वाला व्यक्ति अपने परिवार के सदस्यों को साथ रहने के लिए बुला सकता है। स्पॉन्सर Royal Oman Police (ROP) की eVisa वेबसाइट पर ऑनलाइन अप्लाई करता है और फीस भरता है।",
+      "summary": "ओमान में रहने वाला कामगार अपनी पत्नी या पति और 21 साल से कम उम्र के बच्चों को साथ रहने के लिए बुला सकता है। ROP eVisa वेबसाइट पर इसका नाम \"Relative Joining Visa\" है, और स्पॉन्सर ऑनलाइन अप्लाई और पेमेंट करता है।",
       "checklist": [
        "आपका वैध Oman Civil Number (रेज़िडेंट कार्ड)",
        "आपके eVisa स्पॉन्सर अकाउंट का लॉग इन",
        "परिवार के सदस्य का पासपोर्ट (नया पासपोर्ट, बढ़ाई गई वैधता वाला नहीं)",
+       "सबूत कि वह व्यक्ति आपकी पत्नी, पति या बच्चा है",
        "परिवार के सदस्य की साफ फोटो (.jpeg, .jpg या .png)",
        "eVisa सिस्टम जो दूसरे कागज़ माँगे (हर फाइल 512 KB या उससे छोटी)",
        "ऑनलाइन पेमेंट के लिए बैंक कार्ड"
@@ -5511,11 +5654,16 @@
       "who": [
        "स्पॉन्सर Oman में रहता हो। सिर्फ Oman के रेज़िडेंट ही ROP eVisa पर स्पॉन्सर के रूप में रजिस्टर कर सकते हैं।",
        "स्पॉन्सर के पास वैध Civil Number होना चाहिए।",
-       "बच्चे: ROP सिर्फ 21 साल से कम उम्र के बच्चों के लिए फैमिली जॉइनिंग एप्लीकेशन लेता है।",
-       "न्यूनतम सैलरी, नौकरी के नियम और माता-पिता या दूसरे रिश्तेदारों को स्पॉन्सर करना: जो सरकारी पेज हम पढ़ पाए, उनमें ये नहीं लिखे हैं। अप्लाई करने से पहले ROP से पूछें।"
+       "कौन आ सकता है: आपकी पत्नी या पति, और आपके 21 साल से कम उम्र के बच्चे।",
+       "ओमान में आपकी अपनी रेज़िडेंसी वैध (valid) होनी चाहिए।",
+       "माता-पिता, भाई, बहन और दूसरे रिश्तेदार: ROP अलग \"Family Joining Visa\" तभी देता है जब वह मंज़ूरी दे। आपकी कंपनी (employer) को अर्जी देनी होगी और उस व्यक्ति की ज़िम्मेदारी लेनी होगी।",
+       "न्यूनतम सैलरी: हमें कोई मौजूदा सरकारी पेज नहीं मिला जो इसे बताता हो। अप्लाई करने से पहले ROP से पूछें।"
       ],
       "documents": [
        "परिवार के सदस्य के पासपोर्ट की कॉपी।",
+       "रिश्ते का सबूत: ऐसा दस्तावेज़ जिससे पता चले कि वह व्यक्ति आपकी पत्नी, पति या बच्चा है।",
+       "आपके अपने पासपोर्ट और रेज़िडेंट कार्ड की कॉपी।",
+       "आपकी कंपनी (employer) का पत्र कि ओमान में रहने के दौरान परिवार के सदस्य के वीज़ा की ज़िम्मेदारी उसकी है।",
        "बढ़ाई गई वैधता (extended validity) वाला पासपोर्ट नहीं माना जाता। नया पासपोर्ट इस्तेमाल करें।",
        "ऑनलाइन फॉर्म में माँगे गए दूसरे कागज़। eVisa सिस्टम आपके वीज़ा टाइप के हिसाब से लिस्ट दिखाता है।",
        "फोटो फाइल .jpeg, .jpg या .png होनी चाहिए।",
@@ -5528,7 +5676,7 @@
        "evisa.rop.gov.om पर जाएँ और \"PRO / Sponsor login\" से लॉग इन करें।",
        "\"Apply for Sponsored Visa\" पर क्लिक करें।",
        "स्पॉन्सर चुनें। पॉप-अप में \"New visa (applicant has no current visa)\" चुनें। \"Next\" पर क्लिक करें।",
-       "फैमिली जॉइनिंग के लिए Visa Type और Subtype चुनें (या Wizard इस्तेमाल करें)। \"Next\" पर, फिर \"OK\" पर क्लिक करें।",
+       "पत्नी, पति या बच्चों के लिए Visa Type \"Relative Joining Visa\" चुनें (या Wizard इस्तेमाल करें)। \"Next\" दबाएँ, फिर \"OK\"।",
        "ट्रैवल डॉक्यूमेंट (पासपोर्ट) और अप्लाई करने वाले की जानकारी भरें। * वाले खाने ज़रूरी हैं। गैर-अरब पासपोर्ट: सब कुछ अंग्रेज़ी में लिखें। \"Next\" पर क्लिक करें।",
        "फॉर्म जो और जानकारी माँगे वह भरें। \"Next\" पर क्लिक करें।",
        "\"Browse\" से हर ज़रूरी कागज़ अपलोड करें। \"Next\" पर क्लिक करें।",
@@ -5549,7 +5697,8 @@
        "रेज़िडेंस वीज़ा ROP eVisa पर ऑनलाइन रिन्यू हो सकता है (\"Renewal of residence visa\")।",
        "रिन्यू के लिए अप्लाई करते समय व्यक्ति Oman के अंदर होना चाहिए।",
        "आप फीस और कोई जुर्माना हो तो वह ऑनलाइन भरते हैं। रिन्यू के लिए ऑनलाइन भरा पैसा वापस नहीं होता।",
-       "ज़्यादा रुकने (overstay) के जुर्माने की रकम: जो सरकारी पेज हम पढ़ पाए, उनमें यह नहीं लिखी है। पैसे भरने से पहले eVisa सिस्टम जुर्माना दिखाता है।"
+       "रिन्यू फीस: OMR 30। पासपोर्ट कम से कम 6 महीने वैध होना चाहिए, और परिवार के मुखिया की रेज़िडेंसी वैध होनी चाहिए।",
+       "रेज़िडेंस वीज़ा खत्म होने के बाद 30 दिन से ज़्यादा रुकने पर जुर्माना लगता है। ओमान में पैदा हुए बच्चे का वीज़ा जन्म के 180 दिन के अंदर न बने तो भी जुर्माना लगता है। जुर्माने की रकम: किसी मौजूदा सरकारी पेज पर हमें नहीं मिली। पेमेंट से पहले eVisa सिस्टम हर जुर्माना दिखाता है।"
       ],
       "mistakes": [
        "बढ़ाई गई वैधता वाला पासपोर्ट इस्तेमाल करना। यह नहीं माना जाता।",
@@ -5564,14 +5713,20 @@
        "वीज़ा वालों को Oman के कानून मानने होंगे।",
        "ROP eVisa से मदद (24 घंटे): 80080011 पर कॉल करें (फ्री, Oman के अंदर) या +968 22848200 (Oman के बाहर), या Info-OmaneVisa@rop.gov.om पर ईमेल करें।"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Relative Joining Visa (wife, husband, children under 21)": "Relative Joining Visa (पत्नी, पति, 21 से कम उम्र के बच्चे)",
+       "Renewal of Relative Joining Visa": "Relative Joining Visa रिन्यू",
+       "Family Joining Visa (parents, brothers, sisters), if approved": "Family Joining Visa (माता-पिता, भाई, बहन), मंज़ूरी मिलने पर",
+       "Renewal of Family Joining Visa": "Family Joining Visa रिन्यू"
+      }
      },
      "ml": {
-      "summary": "ഒമാനിൽ താമസിക്കുന്ന ആൾക്ക് കുടുംബാംഗങ്ങളെ കൂടെ താമസിപ്പിക്കാൻ കൊണ്ടുവരാനുള്ളതാണ് Family Joining Visa. സ്പോൺസർ Royal Oman Police (ROP) eVisa വെബ്സൈറ്റിൽ ഓൺലൈനായി അപേക്ഷിച്ച് പണം അടയ്ക്കണം.",
+      "summary": "ഒമാനിൽ താമസിക്കുന്ന ജോലിക്കാരന് ഭാര്യയെയോ ഭർത്താവിനെയോ 21 വയസ്സിൽ താഴെയുള്ള മക്കളെയോ കൂടെ താമസിക്കാൻ കൊണ്ടുവരാം. ROP eVisa വെബ്സൈറ്റിൽ ഇതിന്റെ പേര് \"Relative Joining Visa\" ആണ്; സ്പോൺസർ ഓൺലൈനായി അപേക്ഷിച്ച് പണം അടയ്ക്കുന്നു.",
       "checklist": [
        "നിങ്ങളുടെ വാലിഡ് ഒമാൻ Civil Number (റസിഡന്റ് കാർഡ്)",
        "നിങ്ങളുടെ eVisa സ്പോൺസർ അക്കൗണ്ട് ലോഗിൻ",
        "കുടുംബാംഗത്തിന്റെ പാസ്പോർട്ട് (പുതിയ പാസ്പോർട്ട്, കാലാവധി നീട്ടിയതല്ല)",
+       "ആ വ്യക്തി നിങ്ങളുടെ ഭാര്യ/ഭർത്താവ്/മകൻ അല്ലെങ്കിൽ മകൾ ആണെന്നതിന്റെ തെളിവ്",
        "കുടുംബാംഗത്തിന്റെ വ്യക്തമായ ഫോട്ടോ (.jpeg, .jpg അല്ലെങ്കിൽ .png)",
        "eVisa സിസ്റ്റം ചോദിക്കുന്ന മറ്റ് രേഖകൾ (ഓരോ ഫയലും 512 KB-യോ അതിൽ കുറവോ)",
        "ഓൺലൈനായി പണം അടയ്ക്കാൻ ബാങ്ക് കാർഡ്"
@@ -5579,11 +5734,16 @@
       "who": [
        "സ്പോൺസർ ഒമാനിൽ താമസിക്കുന്ന ആളായിരിക്കണം. ഒമാനിലെ റസിഡന്റുകൾക്ക് മാത്രമേ ROP eVisa-യിൽ സ്പോൺസറായി രജിസ്റ്റർ ചെയ്യാൻ പറ്റൂ.",
        "സ്പോൺസർക്ക് വാലിഡ് Civil Number വേണം.",
-       "മക്കൾ: 21 വയസ്സിൽ താഴെയുള്ള മക്കൾക്ക് മാത്രമേ ROP ഫാമിലി ജോയിനിംഗ് അപേക്ഷ സ്വീകരിക്കൂ.",
-       "മിനിമം ശമ്പളം, ജോലി നിബന്ധനകൾ, മാതാപിതാക്കളെയോ മറ്റ് ബന്ധുക്കളെയോ സ്പോൺസർ ചെയ്യൽ: ഇവയൊന്നും ഞങ്ങൾ വായിച്ച ഒരു ഔദ്യോഗിക പേജിലും പറയുന്നില്ല. അപേക്ഷിക്കുന്നതിന് മുമ്പ് ROP-യോട് ചോദിക്കുക."
+       "ആർക്കൊക്കെ വരാം: നിങ്ങളുടെ ഭാര്യ അല്ലെങ്കിൽ ഭർത്താവ്, 21 വയസ്സിൽ താഴെയുള്ള മക്കൾ.",
+       "ഒമാനിലെ നിങ്ങളുടെ സ്വന്തം റെസിഡൻസി സാധുവായിരിക്കണം.",
+       "മാതാപിതാക്കൾ, സഹോദരങ്ങൾ, മറ്റ് ബന്ധുക്കൾ: ROP സമ്മതിച്ചാൽ മാത്രമേ പ്രത്യേക \"Family Joining Visa\" നൽകൂ. നിങ്ങളുടെ തൊഴിലുടമ അപേക്ഷിക്കുകയും ആ വ്യക്തിയുടെ ഉത്തരവാദിത്തം ഏൽക്കുകയും വേണം.",
+       "കുറഞ്ഞ ശമ്പളം: ഇപ്പോഴത്തെ ഒരു ഔദ്യോഗിക പേജിലും ഇത് കണ്ടില്ല. അപേക്ഷിക്കുന്നതിന് മുമ്പ് ROP-യോട് ചോദിക്കുക."
       ],
       "documents": [
        "കുടുംബാംഗത്തിന്റെ പാസ്പോർട്ട് കോപ്പി.",
+       "ബന്ധത്തിന്റെ തെളിവ്: ആ വ്യക്തി നിങ്ങളുടെ ഭാര്യ/ഭർത്താവ്/മക്കൾ ആണെന്ന് കാണിക്കുന്ന രേഖ.",
+       "നിങ്ങളുടെ സ്വന്തം പാസ്‌പോർട്ടിന്റെയും റെസിഡന്റ് കാർഡിന്റെയും കോപ്പി.",
+       "കുടുംബാംഗം ഒമാനിൽ താമസിക്കുന്ന കാലം വിസയുടെ ഉത്തരവാദിത്തം തങ്ങൾക്കാണെന്ന് പറയുന്ന തൊഴിലുടമയുടെ കത്ത്.",
        "കാലാവധി നീട്ടിയ പാസ്പോർട്ട് സ്വീകരിക്കില്ല. പുതിയ പാസ്പോർട്ട് ഉപയോഗിക്കുക.",
        "ഓൺലൈൻ ഫോമിൽ ചോദിക്കുന്ന മറ്റ് രേഖകൾ. നിങ്ങളുടെ വിസ ടൈപ്പിന് വേണ്ട ലിസ്റ്റ് eVisa സിസ്റ്റം കാണിക്കും.",
        "ഫോട്ടോ ഫയലുകൾ .jpeg, .jpg അല്ലെങ്കിൽ .png ആയിരിക്കണം.",
@@ -5596,7 +5756,7 @@
        "evisa.rop.gov.om-ൽ പോയി \"PRO / Sponsor login\" വഴി ലോഗിൻ ചെയ്യുക.",
        "\"Apply for Sponsored Visa\" ക്ലിക്ക് ചെയ്യുക.",
        "സ്പോൺസറെ തിരഞ്ഞെടുക്കുക. വരുന്ന പോപ്പ്-അപ്പിൽ \"New visa (applicant has no current visa)\" തിരഞ്ഞെടുക്കുക. \"Next\" ക്ലിക്ക് ചെയ്യുക.",
-       "ഫാമിലി ജോയിനിംഗിനുള്ള Visa Type-ഉം Subtype-ഉം തിരഞ്ഞെടുക്കുക (അല്ലെങ്കിൽ Wizard ഉപയോഗിക്കുക). \"Next\", പിന്നെ \"OK\" ക്ലിക്ക് ചെയ്യുക.",
+       "ഭാര്യ, ഭർത്താവ് അല്ലെങ്കിൽ മക്കൾക്ക് Visa Type \"Relative Joining Visa\" തിരഞ്ഞെടുക്കുക (അല്ലെങ്കിൽ Wizard ഉപയോഗിക്കുക). \"Next\" അമർത്തുക, പിന്നെ \"OK\".",
        "ട്രാവൽ ഡോക്യുമെന്റ് (പാസ്പോർട്ട്) വിവരങ്ങളും അപേക്ഷകന്റെ വിവരങ്ങളും പൂരിപ്പിക്കുക. * ഉള്ള കോളങ്ങൾ നിർബന്ധമാണ്. അറബ് അല്ലാത്ത പാസ്പോർട്ട് ആണെങ്കിൽ എല്ലാം ഇംഗ്ലീഷിൽ എഴുതുക. \"Next\" ക്ലിക്ക് ചെയ്യുക.",
        "ഫോം ചോദിക്കുന്ന കൂടുതൽ വിവരങ്ങൾ പൂരിപ്പിക്കുക. \"Next\" ക്ലിക്ക് ചെയ്യുക.",
        "\"Browse\" ഉപയോഗിച്ച് വേണ്ട ഓരോ രേഖയും അപ്‌ലോഡ് ചെയ്യുക. \"Next\" ക്ലിക്ക് ചെയ്യുക.",
@@ -5617,7 +5777,8 @@
        "റസിഡൻസ് വിസ ROP eVisa-യിൽ ഓൺലൈനായി പുതുക്കാം (\"Renewal of residence visa\").",
        "പുതുക്കാൻ അപേക്ഷിക്കുമ്പോൾ ആൾ ഒമാന് അകത്ത് ഉണ്ടായിരിക്കണം.",
        "ഫീസും എന്തെങ്കിലും പിഴ ഉണ്ടെങ്കിൽ അതും ഓൺലൈനായി അടയ്ക്കണം. പുതുക്കലിന് ഓൺലൈനായി അടച്ച പണം തിരിച്ചുകിട്ടില്ല.",
-       "ഓവർസ്റ്റേ ഫൈൻ തുക: ഞങ്ങൾ വായിച്ച ഒരു ഔദ്യോഗിക പേജിലും ഇല്ല. പണം അടയ്ക്കുന്നതിന് മുമ്പ് eVisa സിസ്റ്റം ഫൈൻ ഉണ്ടെങ്കിൽ കാണിക്കും."
+       "പുതുക്കൽ ഫീസ്: OMR 30. പാസ്‌പോർട്ടിന് കുറഞ്ഞത് 6 മാസം കാലാവധി വേണം, കുടുംബനാഥന്റെ റെസിഡൻസി സാധുവായിരിക്കണം.",
+       "റെസിഡൻസ് വിസ തീർന്നശേഷം 30 ദിവസത്തിൽ കൂടുതൽ താമസിച്ചാൽ പിഴയുണ്ട്. ഒമാനിൽ ജനിച്ച കുഞ്ഞിന് ജനിച്ച് 180 ദിവസത്തിനകം വിസ എടുത്തില്ലെങ്കിലും പിഴയുണ്ട്. പിഴത്തുക: ഇപ്പോഴത്തെ ഒരു ഔദ്യോഗിക പേജിലും കണ്ടില്ല. പണം അടയ്ക്കുന്നതിന് മുമ്പ് eVisa സിസ്റ്റം പിഴകൾ കാണിക്കും."
       ],
       "mistakes": [
        "കാലാവധി നീട്ടിയ പാസ്പോർട്ട് ഉപയോഗിക്കുന്നത്. അത് സ്വീകരിക്കില്ല.",
@@ -5632,14 +5793,20 @@
        "വിസ ഉള്ളവർ ഒമാനിലെ നിയമങ്ങൾ പാലിക്കണം.",
        "ROP eVisa സഹായം (24 മണിക്കൂറും): 80080011 (ഫ്രീ, ഒമാന് അകത്ത്) അല്ലെങ്കിൽ +968 22848200 (ഒമാന് പുറത്ത്) വിളിക്കുക, അല്ലെങ്കിൽ Info-OmaneVisa@rop.gov.om-ലേക്ക് ഇമെയിൽ അയയ്ക്കുക."
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Relative Joining Visa (wife, husband, children under 21)": "Relative Joining Visa (ഭാര്യ, ഭർത്താവ്, 21-ൽ താഴെയുള്ള മക്കൾ)",
+       "Renewal of Relative Joining Visa": "Relative Joining Visa പുതുക്കൽ",
+       "Family Joining Visa (parents, brothers, sisters), if approved": "Family Joining Visa (മാതാപിതാക്കൾ, സഹോദരങ്ങൾ), അനുമതി കിട്ടിയാൽ",
+       "Renewal of Family Joining Visa": "Family Joining Visa പുതുക്കൽ"
+      }
      },
      "ne": {
-      "summary": "Family Joining Visa ले ओमानमा बस्ने व्यक्तिलाई परिवारका सदस्य आफूसँग बस्न ल्याउन दिन्छ। sponsor ले Royal Oman Police (ROP) को eVisa वेबसाइटमा अनलाइन आवेदन दिन्छ र पैसा तिर्छ।",
+      "summary": "ओमानमा बस्ने कामदारले श्रीमती वा श्रीमान् र 21 वर्षमुनिका छोराछोरीलाई सँगै बस्न ल्याउन सक्छ। ROP eVisa वेबसाइटमा यसको नाम \"Relative Joining Visa\" हो, र स्पोन्सरले अनलाइन आवेदन र भुक्तानी गर्छ।",
       "checklist": [
        "तपाईंको मान्य Oman Civil Number (resident card)",
        "तपाईंको eVisa sponsor खाताको लगइन",
        "परिवारको सदस्यको पासपोर्ट (नयाँ पासपोर्ट, म्याद थपेको होइन)",
+       "त्यो व्यक्ति तपाईंको श्रीमती, श्रीमान् वा सन्तान हो भन्ने प्रमाण",
        "परिवारको सदस्यको सफा फोटो (.jpeg, .jpg वा .png)",
        "eVisa प्रणालीले मागेका अरू कागजात (हरेक फाइल 512 KB वा सानो)",
        "अनलाइन भुक्तानीका लागि बैंक कार्ड"
@@ -5647,11 +5814,16 @@
       "who": [
        "sponsor ओमानमा बस्नुपर्छ। ओमानका बासिन्दा मात्र ROP eVisa मा sponsor का रूपमा दर्ता हुन सक्छन्।",
        "sponsor सँग मान्य Civil Number हुनुपर्छ।",
-       "छोराछोरी: ROP ले 21 वर्षभन्दा कम उमेरका छोराछोरीको मात्र family joining आवेदन लिन्छ।",
-       "न्यूनतम तलब, कामका नियम, र आमाबुबा वा अरू नातेदार sponsor गर्ने कुरा: पढ्न सकेको कुनै सरकारी पेजमा लेखिएको छैन। आवेदन दिनुअघि ROP मा सोध्नुहोस्।"
+       "को आउन सक्छन्: तपाईंको श्रीमती वा श्रीमान्, र 21 वर्षमुनिका छोराछोरी।",
+       "ओमानमा तपाईंको आफ्नै रेसिडेन्सी मान्य हुनुपर्छ।",
+       "आमाबुबा, दाजुभाइ, दिदीबहिनी र अरू आफन्त: ROP ले मञ्जुर गरेमा मात्र छुट्टै \"Family Joining Visa\" दिन्छ। तपाईंको रोजगारदाताले अनुरोध गर्नुपर्छ र त्यो व्यक्तिको जिम्मेवारी लिनुपर्छ।",
+       "न्यूनतम तलब: हामीले पढ्न सकेको कुनै हालको सरकारी पेजमा यो छैन। आवेदन गर्नुअघि ROP सँग सोध्नुहोस्।"
       ],
       "documents": [
        "परिवारको सदस्यको पासपोर्टको प्रतिलिपि।",
+       "नाताको प्रमाण: त्यो व्यक्ति तपाईंको श्रीमती, श्रीमान् वा सन्तान हो भनेर देखाउने कागज।",
+       "तपाईंको आफ्नै राहदानी र रेसिडेन्ट कार्डको प्रतिलिपि।",
+       "परिवारको सदस्य ओमानमा बस्दा उसको भिसाको जिम्मेवारी आफ्नो हो भन्ने रोजगारदाताको पत्र।",
        "म्याद थपेको पासपोर्ट मान्य हुँदैन। नयाँ पासपोर्ट प्रयोग गर्नुहोस्।",
        "अनलाइन फारमले मागेका अरू कागजात। eVisa प्रणालीले तपाईंको भिसा प्रकारका लागि सूची देखाउँछ।",
        "फोटो फाइल .jpeg, .jpg वा .png हुनुपर्छ।",
@@ -5664,7 +5836,7 @@
        "evisa.rop.gov.om मा जानुहोस् र \"PRO / Sponsor login\" बाट लगइन गर्नुहोस्।",
        "\"Apply for Sponsored Visa\" थिच्नुहोस्।",
        "sponsor छान्नुहोस्। खुलेको सानो झ्यालमा \"New visa (applicant has no current visa)\" छान्नुहोस्। \"Next\" थिच्नुहोस्।",
-       "family joining का लागि Visa Type र Subtype छान्नुहोस् (वा Wizard प्रयोग गर्नुहोस्)। \"Next\" थिच्नुहोस्, अनि \"OK\"।",
+       "श्रीमती, श्रीमान् वा छोराछोरीका लागि Visa Type \"Relative Joining Visa\" छान्नुहोस् (वा Wizard प्रयोग गर्नुहोस्)। \"Next\" थिच्नुहोस्, अनि \"OK\"।",
        "यात्रा कागजात (पासपोर्ट) को विवरण र आवेदकको विवरण भर्नुहोस्। * भएका ठाउँ भर्नैपर्छ। अरब नभएका पासपोर्ट: सबै अंग्रेजीमा लेख्नुहोस्। \"Next\" थिच्नुहोस्।",
        "फारमले मागेका थप विवरण भर्नुहोस्। \"Next\" थिच्नुहोस्।",
        "चाहिने हरेक कागजात \"Browse\" बाट अपलोड गर्नुहोस्। \"Next\" थिच्नुहोस्।",
@@ -5685,7 +5857,8 @@
        "residence भिसा ROP eVisa मा अनलाइन नवीकरण गर्न सकिन्छ (\"Renewal of residence visa\")।",
        "नवीकरणको आवेदन दिन व्यक्ति ओमानभित्रै हुनुपर्छ।",
        "शुल्क र कुनै जरिवाना भए त्यो पनि अनलाइन तिर्नुहुन्छ। नवीकरणको अनलाइन भुक्तानी फिर्ता हुँदैन।",
-       "बढी बसेको (overstay) जरिवाना रकम: पढ्न सकेको कुनै सरकारी पेजमा लेखिएको छैन। तिर्नुअघि eVisa प्रणालीले जरिवाना देखाउँछ।"
+       "नवीकरण शुल्क: OMR 30। राहदानी कम्तीमा 6 महिना मान्य हुनुपर्छ, र परिवारमूलीको रेसिडेन्सी मान्य हुनुपर्छ।",
+       "रेसिडेन्स भिसा सकिएपछि 30 दिनभन्दा बढी बसे जरिवाना लाग्छ। ओमानमा जन्मेको बच्चाको भिसा जन्मेको 180 दिनभित्र नबने पनि जरिवाना लाग्छ। जरिवानाको रकम: हामीले पढ्न सकेको कुनै हालको सरकारी पेजमा छैन। भुक्तानी गर्नुअघि eVisa प्रणालीले जरिवाना देखाउँछ।"
       ],
       "mistakes": [
        "म्याद थपेको पासपोर्ट प्रयोग गर्नु। यो मान्य हुँदैन।",
@@ -5700,14 +5873,20 @@
        "भिसा भएकाले ओमानको कानुन मान्नुपर्छ।",
        "ROP eVisa बाट सहायता (24 घण्टा): 80080011 (निःशुल्क, ओमानभित्र) वा +968 22848200 (ओमानबाहिर) मा फोन गर्नुहोस्, वा Info-OmaneVisa@rop.gov.om मा इमेल गर्नुहोस्।"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Relative Joining Visa (wife, husband, children under 21)": "Relative Joining Visa (श्रीमती, श्रीमान्, 21 वर्षमुनिका छोराछोरी)",
+       "Renewal of Relative Joining Visa": "Relative Joining Visa नवीकरण",
+       "Family Joining Visa (parents, brothers, sisters), if approved": "Family Joining Visa (आमाबुबा, दाजुभाइ, दिदीबहिनी), स्वीकृत भएमा",
+       "Renewal of Family Joining Visa": "Family Joining Visa नवीकरण"
+      }
      },
      "ur": {
-      "summary": "فیملی جوائننگ ویزا (Family Joining Visa) سے عمان میں رہنے والا شخص اپنے گھر والوں کو اپنے پاس رہنے کے لیے بلا سکتا ہے۔ اسپانسر Royal Oman Police (ROP) کی eVisa ویب سائٹ پر آن لائن اپلائی اور ادائیگی کرتا ہے۔",
+      "summary": "عمان میں رہنے والا کارکن اپنی بیوی یا شوہر اور 21 سال سے کم عمر بچوں کو ساتھ رہنے کے لیے بلا سکتا ہے۔ ROP eVisa ویب سائٹ پر اس کا نام \"Relative Joining Visa\" ہے، اور اسپانسر آن لائن درخواست اور ادائیگی کرتا ہے۔",
       "checklist": [
        "آپ کا درست عمان Civil Number (ریزیڈنٹ کارڈ)",
        "آپ کا eVisa اسپانسر اکاؤنٹ لاگ ان",
        "گھر کے فرد کا پاسپورٹ (نیا پاسپورٹ، مدت بڑھایا ہوا نہیں)",
+       "ثبوت کہ وہ شخص آپ کی بیوی، شوہر یا بچہ ہے",
        "گھر کے فرد کی صاف تصویر (.jpeg، .jpg یا .png)",
        "دوسرے کاغذات جو eVisa سسٹم مانگے (ہر فائل 512 KB یا اس سے چھوٹی)",
        "آن لائن ادائیگی کے لیے بینک کارڈ"
@@ -5715,11 +5894,16 @@
       "who": [
        "اسپانسر عمان میں رہتا ہو۔ صرف عمان کے رہائشی ROP eVisa پر اسپانسر کے طور پر رجسٹر ہو سکتے ہیں۔",
        "اسپانسر کے پاس درست Civil Number ہو۔",
-       "بچے: ROP صرف 21 سال سے کم عمر بچوں کی فیملی جوائننگ درخواست قبول کرتا ہے۔",
-       "کم از کم تنخواہ، نوکری کی شرطیں اور ماں باپ یا دوسرے رشتہ داروں کو اسپانسر کرنا: ہمیں کوئی سرکاری صفحہ نہیں ملا جو یہ بتائے۔ اپلائی کرنے سے پہلے ROP سے پوچھیں۔"
+       "کون آ سکتا ہے: آپ کی بیوی یا شوہر، اور آپ کے 21 سال سے کم عمر بچے۔",
+       "عمان میں آپ کی اپنی ریزیڈنسی درست (valid) ہونی چاہیے۔",
+       "والدین، بھائی، بہنیں اور دوسرے رشتہ دار: ROP الگ \"Family Joining Visa\" صرف اپنی منظوری سے دیتا ہے۔ آپ کے آجر (employer) کو درخواست دینی ہوگی اور اس شخص کی ذمہ داری لینی ہوگی۔",
+       "کم از کم تنخواہ: ہمیں کوئی موجودہ سرکاری صفحہ نہیں ملا جو یہ بتائے۔ درخواست سے پہلے ROP سے معلوم کریں۔"
       ],
       "documents": [
        "گھر کے فرد کے پاسپورٹ کی کاپی۔",
+       "رشتے کا ثبوت: ایسی دستاویز جو دکھائے کہ وہ شخص آپ کی بیوی، شوہر یا بچہ ہے۔",
+       "آپ کے اپنے پاسپورٹ اور ریزیڈنٹ کارڈ کی کاپی۔",
+       "آجر (employer) کا خط کہ عمان میں قیام کے دوران خاندان کے فرد کے ویزے کی ذمہ داری اس کی ہے۔",
        "جس پاسپورٹ کی مدت بڑھائی گئی ہو وہ قبول نہیں۔ نیا پاسپورٹ استعمال کریں۔",
        "آن لائن فارم میں مانگے گئے دوسرے کاغذات۔ eVisa سسٹم آپ کے ویزا کی قسم کے لیے فہرست دکھاتا ہے۔",
        "تصویر کی فائل .jpeg، .jpg یا .png ہو۔",
@@ -5732,7 +5916,7 @@
        "evisa.rop.gov.om پر جائیں اور ‘PRO / Sponsor login’ سے لاگ ان کریں۔",
        "‘Apply for Sponsored Visa’ پر کلک کریں۔",
        "اسپانسر چنیں۔ پاپ اپ میں ‘New visa (applicant has no current visa)’ چنیں۔ ‘Next’ پر کلک کریں۔",
-       "فیملی جوائننگ کے لیے Visa Type اور Subtype چنیں (یا Wizard استعمال کریں)۔ ‘Next’ پھر ‘OK’ پر کلک کریں۔",
+       "بیوی، شوہر یا بچوں کے لیے Visa Type \"Relative Joining Visa\" منتخب کریں (یا Wizard استعمال کریں)۔ \"Next\" دبائیں، پھر \"OK\"۔",
        "سفری دستاویز (پاسپورٹ) اور درخواست دینے والے کی تفصیلات بھریں۔ * والے خانے ضروری ہیں۔ غیر عرب پاسپورٹ: سب کچھ انگریزی میں لکھیں۔ ‘Next’ پر کلک کریں۔",
        "فارم میں مانگی گئی اضافی تفصیلات بھریں۔ ‘Next’ پر کلک کریں۔",
        "ہر ضروری کاغذ ‘Browse’ سے اپ لوڈ کریں۔ ‘Next’ پر کلک کریں۔",
@@ -5753,7 +5937,8 @@
        "رہائشی ویزے ROP eVisa پر آن لائن رینیو ہو سکتے ہیں (‘Renewal of residence visa’)۔",
        "رینیو کے لیے اپلائی کرتے وقت فرد عمان کے اندر ہونا چاہیے۔",
        "آپ فیس اور اگر کوئی جرمانہ ہو تو آن لائن ادا کرتے ہیں۔ رینیو کی آن لائن ادائیگی واپس نہیں ملتی۔",
-       "زیادہ رکنے کے جرمانے کی رقم: ہمیں کوئی سرکاری صفحہ نہیں ملا جو یہ بتائے۔ ادائیگی سے پہلے eVisa سسٹم جرمانے دکھاتا ہے۔"
+       "رینیول فیس: OMR 30۔ پاسپورٹ کم از کم 6 مہینے درست ہونا چاہیے، اور سربراہِ خاندان کی ریزیڈنسی درست ہونی چاہیے۔",
+       "ریزیڈنس ویزا ختم ہونے کے بعد 30 دن سے زیادہ رکنے پر جرمانہ لگتا ہے۔ عمان میں پیدا ہونے والے بچے کا ویزا پیدائش کے 180 دن کے اندر نہ بنے تو بھی جرمانہ لگتا ہے۔ جرمانے کی رقم: ہمیں کسی موجودہ سرکاری صفحے پر نہیں ملی۔ ادائیگی سے پہلے eVisa سسٹم ہر جرمانہ دکھاتا ہے۔"
       ],
       "mistakes": [
        "مدت بڑھایا ہوا پاسپورٹ استعمال کرنا۔ یہ قبول نہیں۔",
@@ -5768,14 +5953,20 @@
        "ویزا والوں کو عمان کے قانون ماننے ہوں گے۔",
        "ROP eVisa سے مدد (24 گھنٹے): 80080011 پر کال کریں (مفت، عمان کے اندر) یا +968 22848200 (عمان سے باہر)، یا Info-OmaneVisa@rop.gov.om پر ای میل کریں۔"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Relative Joining Visa (wife, husband, children under 21)": "Relative Joining Visa (بیوی، شوہر، 21 سال سے کم بچے)",
+       "Renewal of Relative Joining Visa": "Relative Joining Visa رینیول",
+       "Family Joining Visa (parents, brothers, sisters), if approved": "Family Joining Visa (والدین، بھائی، بہنیں)، منظوری کی صورت میں",
+       "Renewal of Family Joining Visa": "Family Joining Visa رینیول"
+      }
      },
      "bn": {
-      "summary": "ফ্যামিলি জয়েনিং ভিসা (Family Joining Visa) দিয়ে ওমানে থাকা একজন ব্যক্তি পরিবারের সদস্যদের নিজের কাছে এনে রাখতে পারেন। স্পনসর রয়্যাল ওমান পুলিশের (ROP) eVisa ওয়েবসাইটে অনলাইনে আবেদন করেন আর টাকা দেন।",
+      "summary": "ওমানে থাকা কর্মী তার স্ত্রী বা স্বামী এবং 21 বছরের কম বয়সী সন্তানদের সাথে থাকার জন্য আনতে পারেন। ROP eVisa ওয়েবসাইটে এর নাম \"Relative Joining Visa\", আর স্পনসর অনলাইনে আবেদন ও পেমেন্ট করেন।",
       "checklist": [
        "আপনার মেয়াদ থাকা ওমান Civil Number (রেসিডেন্ট কার্ড)",
        "আপনার eVisa স্পনসর অ্যাকাউন্টের লগইন",
        "পরিবারের সদস্যের পাসপোর্ট (নতুন পাসপোর্ট, মেয়াদ বাড়ানো পাসপোর্ট নয়)",
+       "প্রমাণ যে ব্যক্তিটি আপনার স্ত্রী, স্বামী বা সন্তান",
        "পরিবারের সদস্যের পরিষ্কার ছবি (.jpeg, .jpg বা .png)",
        "eVisa সিস্টেম যে অন্য কাগজ চায় (প্রতিটি ফাইল 512 KB বা তার কম)",
        "অনলাইনে টাকা দেওয়ার জন্য ব্যাংক কার্ড"
@@ -5783,11 +5974,16 @@
       "who": [
        "স্পনসরকে ওমানে থাকতে হবে। শুধু ওমানের বাসিন্দারা ROP eVisa-তে স্পনসর হিসেবে নিবন্ধন করতে পারেন।",
        "স্পনসরের মেয়াদ থাকা Civil Number লাগবে।",
-       "সন্তান: ROP শুধু 21 বছরের কম বয়সী সন্তানদের ফ্যামিলি জয়েনিং আবেদন নেয়।",
-       "সর্বনিম্ন বেতন, চাকরির নিয়ম, আর বাবা-মা বা অন্য আত্মীয়কে স্পনসর করা: আমরা যে সরকারি পেজ পড়তে পেরেছি, তাতে এগুলো লেখা নেই। আবেদন করার আগে ROP-এ জেনে নিন।"
+       "কারা আসতে পারবে: আপনার স্ত্রী বা স্বামী, এবং 21 বছরের কম বয়সী সন্তান।",
+       "ওমানে আপনার নিজের রেসিডেন্সি বৈধ থাকতে হবে।",
+       "বাবা-মা, ভাই, বোন ও অন্য আত্মীয়: ROP রাজি হলে তবেই আলাদা \"Family Joining Visa\" দেয়। আপনার নিয়োগকর্তাকে আবেদন করতে হবে এবং ওই ব্যক্তির দায়িত্ব নিতে হবে।",
+       "ন্যূনতম বেতন: বর্তমান কোনো সরকারি পেজে আমরা এটা পাইনি। আবেদনের আগে ROP-এর কাছে জেনে নিন।"
       ],
       "documents": [
        "পরিবারের সদস্যের পাসপোর্টের কপি।",
+       "সম্পর্কের প্রমাণ: এমন কাগজ যা দেখায় ব্যক্তিটি আপনার স্ত্রী, স্বামী বা সন্তান।",
+       "আপনার নিজের পাসপোর্ট ও রেসিডেন্ট কার্ডের কপি।",
+       "নিয়োগকর্তার চিঠি যে ওমানে থাকার সময় পরিবারের সদস্যের ভিসার দায়িত্ব তাদের।",
        "মেয়াদ বাড়ানো পাসপোর্ট গ্রহণ করা হয় না। নতুন পাসপোর্ট ব্যবহার করুন।",
        "অনলাইন ফর্মে চাওয়া অন্য কাগজ। eVisa সিস্টেম আপনার ভিসার ধরন অনুযায়ী তালিকা দেখায়।",
        "ছবির ফাইল .jpeg, .jpg বা .png হতে হবে।",
@@ -5800,7 +5996,7 @@
        "evisa.rop.gov.om-এ যান আর \"PRO / Sponsor login\" দিয়ে লগইন করুন।",
        "\"Apply for Sponsored Visa\"-তে ক্লিক করুন।",
        "স্পনসর বেছে নিন। পপ-আপে \"New visa (applicant has no current visa)\" বেছে নিন। \"Next\"-এ ক্লিক করুন।",
-       "ফ্যামিলি জয়েনিংয়ের জন্য Visa Type আর Subtype বেছে নিন (অথবা Wizard ব্যবহার করুন)। \"Next\", তারপর \"OK\"-তে ক্লিক করুন।",
+       "স্ত্রী, স্বামী বা সন্তানের জন্য Visa Type \"Relative Joining Visa\" বেছে নিন (অথবা Wizard ব্যবহার করুন)। \"Next\" চাপুন, তারপর \"OK\"।",
        "ট্রাভেল ডকুমেন্ট (পাসপোর্ট) আর আবেদনকারীর তথ্য দিন। * চিহ্ন দেওয়া ঘর পূরণ করতেই হবে। আরব নয় এমন দেশের পাসপোর্ট: সব ইংরেজিতে লিখুন। \"Next\"-এ ক্লিক করুন।",
        "ফর্মে চাওয়া বাড়তি তথ্য দিন। \"Next\"-এ ক্লিক করুন।",
        "\"Browse\" দিয়ে দরকারি প্রতিটি কাগজ আপলোড করুন। \"Next\"-এ ক্লিক করুন।",
@@ -5821,7 +6017,8 @@
        "ROP eVisa-তে অনলাইনে রেসিডেন্স ভিসা নবায়ন করা যায় (\"Renewal of residence visa\")।",
        "নবায়নের আবেদন করতে ব্যক্তিকে ওমানের ভেতরে থাকতে হবে।",
        "অনলাইনে ফি আর কোনো জরিমানা থাকলে তা দেন। নবায়নের অনলাইন পেমেন্ট ফেরত দেওয়া হয় না।",
-       "বেশি দিন থাকার জরিমানার পরিমাণ: আমরা যে সরকারি পেজ পড়তে পেরেছি, তাতে লেখা নেই। টাকা দেওয়ার আগে eVisa সিস্টেম জরিমানা দেখায়।"
+       "নবায়ন ফি: OMR 30। পাসপোর্টের মেয়াদ কমপক্ষে 6 মাস থাকতে হবে, এবং পরিবারপ্রধানের রেসিডেন্সি বৈধ থাকতে হবে।",
+       "রেসিডেন্স ভিসা শেষ হওয়ার পর 30 দিনের বেশি থাকলে জরিমানা হয়। ওমানে জন্মানো শিশুর ভিসা জন্মের 180 দিনের মধ্যে না হলেও জরিমানা হয়। জরিমানার পরিমাণ: বর্তমান কোনো সরকারি পেজে আমরা পাইনি। পেমেন্টের আগে eVisa সিস্টেম জরিমানা দেখায়।"
       ],
       "mistakes": [
        "মেয়াদ বাড়ানো পাসপোর্ট ব্যবহার করা। এটা গ্রহণ করা হয় না।",
@@ -5836,14 +6033,20 @@
        "ভিসাধারীদের ওমানের আইন মানতে হবে।",
        "ROP eVisa থেকে সাহায্য (24 ঘণ্টা): 80080011-এ ফোন করুন (ফ্রি, ওমানের ভেতরে) বা +968 22848200 (ওমানের বাইরে), অথবা ইমেইল করুন Info-OmaneVisa@rop.gov.om।"
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Relative Joining Visa (wife, husband, children under 21)": "Relative Joining Visa (স্ত্রী, স্বামী, 21 বছরের কম সন্তান)",
+       "Renewal of Relative Joining Visa": "Relative Joining Visa নবায়ন",
+       "Family Joining Visa (parents, brothers, sisters), if approved": "Family Joining Visa (বাবা-মা, ভাই, বোন), অনুমোদন পেলে",
+       "Renewal of Family Joining Visa": "Family Joining Visa নবায়ন"
+      }
      },
      "tl": {
-      "summary": "Sa Family Joining Visa, puwedeng magdala ang taong nakatira sa Oman ng mga miyembro ng pamilya para tumira kasama niya. Ang sponsor ang mag-a-apply at magbabayad online sa Royal Oman Police (ROP) eVisa website.",
+      "summary": "Ang manggagawang nakatira sa Oman ay puwedeng magdala ng asawa at mga anak na wala pang 21 taon para tumira kasama niya. Sa ROP eVisa website, ito ang \"Relative Joining Visa\", at ang sponsor ang mag-a-apply at magbabayad online.",
       "checklist": [
        "Sarili mong valid na Oman Civil Number (resident card)",
        "Login ng eVisa sponsor account mo",
        "Passport ng miyembro ng pamilya (bagong passport, hindi extended)",
+       "Patunay na asawa o anak mo ang tao",
        "Malinaw na photo ng miyembro ng pamilya (.jpeg, .jpg o .png)",
        "Ibang documents na hinihingi ng eVisa system (bawat file ay 512 KB o mas maliit)",
        "Bank card para sa online payment"
@@ -5851,11 +6054,16 @@
       "who": [
        "Dapat nakatira sa Oman ang sponsor. Residents lang ng Oman ang puwedeng mag-register bilang sponsor sa ROP eVisa.",
        "Kailangan ng sponsor ang valid na Civil Number.",
-       "Mga anak: tumatanggap lang ang ROP ng family joining applications para sa mga anak na wala pang 21 taong gulang.",
-       "Minimum na sahod, rules sa trabaho at pag-sponsor ng magulang o ibang kamag-anak: walang official page na nabasa namin na nagsasabi nito. I-check sa ROP bago mag-apply."
+       "Sino ang puwedeng pumunta: ang iyong asawa, at ang iyong mga anak na wala pang 21 taong gulang.",
+       "Dapat valid ang sarili mong residence sa Oman.",
+       "Mga magulang, kapatid at ibang kamag-anak: puwedeng magbigay ang ROP ng hiwalay na \"Family Joining Visa\" kung papayag lang ito. Ang employer mo ang dapat mag-request at mananagot sa tao.",
+       "Minimum na sahod: walang kasalukuyang opisyal na page na nabasa namin na nagsasabi nito. Magtanong sa ROP bago mag-apply."
       ],
       "documents": [
        "Kopya ng passport ng miyembro ng pamilya.",
+       "Patunay ng relasyon: dokumentong nagpapakita na asawa o anak mo ang tao.",
+       "Kopya ng sarili mong passport at resident card.",
+       "Sulat mula sa employer mo na nagsasabing sila ang mananagot sa visa ng miyembro ng pamilya habang nasa Oman siya.",
        "Hindi tinatanggap ang passport na extended ang validity. Gumamit ng bagong passport.",
        "Ibang documents na hinihingi sa online form. Ipapakita ng eVisa system ang listahan para sa uri ng visa mo.",
        "Ang photo files ay dapat .jpeg, .jpg o .png.",
@@ -5868,7 +6076,7 @@
        "Pumunta sa evisa.rop.gov.om at mag-log in gamit ang \"PRO / Sponsor login\".",
        "I-click ang \"Apply for Sponsored Visa\".",
        "Piliin ang sponsor. Sa pop-up, piliin ang \"New visa (applicant has no current visa)\". I-click ang \"Next\".",
-       "Piliin ang Visa Type at Subtype para sa family joining (o gamitin ang Wizard). I-click ang \"Next\", tapos \"OK\".",
+       "Piliin ang Visa Type na \"Relative Joining Visa\" para sa asawa o mga anak (o gamitin ang Wizard). I-click ang \"Next\", tapos \"OK\".",
        "Ilagay ang details ng travel document (passport) at ng applicant. Required ang fields na may *. Para sa hindi Arab na passport: isulat lahat sa English. I-click ang \"Next\".",
        "Ilagay ang dagdag na details na hinihingi ng form. I-click ang \"Next\".",
        "I-upload ang bawat required na document gamit ang \"Browse\". I-click ang \"Next\".",
@@ -5889,7 +6097,8 @@
        "Puwedeng i-renew online ang residence visa sa ROP eVisa (\"Renewal of residence visa\").",
        "Dapat nasa loob ng Oman ang tao para makapag-apply ng renewal.",
        "Babayaran mo online ang fee, kasama ang anumang penalty. Hindi refundable ang online payment para sa renewal.",
-       "Halaga ng overstay fine: walang official page na nabasa namin na nagsasabi nito. Ipapakita ng eVisa system ang anumang multa bago ka magbayad."
+       "Renewal fee: OMR 30. Dapat valid ang passport nang hindi bababa sa 6 na buwan, at valid ang residence ng padre de pamilya.",
+       "May multa kapag nanatili ang tao nang higit 30 araw matapos ang residence visa. May multa rin kapag ang sanggol na ipinanganak sa Oman ay walang visa sa loob ng 180 araw mula sa kapanganakan. Halaga ng multa: walang kasalukuyang opisyal na page na nabasa namin na nagsasabi nito. Ipinapakita ng eVisa system ang multa bago ka magbayad."
       ],
       "mistakes": [
        "Gumamit ng passport na extended ang validity. Hindi ito tinatanggap.",
@@ -5904,15 +6113,619 @@
        "Dapat sumunod sa batas ng Oman ang visa holders.",
        "Tulong mula sa ROP eVisa (24 oras): tumawag sa 80080011 (libre, sa loob ng Oman) o +968 22848200 (sa labas ng Oman), o mag-email sa Info-OmaneVisa@rop.gov.om."
       ],
-      "fee_items": {}
+      "fee_items": {
+       "Relative Joining Visa (wife, husband, children under 21)": "Relative Joining Visa (asawa, mga anak na wala pang 21)",
+       "Renewal of Relative Joining Visa": "Renewal ng Relative Joining Visa",
+       "Family Joining Visa (parents, brothers, sisters), if approved": "Family Joining Visa (magulang, kapatid), kung maaprubahan",
+       "Renewal of Family Joining Visa": "Renewal ng Family Joining Visa"
+      }
      }
     }
    },
-   "visit": null
+   "visit": {
+    "checked_at": "2026-11-30T23:55:27Z",
+    "official": [
+     {
+      "name": "Royal Oman Police eVisa",
+      "url": "https://evisa.rop.gov.om/"
+     },
+     {
+      "name": "ROP eVisa: types of visa",
+      "url": "https://evisa.rop.gov.om/en/types-of-visa"
+     },
+     {
+      "name": "Oman e-government (gov.om): Get Visit Visa Extension",
+      "url": "https://gov.om/en/w/get-visit-visa-extension-"
+     }
+    ],
+    "sources": [
+     "https://evisa.rop.gov.om/en/types-of-visa?p_p_id=ViewVisaTypes_WAR_viewvisawizardportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_count=1&_ViewVisaTypes_WAR_viewvisawizardportlet_myaction=viewVisaType&visaType=3",
+     "https://gov.om/en/w/get-visit-visa-extension-",
+     "https://www.rop.gov.om/onlineservices/ExitPenaltyPayment/en/",
+     "https://evisa.rop.gov.om/Evisa-home-theme/faq_pages/faq_en.html",
+     "https://www.rop.gov.om/OnlineServices/eVisa/en/",
+     "https://evisa.rop.gov.om/eVisaSponsoredUnsponsored/help/en/Apply%20for%20Sponsored%20Visa%20v6/Apply_for_Sponsored_Visa_v6/ApplyforSponsoredVisav6.htm"
+    ],
+    "fees": [
+     {
+      "item": "Family visit visa extension",
+      "amount": 20,
+      "currency": "OMR"
+     }
+    ],
+    "text": {
+     "en": {
+      "summary": "The Family Visit Visa lets your relatives visit you in Oman for up to 3 months. You, the resident, sponsor them and apply online on the Royal Oman Police (ROP) eVisa website.",
+      "checklist": [
+       "Your valid Oman Civil Number (resident card)",
+       "Your eVisa sponsor account login",
+       "Family member's passport (new passport, not an extended one)",
+       "Clear photo of the family member (.jpeg, .jpg or .png)",
+       "Other documents the eVisa system asks for (each file 512 KB or smaller)",
+       "A bank card for online payment"
+      ],
+      "who": [
+       "Relatives of a foreign worker who lives in Oman can get this visa.",
+       "You (the resident) apply, and you are responsible for the visitor.",
+       "The sponsor must live in Oman. Only residents of Oman can register as sponsors on ROP eVisa.",
+       "The sponsor needs a valid Civil Number.",
+       "Minimum salary and exactly which relatives are allowed: no official page we could read states these. Check with ROP before you apply."
+      ],
+      "documents": [
+       "A copy of the family member's passport.",
+       "A passport with an extended validity is not accepted. Use a new passport.",
+       "Other documents asked for in the online form. The eVisa system shows the list for your visa type.",
+       "Photo files must be .jpeg, .jpg or .png.",
+       "Other files can be .jpeg, .jpg, .png or .pdf.",
+       "Each file must be 512 KB or smaller.",
+       "Some documents (marked with an eye icon) must be shown to an ROP officer for checking."
+      ],
+      "steps": [
+       "If you are new, register as a sponsor on evisa.rop.gov.om with your Civil Number.",
+       "Go to evisa.rop.gov.om and log in with \"PRO / Sponsor login\".",
+       "Click \"Apply for Sponsored Visa\".",
+       "Choose the sponsor. In the pop-up, choose \"New visa (applicant has no current visa)\". Click \"Next\".",
+       "Choose the Visa Type \"Family Visit Visa\" (or use the Wizard). Click \"Next\", then \"OK\".",
+       "Fill in the travel document (passport) details and applicant details. Fields with * are required. Non-Arab passports: write everything in English. Click \"Next\".",
+       "Fill in the additional details the form asks for. Click \"Next\".",
+       "Upload each required document with \"Browse\". Click \"Next\".",
+       "Check all details. Use \"Edit\" to fix mistakes. Click \"Next\".",
+       "Read the declaration and click \"OK\". False information can make you legally responsible.",
+       "Tick the application and click \"Submit and pay\". Click \"OK\" to go to the payment page.",
+       "Enter cardholder and card details and click \"Pay\". (To pay later, click \"Cancel Order\" and use \"Re-payment\" later.)",
+       "Download the receipt (PDF) and keep the Payment Transaction Reference Number. You also get an email and SMS.",
+       "Wait for ROP to check the application. You get an email and SMS when it is approved, rejected, or needs more information.",
+       "To see the status, log in and click \"Find Visa Application\"."
+      ],
+      "processing": "ROP says it handles visas as fast as possible. Apply at least 4 days before travel.",
+      "validity": "Your relative can stay in Oman for up to 3 months. The visa can be extended once, for up to 1 more month. No official page we could read says if it is single or multiple entry.",
+      "after": [
+       "Your relative must leave Oman before the visa (or extension) ends.",
+       "A valid visa does not guarantee entry. Officers at the border can still refuse entry."
+      ],
+      "extend": [
+       "You can ask ROP to extend the visit visa before it ends. Fee: OMR 20.",
+       "The passport must be valid for at least 6 months.",
+       "A fine is charged if the visitor stays more than 24 hours after the visa ends.",
+       "Fine amounts: no official page we could read states them. The eVisa system shows any fines before you pay."
+      ],
+      "mistakes": [
+       "Using a passport with an extended validity. It is not accepted.",
+       "Wrong file type or files bigger than 512 KB.",
+       "Staying after the visa ends. A fine starts after 24 hours.",
+       "ROP can reject an application without giving a reason.",
+       "Paying the fee does not guarantee a visa."
+      ],
+      "notes": [
+       "Fees on eVisa can include a visa fee, a transaction fee and fines (for example overstay fines). The amounts show in the system before you pay.",
+       "Visa holders must follow the laws of Oman.",
+       "Help from ROP eVisa (24 hours): call 80080011 (free, inside Oman) or +968 22848200 (outside Oman), or email Info-OmaneVisa@rop.gov.om."
+      ],
+      "fee_items": {}
+     },
+     "ar": {
+      "summary": "تسمح تأشيرة الزيارة العائلية لأقاربك بزيارتك في عُمان لمدة تصل إلى 3 أشهر. أنت المقيم تكفلهم وتقدّم الطلب إلكترونياً في موقع eVisa التابع لشرطة عُمان السلطانية (ROP).",
+      "checklist": [
+       "رقمك المدني العُماني ساري (بطاقة المقيم)",
+       "بيانات دخول حساب الكفيل في eVisa",
+       "جواز سفر فرد الأسرة (جواز جديد، ليس جوازاً مُمدداً)",
+       "صورة واضحة لفرد الأسرة (.jpeg أو .jpg أو .png)",
+       "وثائق أخرى يطلبها نظام eVisa (كل ملف 512 KB أو أقل)",
+       "بطاقة بنكية للدفع عبر الإنترنت"
+      ],
+      "who": [
+       "يمكن لأقارب العامل الأجنبي المقيم في عُمان الحصول على هذه التأشيرة.",
+       "أنت (المقيم) تقدّم الطلب، وأنت مسؤول عن الزائر.",
+       "يجب أن يعيش الكفيل في عُمان. فقط المقيمون في عُمان يمكنهم التسجيل ككفلاء في ROP eVisa.",
+       "يحتاج الكفيل رقماً مدنياً سارياً.",
+       "الحد الأدنى للراتب ودرجة القرابة المسموح بها بالضبط: لم نجد صفحة رسمية تذكرها. تحقق من شرطة عُمان السلطانية قبل التقديم."
+      ],
+      "documents": [
+       "نسخة من جواز سفر فرد الأسرة.",
+       "الجواز المُمددة صلاحيته غير مقبول. استخدم جوازاً جديداً.",
+       "وثائق أخرى يطلبها النموذج الإلكتروني. نظام eVisa يعرض القائمة حسب نوع تأشيرتك.",
+       "ملفات الصور يجب أن تكون .jpeg أو .jpg أو .png.",
+       "الملفات الأخرى يمكن أن تكون .jpeg أو .jpg أو .png أو .pdf.",
+       "كل ملف يجب أن يكون 512 KB أو أقل.",
+       "بعض الوثائق (عليها علامة العين) يجب أن تُعرض على موظف شرطة عُمان السلطانية للتحقق منها."
+      ],
+      "steps": [
+       "إذا كنت جديداً، سجّل ككفيل في evisa.rop.gov.om برقمك المدني.",
+       "اذهب إلى evisa.rop.gov.om وسجّل الدخول عبر «PRO / Sponsor login».",
+       "اضغط «Apply for Sponsored Visa» (طلب تأشيرة بكفالة).",
+       "اختر الكفيل. في النافذة المنبثقة، اختر «New visa (applicant has no current visa)» (تأشيرة جديدة، ليس لدى مقدم الطلب تأشيرة حالية). اضغط «Next».",
+       "اختر نوع التأشيرة \"Family Visit Visa\" (زيارة عائلية) (أو استخدم المساعد Wizard). اضغط \"Next\" ثم \"OK\".",
+       "املأ بيانات وثيقة السفر (الجواز) وبيانات مقدم الطلب. الحقول التي عليها * مطلوبة. الجوازات غير العربية: اكتب كل شيء بالإنجليزية. اضغط «Next».",
+       "املأ البيانات الإضافية التي يطلبها النموذج. اضغط «Next».",
+       "ارفع كل وثيقة مطلوبة عبر «Browse». اضغط «Next».",
+       "راجع كل البيانات. استخدم «Edit» لتصحيح الأخطاء. اضغط «Next».",
+       "اقرأ الإقرار واضغط «OK». المعلومات الخاطئة قد تجعلك مسؤولاً قانونياً.",
+       "ضع علامة على الطلب واضغط «Submit and pay» (إرسال ودفع). اضغط «OK» للذهاب إلى صفحة الدفع.",
+       "أدخل بيانات حامل البطاقة والبطاقة واضغط «Pay». (للدفع لاحقاً، اضغط «Cancel Order» واستخدم «Re-payment» لاحقاً.)",
+       "نزّل الإيصال (PDF) واحتفظ برقم مرجع عملية الدفع (Payment Transaction Reference Number). تصلك أيضاً رسالة بريد إلكتروني ورسالة نصية SMS.",
+       "انتظر حتى تراجع شرطة عُمان السلطانية الطلب. تصلك رسالة بريد إلكتروني و SMS عند الموافقة أو الرفض أو طلب معلومات إضافية.",
+       "لمعرفة الحالة، سجّل الدخول واضغط «Find Visa Application» (البحث عن طلب تأشيرة)."
+      ],
+      "processing": "تقول شرطة عُمان السلطانية إنها تنجز التأشيرات بأسرع وقت ممكن. قدّم الطلب قبل السفر بـ 4 أيام على الأقل.",
+      "validity": "يمكن لقريبك البقاء في عُمان حتى 3 أشهر. يمكن تمديد التأشيرة مرة واحدة لمدة لا تزيد على شهر. لم نجد صفحة رسمية تذكر إن كانت لدخول واحد أو متعدد.",
+      "after": [
+       "يجب أن يغادر قريبك عُمان قبل انتهاء التأشيرة (أو التمديد).",
+       "التأشيرة السارية لا تضمن الدخول. يمكن لموظفي الحدود رفض الدخول."
+      ],
+      "extend": [
+       "يمكنك طلب تمديد تأشيرة الزيارة من شرطة عُمان السلطانية قبل انتهائها. الرسوم: 20 OMR.",
+       "يجب أن يكون جواز السفر سارياً 6 أشهر على الأقل.",
+       "تُفرض غرامة إذا بقي الزائر أكثر من 24 ساعة بعد انتهاء التأشيرة.",
+       "مبالغ الغرامات: لم نجد صفحة رسمية تذكرها. يعرض نظام eVisa أي غرامات قبل الدفع."
+      ],
+      "mistakes": [
+       "استخدام جواز مُمددة صلاحيته. هو غير مقبول.",
+       "نوع ملف خاطئ أو ملفات أكبر من 512 KB.",
+       "البقاء بعد انتهاء التأشيرة. تبدأ الغرامة بعد 24 ساعة.",
+       "يمكن لشرطة عُمان السلطانية رفض الطلب بدون ذكر السبب.",
+       "دفع الرسوم لا يضمن الحصول على التأشيرة."
+      ],
+      "notes": [
+       "الرسوم في eVisa قد تشمل رسوم التأشيرة ورسوم المعاملة والغرامات (مثل غرامات التأخر). تظهر المبالغ في النظام قبل الدفع.",
+       "يجب على حاملي التأشيرة الالتزام بقوانين عُمان.",
+       "المساعدة من ROP eVisa (24 ساعة): اتصل على 80080011 (مجاني، داخل عُمان) أو +968 22848200 (خارج عُمان)، أو راسل Info-OmaneVisa@rop.gov.om."
+      ],
+      "fee_items": {
+       "Family visit visa extension": "تمديد تأشيرة الزيارة العائلية"
+      }
+     },
+     "hi": {
+      "summary": "Family Visit Visa से आपके रिश्तेदार ओमान में आपसे मिलने 3 महीने तक आ सकते हैं। आप (रेज़िडेंट) उनके स्पॉन्सर होते हैं और Royal Oman Police (ROP) की eVisa वेबसाइट पर ऑनलाइन अप्लाई करते हैं।",
+      "checklist": [
+       "आपका वैध Oman Civil Number (रेज़िडेंट कार्ड)",
+       "आपके eVisa स्पॉन्सर अकाउंट का लॉग इन",
+       "परिवार के सदस्य का पासपोर्ट (नया पासपोर्ट, बढ़ाई गई वैधता वाला नहीं)",
+       "परिवार के सदस्य की साफ फोटो (.jpeg, .jpg या .png)",
+       "eVisa सिस्टम जो दूसरे कागज़ माँगे (हर फाइल 512 KB या उससे छोटी)",
+       "ऑनलाइन पेमेंट के लिए बैंक कार्ड"
+      ],
+      "who": [
+       "ओमान में रहने वाले विदेशी कामगार के रिश्तेदार यह वीज़ा ले सकते हैं।",
+       "अर्जी आप (रेज़िडेंट) देते हैं, और मेहमान की ज़िम्मेदारी आपकी होती है।",
+       "स्पॉन्सर Oman में रहता हो। सिर्फ Oman के रेज़िडेंट ही ROP eVisa पर स्पॉन्सर के रूप में रजिस्टर कर सकते हैं।",
+       "स्पॉन्सर के पास वैध Civil Number होना चाहिए।",
+       "न्यूनतम सैलरी और ठीक-ठीक कौन से रिश्तेदार आ सकते हैं: किसी सरकारी पेज पर हमें नहीं मिला। अप्लाई करने से पहले ROP से पूछें।"
+      ],
+      "documents": [
+       "परिवार के सदस्य के पासपोर्ट की कॉपी।",
+       "बढ़ाई गई वैधता (extended validity) वाला पासपोर्ट नहीं माना जाता। नया पासपोर्ट इस्तेमाल करें।",
+       "ऑनलाइन फॉर्म में माँगे गए दूसरे कागज़। eVisa सिस्टम आपके वीज़ा टाइप के हिसाब से लिस्ट दिखाता है।",
+       "फोटो फाइल .jpeg, .jpg या .png होनी चाहिए।",
+       "दूसरी फाइलें .jpeg, .jpg, .png या .pdf हो सकती हैं।",
+       "हर फाइल 512 KB या उससे छोटी होनी चाहिए।",
+       "कुछ कागज़ (जिन पर आँख का निशान हो) जाँच के लिए ROP अधिकारी को दिखाने होंगे।"
+      ],
+      "steps": [
+       "अगर आप नए हैं, तो अपने Civil Number से evisa.rop.gov.om पर स्पॉन्सर के रूप में रजिस्टर करें।",
+       "evisa.rop.gov.om पर जाएँ और \"PRO / Sponsor login\" से लॉग इन करें।",
+       "\"Apply for Sponsored Visa\" पर क्लिक करें।",
+       "स्पॉन्सर चुनें। पॉप-अप में \"New visa (applicant has no current visa)\" चुनें। \"Next\" पर क्लिक करें।",
+       "Visa Type \"Family Visit Visa\" चुनें (या Wizard इस्तेमाल करें)। \"Next\" दबाएँ, फिर \"OK\"।",
+       "ट्रैवल डॉक्यूमेंट (पासपोर्ट) और अप्लाई करने वाले की जानकारी भरें। * वाले खाने ज़रूरी हैं। गैर-अरब पासपोर्ट: सब कुछ अंग्रेज़ी में लिखें। \"Next\" पर क्लिक करें।",
+       "फॉर्म जो और जानकारी माँगे वह भरें। \"Next\" पर क्लिक करें।",
+       "\"Browse\" से हर ज़रूरी कागज़ अपलोड करें। \"Next\" पर क्लिक करें।",
+       "सारी जानकारी जाँचें। गलती ठीक करने के लिए \"Edit\" इस्तेमाल करें। \"Next\" पर क्लिक करें।",
+       "घोषणा (declaration) पढ़ें और \"OK\" पर क्लिक करें। गलत जानकारी देने पर आप कानूनी रूप से ज़िम्मेदार हो सकते हैं।",
+       "एप्लीकेशन पर टिक करें और \"Submit and pay\" पर क्लिक करें। पेमेंट पेज पर जाने के लिए \"OK\" पर क्लिक करें।",
+       "कार्ड वाले का नाम और कार्ड की जानकारी डालें और \"Pay\" पर क्लिक करें। (बाद में भरने के लिए \"Cancel Order\" पर क्लिक करें और बाद में \"Re-payment\" इस्तेमाल करें।)",
+       "रसीद (PDF) डाउनलोड करें और Payment Transaction Reference Number संभाल कर रखें। आपको ईमेल और SMS भी मिलता है।",
+       "ROP के एप्लीकेशन जाँचने का इंतज़ार करें। मंज़ूर होने, रिजेक्ट होने, या और जानकारी चाहिए होने पर आपको ईमेल और SMS मिलता है।",
+       "स्टेटस देखने के लिए लॉग इन करें और \"Find Visa Application\" पर क्लिक करें।"
+      ],
+      "processing": "ROP कहता है कि वह वीज़ा जितना जल्दी हो सके देता है। यात्रा से कम से कम 4 दिन पहले अप्लाई करें।",
+      "validity": "आपका रिश्तेदार ओमान में 3 महीने तक रह सकता है। वीज़ा एक बार, 1 महीने तक और बढ़ाया जा सकता है। यह सिंगल एंट्री है या मल्टीपल एंट्री, यह किसी सरकारी पेज पर हमें नहीं मिला।",
+      "after": [
+       "वीज़ा (या एक्सटेंशन) खत्म होने से पहले आपके रिश्तेदार को ओमान छोड़ना होगा।",
+       "वैध वीज़ा होने से देश में आने की गारंटी नहीं है। बॉर्डर पर अधिकारी फिर भी आने से मना कर सकते हैं।"
+      ],
+      "extend": [
+       "वीज़ा खत्म होने से पहले आप ROP से विज़िट वीज़ा बढ़ाने की अर्जी दे सकते हैं। फीस: OMR 20।",
+       "पासपोर्ट कम से कम 6 महीने वैध होना चाहिए।",
+       "वीज़ा खत्म होने के बाद मेहमान 24 घंटे से ज़्यादा रुके तो जुर्माना लगता है।",
+       "जुर्माने की रकम: किसी सरकारी पेज पर हमें नहीं मिली। पेमेंट से पहले eVisa सिस्टम हर जुर्माना दिखाता है।"
+      ],
+      "mistakes": [
+       "बढ़ाई गई वैधता वाला पासपोर्ट इस्तेमाल करना। यह नहीं माना जाता।",
+       "गलत फाइल टाइप या 512 KB से बड़ी फाइलें।",
+       "वीज़ा खत्म होने के बाद रुकना। 24 घंटे बाद जुर्माना शुरू हो जाता है।",
+       "ROP बिना कारण बताए एप्लीकेशन रिजेक्ट कर सकता है।",
+       "फीस भरने से वीज़ा मिलने की गारंटी नहीं होती।"
+      ],
+      "notes": [
+       "eVisa पर फीस में वीज़ा फीस, ट्रांज़ैक्शन फीस और जुर्माने (जैसे ज़्यादा रुकने का जुर्माना) शामिल हो सकते हैं। पैसे भरने से पहले सिस्टम में रकम दिखती है।",
+       "वीज़ा वालों को Oman के कानून मानने होंगे।",
+       "ROP eVisa से मदद (24 घंटे): 80080011 पर कॉल करें (फ्री, Oman के अंदर) या +968 22848200 (Oman के बाहर), या Info-OmaneVisa@rop.gov.om पर ईमेल करें।"
+      ],
+      "fee_items": {
+       "Family visit visa extension": "फैमिली विज़िट वीज़ा एक्सटेंशन"
+      }
+     },
+     "ml": {
+      "summary": "Family Visit Visa വഴി നിങ്ങളുടെ ബന്ധുക്കൾക്ക് 3 മാസം വരെ ഒമാനിൽ നിങ്ങളെ സന്ദർശിക്കാം. റെസിഡന്റായ നിങ്ങൾ അവരെ സ്പോൺസർ ചെയ്ത് Royal Oman Police (ROP) eVisa വെബ്സൈറ്റിൽ ഓൺലൈനായി അപേക്ഷിക്കുന്നു.",
+      "checklist": [
+       "നിങ്ങളുടെ വാലിഡ് ഒമാൻ Civil Number (റസിഡന്റ് കാർഡ്)",
+       "നിങ്ങളുടെ eVisa സ്പോൺസർ അക്കൗണ്ട് ലോഗിൻ",
+       "കുടുംബാംഗത്തിന്റെ പാസ്പോർട്ട് (പുതിയ പാസ്പോർട്ട്, കാലാവധി നീട്ടിയതല്ല)",
+       "കുടുംബാംഗത്തിന്റെ വ്യക്തമായ ഫോട്ടോ (.jpeg, .jpg അല്ലെങ്കിൽ .png)",
+       "eVisa സിസ്റ്റം ചോദിക്കുന്ന മറ്റ് രേഖകൾ (ഓരോ ഫയലും 512 KB-യോ അതിൽ കുറവോ)",
+       "ഓൺലൈനായി പണം അടയ്ക്കാൻ ബാങ്ക് കാർഡ്"
+      ],
+      "who": [
+       "ഒമാനിൽ താമസിക്കുന്ന വിദേശ ജോലിക്കാരന്റെ ബന്ധുക്കൾക്ക് ഈ വിസ കിട്ടും.",
+       "അപേക്ഷിക്കുന്നത് നിങ്ങളാണ് (റെസിഡന്റ്); സന്ദർശകന്റെ ഉത്തരവാദിത്തവും നിങ്ങൾക്കാണ്.",
+       "സ്പോൺസർ ഒമാനിൽ താമസിക്കുന്ന ആളായിരിക്കണം. ഒമാനിലെ റസിഡന്റുകൾക്ക് മാത്രമേ ROP eVisa-യിൽ സ്പോൺസറായി രജിസ്റ്റർ ചെയ്യാൻ പറ്റൂ.",
+       "സ്പോൺസർക്ക് വാലിഡ് Civil Number വേണം.",
+       "കുറഞ്ഞ ശമ്പളവും കൃത്യമായി ഏതൊക്കെ ബന്ധുക്കൾക്ക് വരാമെന്നതും: ഒരു ഔദ്യോഗിക പേജിലും കണ്ടില്ല. അപേക്ഷിക്കുന്നതിന് മുമ്പ് ROP-യോട് ചോദിക്കുക."
+      ],
+      "documents": [
+       "കുടുംബാംഗത്തിന്റെ പാസ്പോർട്ട് കോപ്പി.",
+       "കാലാവധി നീട്ടിയ പാസ്പോർട്ട് സ്വീകരിക്കില്ല. പുതിയ പാസ്പോർട്ട് ഉപയോഗിക്കുക.",
+       "ഓൺലൈൻ ഫോമിൽ ചോദിക്കുന്ന മറ്റ് രേഖകൾ. നിങ്ങളുടെ വിസ ടൈപ്പിന് വേണ്ട ലിസ്റ്റ് eVisa സിസ്റ്റം കാണിക്കും.",
+       "ഫോട്ടോ ഫയലുകൾ .jpeg, .jpg അല്ലെങ്കിൽ .png ആയിരിക്കണം.",
+       "മറ്റ് ഫയലുകൾ .jpeg, .jpg, .png അല്ലെങ്കിൽ .pdf ആകാം.",
+       "ഓരോ ഫയലും 512 KB-യോ അതിൽ കുറവോ ആയിരിക്കണം.",
+       "ചില രേഖകൾ (കണ്ണിന്റെ ഐക്കൺ ഉള്ളവ) പരിശോധനയ്ക്കായി ROP ഉദ്യോഗസ്ഥനെ കാണിക്കണം."
+      ],
+      "steps": [
+       "നിങ്ങൾ പുതിയ ആളാണെങ്കിൽ, Civil Number ഉപയോഗിച്ച് evisa.rop.gov.om-ൽ സ്പോൺസറായി രജിസ്റ്റർ ചെയ്യുക.",
+       "evisa.rop.gov.om-ൽ പോയി \"PRO / Sponsor login\" വഴി ലോഗിൻ ചെയ്യുക.",
+       "\"Apply for Sponsored Visa\" ക്ലിക്ക് ചെയ്യുക.",
+       "സ്പോൺസറെ തിരഞ്ഞെടുക്കുക. വരുന്ന പോപ്പ്-അപ്പിൽ \"New visa (applicant has no current visa)\" തിരഞ്ഞെടുക്കുക. \"Next\" ക്ലിക്ക് ചെയ്യുക.",
+       "Visa Type \"Family Visit Visa\" തിരഞ്ഞെടുക്കുക (അല്ലെങ്കിൽ Wizard ഉപയോഗിക്കുക). \"Next\" അമർത്തുക, പിന്നെ \"OK\".",
+       "ട്രാവൽ ഡോക്യുമെന്റ് (പാസ്പോർട്ട്) വിവരങ്ങളും അപേക്ഷകന്റെ വിവരങ്ങളും പൂരിപ്പിക്കുക. * ഉള്ള കോളങ്ങൾ നിർബന്ധമാണ്. അറബ് അല്ലാത്ത പാസ്പോർട്ട് ആണെങ്കിൽ എല്ലാം ഇംഗ്ലീഷിൽ എഴുതുക. \"Next\" ക്ലിക്ക് ചെയ്യുക.",
+       "ഫോം ചോദിക്കുന്ന കൂടുതൽ വിവരങ്ങൾ പൂരിപ്പിക്കുക. \"Next\" ക്ലിക്ക് ചെയ്യുക.",
+       "\"Browse\" ഉപയോഗിച്ച് വേണ്ട ഓരോ രേഖയും അപ്‌ലോഡ് ചെയ്യുക. \"Next\" ക്ലിക്ക് ചെയ്യുക.",
+       "എല്ലാ വിവരങ്ങളും ഒത്തുനോക്കുക. തെറ്റ് തിരുത്താൻ \"Edit\" ഉപയോഗിക്കുക. \"Next\" ക്ലിക്ക് ചെയ്യുക.",
+       "ഡിക്ലറേഷൻ വായിച്ച് \"OK\" ക്ലിക്ക് ചെയ്യുക. തെറ്റായ വിവരം കൊടുത്താൽ നിങ്ങൾ നിയമപരമായി ഉത്തരവാദിയാകാം.",
+       "അപേക്ഷ ടിക്ക് ചെയ്ത് \"Submit and pay\" ക്ലിക്ക് ചെയ്യുക. പേയ്മെന്റ് പേജിലേക്ക് പോകാൻ \"OK\" ക്ലിക്ക് ചെയ്യുക.",
+       "കാർഡ് ഉടമയുടെയും കാർഡിന്റെയും വിവരങ്ങൾ കൊടുത്ത് \"Pay\" ക്ലിക്ക് ചെയ്യുക. (പിന്നീട് അടയ്ക്കാൻ \"Cancel Order\" ക്ലിക്ക് ചെയ്ത്, പിന്നീട് \"Re-payment\" ഉപയോഗിക്കുക.)",
+       "രസീത് (PDF) ഡൗൺലോഡ് ചെയ്ത് Payment Transaction Reference Number സൂക്ഷിച്ച് വെക്കുക. ഇമെയിലും SMS-ഉം കിട്ടും.",
+       "ROP അപേക്ഷ പരിശോധിക്കുന്നത് വരെ കാത്തിരിക്കുക. അപ്രൂവ് ആകുമ്പോഴോ, തള്ളുമ്പോഴോ, കൂടുതൽ വിവരം വേണ്ടിവരുമ്പോഴോ ഇമെയിലും SMS-ഉം വരും.",
+       "സ്റ്റാറ്റസ് കാണാൻ ലോഗിൻ ചെയ്ത് \"Find Visa Application\" ക്ലിക്ക് ചെയ്യുക."
+      ],
+      "processing": "കഴിയുന്നത്ര വേഗം വിസ നൽകുമെന്ന് ROP പറയുന്നു. യാത്രയ്ക്ക് കുറഞ്ഞത് 4 ദിവസം മുമ്പ് അപേക്ഷിക്കുക.",
+      "validity": "നിങ്ങളുടെ ബന്ധുവിന് 3 മാസം വരെ ഒമാനിൽ താമസിക്കാം. വിസ ഒരിക്കൽ, പരമാവധി 1 മാസം കൂടി നീട്ടാം. സിംഗിൾ എൻട്രിയാണോ മൾട്ടിപ്പിൾ എൻട്രിയാണോ എന്ന് ഒരു ഔദ്യോഗിക പേജിലും കണ്ടില്ല.",
+      "after": [
+       "വിസ (അല്ലെങ്കിൽ നീട്ടിയ കാലാവധി) തീരുന്നതിന് മുമ്പ് നിങ്ങളുടെ ബന്ധു ഒമാൻ വിടണം.",
+       "വാലിഡ് വിസ ഉണ്ടെങ്കിലും രാജ്യത്ത് കയറാൻ ഉറപ്പില്ല. ബോർഡറിലെ ഉദ്യോഗസ്ഥർക്ക് ഇപ്പോഴും പ്രവേശനം നിഷേധിക്കാം."
+      ],
+      "extend": [
+       "വിസിറ്റ് വിസ തീരുന്നതിന് മുമ്പ് നീട്ടാൻ ROP-യോട് അപേക്ഷിക്കാം. ഫീസ്: OMR 20.",
+       "പാസ്‌പോർട്ടിന് കുറഞ്ഞത് 6 മാസം കാലാവധി വേണം.",
+       "വിസ തീർന്നശേഷം സന്ദർശകൻ 24 മണിക്കൂറിൽ കൂടുതൽ താമസിച്ചാൽ പിഴയുണ്ട്.",
+       "പിഴത്തുക: ഒരു ഔദ്യോഗിക പേജിലും കണ്ടില്ല. പണം അടയ്ക്കുന്നതിന് മുമ്പ് eVisa സിസ്റ്റം പിഴകൾ കാണിക്കും."
+      ],
+      "mistakes": [
+       "കാലാവധി നീട്ടിയ പാസ്പോർട്ട് ഉപയോഗിക്കുന്നത്. അത് സ്വീകരിക്കില്ല.",
+       "തെറ്റായ ഫയൽ ടൈപ്പ്, അല്ലെങ്കിൽ 512 KB-യിൽ കൂടുതലുള്ള ഫയലുകൾ.",
+       "വിസ തീർന്നശേഷം താമസിക്കുന്നത്. 24 മണിക്കൂർ കഴിഞ്ഞാൽ പിഴ തുടങ്ങും.",
+       "കാരണം പറയാതെ തന്നെ ROP-ക്ക് അപേക്ഷ തള്ളാം.",
+       "ഫീസ് അടച്ചതുകൊണ്ട് വിസ ഉറപ്പില്ല."
+      ],
+      "notes": [
+       "eVisa-യിലെ ഫീസിൽ വിസ ഫീസ്, ട്രാൻസാക്ഷൻ ഫീസ്, ഫൈൻ (ഉദാഹരണത്തിന് ഓവർസ്റ്റേ ഫൈൻ) എന്നിവ ഉണ്ടാകാം. പണം അടയ്ക്കുന്നതിന് മുമ്പ് തുക സിസ്റ്റത്തിൽ കാണിക്കും.",
+       "വിസ ഉള്ളവർ ഒമാനിലെ നിയമങ്ങൾ പാലിക്കണം.",
+       "ROP eVisa സഹായം (24 മണിക്കൂറും): 80080011 (ഫ്രീ, ഒമാന് അകത്ത്) അല്ലെങ്കിൽ +968 22848200 (ഒമാന് പുറത്ത്) വിളിക്കുക, അല്ലെങ്കിൽ Info-OmaneVisa@rop.gov.om-ലേക്ക് ഇമെയിൽ അയയ്ക്കുക."
+      ],
+      "fee_items": {
+       "Family visit visa extension": "ഫാമിലി വിസിറ്റ് വിസ നീട്ടൽ"
+      }
+     },
+     "ne": {
+      "summary": "Family Visit Visa ले तपाईंका आफन्तलाई ओमानमा 3 महिनासम्म तपाईंलाई भेट्न आउन दिन्छ। तपाईं (रेसिडेन्ट) स्पोन्सर हुनुहुन्छ र Royal Oman Police (ROP) को eVisa वेबसाइटमा अनलाइन आवेदन गर्नुहुन्छ।",
+      "checklist": [
+       "तपाईंको मान्य Oman Civil Number (resident card)",
+       "तपाईंको eVisa sponsor खाताको लगइन",
+       "परिवारको सदस्यको पासपोर्ट (नयाँ पासपोर्ट, म्याद थपेको होइन)",
+       "परिवारको सदस्यको सफा फोटो (.jpeg, .jpg वा .png)",
+       "eVisa प्रणालीले मागेका अरू कागजात (हरेक फाइल 512 KB वा सानो)",
+       "अनलाइन भुक्तानीका लागि बैंक कार्ड"
+      ],
+      "who": [
+       "ओमानमा बस्ने विदेशी कामदारका आफन्तले यो भिसा पाउन सक्छन्।",
+       "आवेदन तपाईं (रेसिडेन्ट) ले दिनुहुन्छ, र आगन्तुकको जिम्मेवारी तपाईंको हुन्छ।",
+       "sponsor ओमानमा बस्नुपर्छ। ओमानका बासिन्दा मात्र ROP eVisa मा sponsor का रूपमा दर्ता हुन सक्छन्।",
+       "sponsor सँग मान्य Civil Number हुनुपर्छ।",
+       "न्यूनतम तलब र ठ्याक्कै कुन आफन्त आउन पाउँछन्: हामीले पढ्न सकेको कुनै सरकारी पेजमा छैन। आवेदन गर्नुअघि ROP सँग सोध्नुहोस्।"
+      ],
+      "documents": [
+       "परिवारको सदस्यको पासपोर्टको प्रतिलिपि।",
+       "म्याद थपेको पासपोर्ट मान्य हुँदैन। नयाँ पासपोर्ट प्रयोग गर्नुहोस्।",
+       "अनलाइन फारमले मागेका अरू कागजात। eVisa प्रणालीले तपाईंको भिसा प्रकारका लागि सूची देखाउँछ।",
+       "फोटो फाइल .jpeg, .jpg वा .png हुनुपर्छ।",
+       "अरू फाइल .jpeg, .jpg, .png वा .pdf हुन सक्छन्।",
+       "हरेक फाइल 512 KB वा सानो हुनुपर्छ।",
+       "केही कागजात (आँखाको चिन्ह भएका) जाँचका लागि ROP अधिकारीलाई देखाउनुपर्छ।"
+      ],
+      "steps": [
+       "नयाँ हो भने, आफ्नो Civil Number ले evisa.rop.gov.om मा sponsor का रूपमा दर्ता गर्नुहोस्।",
+       "evisa.rop.gov.om मा जानुहोस् र \"PRO / Sponsor login\" बाट लगइन गर्नुहोस्।",
+       "\"Apply for Sponsored Visa\" थिच्नुहोस्।",
+       "sponsor छान्नुहोस्। खुलेको सानो झ्यालमा \"New visa (applicant has no current visa)\" छान्नुहोस्। \"Next\" थिच्नुहोस्।",
+       "Visa Type \"Family Visit Visa\" छान्नुहोस् (वा Wizard प्रयोग गर्नुहोस्)। \"Next\" थिच्नुहोस्, अनि \"OK\"।",
+       "यात्रा कागजात (पासपोर्ट) को विवरण र आवेदकको विवरण भर्नुहोस्। * भएका ठाउँ भर्नैपर्छ। अरब नभएका पासपोर्ट: सबै अंग्रेजीमा लेख्नुहोस्। \"Next\" थिच्नुहोस्।",
+       "फारमले मागेका थप विवरण भर्नुहोस्। \"Next\" थिच्नुहोस्।",
+       "चाहिने हरेक कागजात \"Browse\" बाट अपलोड गर्नुहोस्। \"Next\" थिच्नुहोस्।",
+       "सबै विवरण जाँच्नुहोस्। गल्ती सच्याउन \"Edit\" प्रयोग गर्नुहोस्। \"Next\" थिच्नुहोस्।",
+       "घोषणा (declaration) पढ्नुहोस् र \"OK\" थिच्नुहोस्। झुटो जानकारी दिए तपाईं कानुनी रूपमा जिम्मेवार हुन सक्नुहुन्छ।",
+       "आवेदनमा टिक लगाउनुहोस् र \"Submit and pay\" थिच्नुहोस्। भुक्तानी पेजमा जान \"OK\" थिच्नुहोस्।",
+       "कार्डधनी र कार्डको विवरण हाल्नुहोस् र \"Pay\" थिच्नुहोस्। (पछि तिर्न, \"Cancel Order\" थिच्नुहोस् र पछि \"Re-payment\" प्रयोग गर्नुहोस्।)",
+       "रसिद (PDF) डाउनलोड गर्नुहोस् र Payment Transaction Reference Number राख्नुहोस्। तपाईंलाई इमेल र SMS पनि आउँछ।",
+       "ROP ले आवेदन जाँचुन्जेल पर्खनुहोस्। स्वीकृत, अस्वीकृत, वा थप जानकारी चाहिँदा तपाईंलाई इमेल र SMS आउँछ।",
+       "स्थिति हेर्न, लगइन गरेर \"Find Visa Application\" थिच्नुहोस्।"
+      ],
+      "processing": "ROP ले भिसा सकेसम्म छिटो दिने भन्छ। यात्राभन्दा कम्तीमा 4 दिन अगाडि आवेदन दिनुहोस्।",
+      "validity": "तपाईंका आफन्त ओमानमा 3 महिनासम्म बस्न सक्छन्। भिसा एक पटक, 1 महिनासम्म थप गर्न सकिन्छ। यो सिंगल वा मल्टिपल इन्ट्री हो भनेर कुनै सरकारी पेजमा भेटिएन।",
+      "after": [
+       "भिसा (वा थपिएको म्याद) सकिनुअघि तपाईंका आफन्तले ओमान छोड्नुपर्छ।",
+       "मान्य भिसा भए पनि प्रवेशको ग्यारेन्टी हुँदैन। सीमामा अधिकारीले प्रवेश रोक्न सक्छन्।"
+      ],
+      "extend": [
+       "भिजिट भिसा सकिनुअघि ROP सँग म्याद थपको अनुरोध गर्न सक्नुहुन्छ। शुल्क: OMR 20।",
+       "राहदानी कम्तीमा 6 महिना मान्य हुनुपर्छ।",
+       "भिसा सकिएपछि आगन्तुक 24 घण्टाभन्दा बढी बसे जरिवाना लाग्छ।",
+       "जरिवानाको रकम: हामीले पढ्न सकेको कुनै सरकारी पेजमा छैन। भुक्तानी गर्नुअघि eVisa प्रणालीले जरिवाना देखाउँछ।"
+      ],
+      "mistakes": [
+       "म्याद थपेको पासपोर्ट प्रयोग गर्नु। यो मान्य हुँदैन।",
+       "गलत प्रकारको फाइल वा 512 KB भन्दा ठूलो फाइल।",
+       "भिसा सकिएपछि बस्नु। 24 घण्टापछि जरिवाना सुरु हुन्छ।",
+       "ROP ले कारण नदिई आवेदन अस्वीकार गर्न सक्छ।",
+       "शुल्क तिर्दैमा भिसा पाइने ग्यारेन्टी हुँदैन।"
+      ],
+      "notes": [
+       "eVisa मा शुल्कमा भिसा शुल्क, कारोबार (transaction) शुल्क र जरिवाना (जस्तै overstay जरिवाना) पर्न सक्छन्। तिर्नुअघि प्रणालीमा रकम देखिन्छ।",
+       "भिसा भएकाले ओमानको कानुन मान्नुपर्छ।",
+       "ROP eVisa बाट सहायता (24 घण्टा): 80080011 (निःशुल्क, ओमानभित्र) वा +968 22848200 (ओमानबाहिर) मा फोन गर्नुहोस्, वा Info-OmaneVisa@rop.gov.om मा इमेल गर्नुहोस्।"
+      ],
+      "fee_items": {
+       "Family visit visa extension": "फ्यामिली भिजिट भिसा म्याद थप"
+      }
+     },
+     "ur": {
+      "summary": "Family Visit Visa سے آپ کے رشتہ دار عمان میں 3 مہینے تک آپ سے ملنے آ سکتے ہیں۔ آپ (ریزیڈنٹ) ان کے اسپانسر ہوتے ہیں اور Royal Oman Police (ROP) کی eVisa ویب سائٹ پر آن لائن درخواست دیتے ہیں۔",
+      "checklist": [
+       "آپ کا درست عمان Civil Number (ریزیڈنٹ کارڈ)",
+       "آپ کا eVisa اسپانسر اکاؤنٹ لاگ ان",
+       "گھر کے فرد کا پاسپورٹ (نیا پاسپورٹ، مدت بڑھایا ہوا نہیں)",
+       "گھر کے فرد کی صاف تصویر (.jpeg، .jpg یا .png)",
+       "دوسرے کاغذات جو eVisa سسٹم مانگے (ہر فائل 512 KB یا اس سے چھوٹی)",
+       "آن لائن ادائیگی کے لیے بینک کارڈ"
+      ],
+      "who": [
+       "عمان میں رہنے والے غیر ملکی کارکن کے رشتہ دار یہ ویزا لے سکتے ہیں۔",
+       "درخواست آپ (ریزیڈنٹ) دیتے ہیں، اور مہمان کی ذمہ داری آپ کی ہوتی ہے۔",
+       "اسپانسر عمان میں رہتا ہو۔ صرف عمان کے رہائشی ROP eVisa پر اسپانسر کے طور پر رجسٹر ہو سکتے ہیں۔",
+       "اسپانسر کے پاس درست Civil Number ہو۔",
+       "کم از کم تنخواہ اور کون سے رشتہ دار بالکل آ سکتے ہیں: ہمیں کسی سرکاری صفحے پر نہیں ملا۔ درخواست سے پہلے ROP سے معلوم کریں۔"
+      ],
+      "documents": [
+       "گھر کے فرد کے پاسپورٹ کی کاپی۔",
+       "جس پاسپورٹ کی مدت بڑھائی گئی ہو وہ قبول نہیں۔ نیا پاسپورٹ استعمال کریں۔",
+       "آن لائن فارم میں مانگے گئے دوسرے کاغذات۔ eVisa سسٹم آپ کے ویزا کی قسم کے لیے فہرست دکھاتا ہے۔",
+       "تصویر کی فائل .jpeg، .jpg یا .png ہو۔",
+       "دوسری فائلیں .jpeg، .jpg، .png یا .pdf ہو سکتی ہیں۔",
+       "ہر فائل 512 KB یا اس سے چھوٹی ہو۔",
+       "کچھ کاغذات (جن پر آنکھ کا نشان ہو) ROP افسر کو چیک کروانے کے لیے دکھانے ہوں گے۔"
+      ],
+      "steps": [
+       "اگر آپ نئے ہیں تو اپنے Civil Number سے evisa.rop.gov.om پر اسپانسر کے طور پر رجسٹر ہوں۔",
+       "evisa.rop.gov.om پر جائیں اور ‘PRO / Sponsor login’ سے لاگ ان کریں۔",
+       "‘Apply for Sponsored Visa’ پر کلک کریں۔",
+       "اسپانسر چنیں۔ پاپ اپ میں ‘New visa (applicant has no current visa)’ چنیں۔ ‘Next’ پر کلک کریں۔",
+       "Visa Type \"Family Visit Visa\" منتخب کریں (یا Wizard استعمال کریں)۔ \"Next\" دبائیں، پھر \"OK\"۔",
+       "سفری دستاویز (پاسپورٹ) اور درخواست دینے والے کی تفصیلات بھریں۔ * والے خانے ضروری ہیں۔ غیر عرب پاسپورٹ: سب کچھ انگریزی میں لکھیں۔ ‘Next’ پر کلک کریں۔",
+       "فارم میں مانگی گئی اضافی تفصیلات بھریں۔ ‘Next’ پر کلک کریں۔",
+       "ہر ضروری کاغذ ‘Browse’ سے اپ لوڈ کریں۔ ‘Next’ پر کلک کریں۔",
+       "ساری تفصیلات چیک کریں۔ غلطی ٹھیک کرنے کے لیے ‘Edit’ استعمال کریں۔ ‘Next’ پر کلک کریں۔",
+       "اقرار نامہ پڑھیں اور ‘OK’ پر کلک کریں۔ غلط معلومات دینے پر آپ قانونی طور پر ذمہ دار ہو سکتے ہیں۔",
+       "درخواست پر ٹک لگائیں اور ‘Submit and pay’ پر کلک کریں۔ ادائیگی کے صفحے پر جانے کے لیے ‘OK’ پر کلک کریں۔",
+       "کارڈ والے کا نام اور کارڈ کی تفصیلات لکھیں اور ‘Pay’ پر کلک کریں۔ (بعد میں ادائیگی کے لیے ‘Cancel Order’ پر کلک کریں اور بعد میں ‘Re-payment’ استعمال کریں۔)",
+       "رسید (PDF) ڈاؤن لوڈ کریں اور Payment Transaction Reference Number سنبھال کر رکھیں۔ آپ کو ای میل اور SMS بھی آتا ہے۔",
+       "ROP کے درخواست چیک کرنے کا انتظار کریں۔ منظوری، انکار، یا مزید معلومات کی ضرورت پر آپ کو ای میل اور SMS آتا ہے۔",
+       "حالت دیکھنے کے لیے لاگ ان کریں اور ‘Find Visa Application’ پر کلک کریں۔"
+      ],
+      "processing": "ROP کہتا ہے کہ وہ ویزا جتنی جلدی ممکن ہو دیتا ہے۔ سفر سے کم از کم 4 دن پہلے درخواست دیں۔",
+      "validity": "آپ کا رشتہ دار عمان میں 3 مہینے تک رہ سکتا ہے۔ ویزا ایک بار، زیادہ سے زیادہ 1 مہینہ مزید بڑھایا جا سکتا ہے۔ یہ سنگل انٹری ہے یا ملٹیپل، کسی سرکاری صفحے پر نہیں ملا۔",
+      "after": [
+       "ویزا (یا توسیع) ختم ہونے سے پہلے آپ کے رشتہ دار کو عمان چھوڑنا ہوگا۔",
+       "درست ویزا ہونے سے داخلے کی گارنٹی نہیں۔ بارڈر پر افسر پھر بھی داخلے سے روک سکتے ہیں۔"
+      ],
+      "extend": [
+       "ویزا ختم ہونے سے پہلے آپ ROP سے وزٹ ویزا بڑھانے کی درخواست کر سکتے ہیں۔ فیس: OMR 20۔",
+       "پاسپورٹ کم از کم 6 مہینے درست ہونا چاہیے۔",
+       "ویزا ختم ہونے کے بعد مہمان 24 گھنٹے سے زیادہ رکے تو جرمانہ لگتا ہے۔",
+       "جرمانے کی رقم: ہمیں کسی سرکاری صفحے پر نہیں ملی۔ ادائیگی سے پہلے eVisa سسٹم ہر جرمانہ دکھاتا ہے۔"
+      ],
+      "mistakes": [
+       "مدت بڑھایا ہوا پاسپورٹ استعمال کرنا۔ یہ قبول نہیں۔",
+       "غلط فائل کی قسم یا 512 KB سے بڑی فائلیں۔",
+       "ویزا ختم ہونے کے بعد رکنا۔ 24 گھنٹے بعد جرمانہ شروع ہو جاتا ہے۔",
+       "ROP بغیر وجہ بتائے درخواست رد کر سکتا ہے۔",
+       "فیس ادا کرنے سے ویزا ملنے کی ضمانت نہیں ہوتی۔"
+      ],
+      "notes": [
+       "eVisa پر فیس میں ویزا فیس، ٹرانزیکشن فیس اور جرمانے (مثلاً زیادہ رکنے کے جرمانے) شامل ہو سکتے ہیں۔ ادائیگی سے پہلے رقم سسٹم میں نظر آتی ہے۔",
+       "ویزا والوں کو عمان کے قانون ماننے ہوں گے۔",
+       "ROP eVisa سے مدد (24 گھنٹے): 80080011 پر کال کریں (مفت، عمان کے اندر) یا +968 22848200 (عمان سے باہر)، یا Info-OmaneVisa@rop.gov.om پر ای میل کریں۔"
+      ],
+      "fee_items": {
+       "Family visit visa extension": "فیملی وزٹ ویزا توسیع"
+      }
+     },
+     "bn": {
+      "summary": "Family Visit Visa দিয়ে আপনার আত্মীয়রা 3 মাস পর্যন্ত ওমানে আপনার কাছে বেড়াতে আসতে পারেন। আপনি (রেসিডেন্ট) তাদের স্পনসর হন এবং Royal Oman Police (ROP)-এর eVisa ওয়েবসাইটে অনলাইনে আবেদন করেন।",
+      "checklist": [
+       "আপনার মেয়াদ থাকা ওমান Civil Number (রেসিডেন্ট কার্ড)",
+       "আপনার eVisa স্পনসর অ্যাকাউন্টের লগইন",
+       "পরিবারের সদস্যের পাসপোর্ট (নতুন পাসপোর্ট, মেয়াদ বাড়ানো পাসপোর্ট নয়)",
+       "পরিবারের সদস্যের পরিষ্কার ছবি (.jpeg, .jpg বা .png)",
+       "eVisa সিস্টেম যে অন্য কাগজ চায় (প্রতিটি ফাইল 512 KB বা তার কম)",
+       "অনলাইনে টাকা দেওয়ার জন্য ব্যাংক কার্ড"
+      ],
+      "who": [
+       "ওমানে থাকা বিদেশি কর্মীর আত্মীয়রা এই ভিসা পেতে পারেন।",
+       "আবেদন করবেন আপনি (রেসিডেন্ট), এবং অতিথির দায়িত্ব আপনার।",
+       "স্পনসরকে ওমানে থাকতে হবে। শুধু ওমানের বাসিন্দারা ROP eVisa-তে স্পনসর হিসেবে নিবন্ধন করতে পারেন।",
+       "স্পনসরের মেয়াদ থাকা Civil Number লাগবে।",
+       "ন্যূনতম বেতন এবং ঠিক কোন আত্মীয়রা আসতে পারবেন: কোনো সরকারি পেজে আমরা পাইনি। আবেদনের আগে ROP-এর কাছে জেনে নিন।"
+      ],
+      "documents": [
+       "পরিবারের সদস্যের পাসপোর্টের কপি।",
+       "মেয়াদ বাড়ানো পাসপোর্ট গ্রহণ করা হয় না। নতুন পাসপোর্ট ব্যবহার করুন।",
+       "অনলাইন ফর্মে চাওয়া অন্য কাগজ। eVisa সিস্টেম আপনার ভিসার ধরন অনুযায়ী তালিকা দেখায়।",
+       "ছবির ফাইল .jpeg, .jpg বা .png হতে হবে।",
+       "অন্য ফাইল .jpeg, .jpg, .png বা .pdf হতে পারে।",
+       "প্রতিটি ফাইল 512 KB বা তার কম হতে হবে।",
+       "কিছু কাগজ (চোখের চিহ্ন দেওয়া) যাচাইয়ের জন্য ROP কর্মকর্তাকে দেখাতে হবে।"
+      ],
+      "steps": [
+       "নতুন হলে, আপনার Civil Number দিয়ে evisa.rop.gov.om-এ স্পনসর হিসেবে নিবন্ধন করুন।",
+       "evisa.rop.gov.om-এ যান আর \"PRO / Sponsor login\" দিয়ে লগইন করুন।",
+       "\"Apply for Sponsored Visa\"-তে ক্লিক করুন।",
+       "স্পনসর বেছে নিন। পপ-আপে \"New visa (applicant has no current visa)\" বেছে নিন। \"Next\"-এ ক্লিক করুন।",
+       "Visa Type \"Family Visit Visa\" বেছে নিন (অথবা Wizard ব্যবহার করুন)। \"Next\" চাপুন, তারপর \"OK\"।",
+       "ট্রাভেল ডকুমেন্ট (পাসপোর্ট) আর আবেদনকারীর তথ্য দিন। * চিহ্ন দেওয়া ঘর পূরণ করতেই হবে। আরব নয় এমন দেশের পাসপোর্ট: সব ইংরেজিতে লিখুন। \"Next\"-এ ক্লিক করুন।",
+       "ফর্মে চাওয়া বাড়তি তথ্য দিন। \"Next\"-এ ক্লিক করুন।",
+       "\"Browse\" দিয়ে দরকারি প্রতিটি কাগজ আপলোড করুন। \"Next\"-এ ক্লিক করুন।",
+       "সব তথ্য মিলিয়ে দেখুন। ভুল ঠিক করতে \"Edit\" ব্যবহার করুন। \"Next\"-এ ক্লিক করুন।",
+       "ঘোষণা পড়ে \"OK\"-তে ক্লিক করুন। ভুল তথ্য দিলে আপনি আইনগতভাবে দায়ী হতে পারেন।",
+       "আবেদনে টিক দিন আর \"Submit and pay\"-তে ক্লিক করুন। পেমেন্ট পেজে যেতে \"OK\"-তে ক্লিক করুন।",
+       "কার্ডধারীর নাম আর কার্ডের তথ্য দিয়ে \"Pay\"-তে ক্লিক করুন। (পরে টাকা দিতে চাইলে \"Cancel Order\"-এ ক্লিক করুন আর পরে \"Re-payment\" ব্যবহার করুন।)",
+       "রসিদ (PDF) ডাউনলোড করুন আর Payment Transaction Reference Number রেখে দিন। ইমেইল আর SMS-ও পাবেন।",
+       "ROP আবেদন যাচাই করা পর্যন্ত অপেক্ষা করুন। অনুমোদন, বাতিল, বা আরও তথ্য লাগলে ইমেইল আর SMS পাবেন।",
+       "অবস্থা দেখতে লগইন করে \"Find Visa Application\"-এ ক্লিক করুন।"
+      ],
+      "processing": "ROP বলে তারা যত দ্রুত সম্ভব ভিসা দেয়। ভ্রমণের অন্তত 4 দিন আগে আবেদন করুন।",
+      "validity": "আপনার আত্মীয় ওমানে 3 মাস পর্যন্ত থাকতে পারবেন। ভিসা একবার, সর্বোচ্চ আরও 1 মাস বাড়ানো যায়। এটি সিঙ্গেল নাকি মাল্টিপল এন্ট্রি, কোনো সরকারি পেজে পাইনি।",
+      "after": [
+       "ভিসা (বা বাড়ানো মেয়াদ) শেষ হওয়ার আগে আপনার আত্মীয়কে ওমান ছাড়তে হবে।",
+       "মেয়াদ থাকা ভিসা থাকলেই ঢুকতে দেওয়া হবে এমন নিশ্চয়তা নেই। সীমান্তের কর্মকর্তারা তবুও ঢুকতে না দিতে পারেন।"
+      ],
+      "extend": [
+       "ভিসা শেষ হওয়ার আগে ROP-এর কাছে ভিজিট ভিসা বাড়ানোর আবেদন করতে পারেন। ফি: OMR 20।",
+       "পাসপোর্টের মেয়াদ কমপক্ষে 6 মাস থাকতে হবে।",
+       "ভিসা শেষ হওয়ার পর অতিথি 24 ঘণ্টার বেশি থাকলে জরিমানা হয়।",
+       "জরিমানার পরিমাণ: কোনো সরকারি পেজে আমরা পাইনি। পেমেন্টের আগে eVisa সিস্টেম জরিমানা দেখায়।"
+      ],
+      "mistakes": [
+       "মেয়াদ বাড়ানো পাসপোর্ট ব্যবহার করা। এটা গ্রহণ করা হয় না।",
+       "ভুল ধরনের ফাইল বা 512 KB-এর বড় ফাইল।",
+       "ভিসা শেষ হওয়ার পরও থাকা। 24 ঘণ্টা পর জরিমানা শুরু হয়।",
+       "ROP কোনো কারণ না বলেই আবেদন বাতিল করতে পারে।",
+       "ফি দিলেই ভিসা পাওয়ার নিশ্চয়তা নেই।"
+      ],
+      "notes": [
+       "eVisa-তে ফির মধ্যে ভিসা ফি, ট্রানজ্যাকশন ফি আর জরিমানা (যেমন বেশি দিন থাকার জরিমানা) থাকতে পারে। টাকা দেওয়ার আগে সিস্টেম পরিমাণ দেখায়।",
+       "ভিসাধারীদের ওমানের আইন মানতে হবে।",
+       "ROP eVisa থেকে সাহায্য (24 ঘণ্টা): 80080011-এ ফোন করুন (ফ্রি, ওমানের ভেতরে) বা +968 22848200 (ওমানের বাইরে), অথবা ইমেইল করুন Info-OmaneVisa@rop.gov.om।"
+      ],
+      "fee_items": {
+       "Family visit visa extension": "ফ্যামিলি ভিজিট ভিসা মেয়াদ বৃদ্ধি"
+      }
+     },
+     "tl": {
+      "summary": "Sa Family Visit Visa, puwedeng bumisita sa iyo sa Oman ang mga kamag-anak mo nang hanggang 3 buwan. Ikaw, ang residente, ang sponsor nila at mag-a-apply online sa eVisa website ng Royal Oman Police (ROP).",
+      "checklist": [
+       "Sarili mong valid na Oman Civil Number (resident card)",
+       "Login ng eVisa sponsor account mo",
+       "Passport ng miyembro ng pamilya (bagong passport, hindi extended)",
+       "Malinaw na photo ng miyembro ng pamilya (.jpeg, .jpg o .png)",
+       "Ibang documents na hinihingi ng eVisa system (bawat file ay 512 KB o mas maliit)",
+       "Bank card para sa online payment"
+      ],
+      "who": [
+       "Puwedeng kumuha ng visa na ito ang mga kamag-anak ng dayuhang manggagawa na nakatira sa Oman.",
+       "Ikaw (ang residente) ang mag-a-apply, at ikaw ang mananagot sa bisita.",
+       "Dapat nakatira sa Oman ang sponsor. Residents lang ng Oman ang puwedeng mag-register bilang sponsor sa ROP eVisa.",
+       "Kailangan ng sponsor ang valid na Civil Number.",
+       "Minimum na sahod at kung sinong kamag-anak ang eksaktong puwede: walang opisyal na page na nabasa namin na nagsasabi nito. Magtanong sa ROP bago mag-apply."
+      ],
+      "documents": [
+       "Kopya ng passport ng miyembro ng pamilya.",
+       "Hindi tinatanggap ang passport na extended ang validity. Gumamit ng bagong passport.",
+       "Ibang documents na hinihingi sa online form. Ipapakita ng eVisa system ang listahan para sa uri ng visa mo.",
+       "Ang photo files ay dapat .jpeg, .jpg o .png.",
+       "Ang ibang files ay puwedeng .jpeg, .jpg, .png o .pdf.",
+       "Ang bawat file ay dapat 512 KB o mas maliit.",
+       "May ilang documents (may marka na eye icon) na dapat ipakita sa ROP officer para ma-check."
+      ],
+      "steps": [
+       "Kung bago ka, mag-register bilang sponsor sa evisa.rop.gov.om gamit ang Civil Number mo.",
+       "Pumunta sa evisa.rop.gov.om at mag-log in gamit ang \"PRO / Sponsor login\".",
+       "I-click ang \"Apply for Sponsored Visa\".",
+       "Piliin ang sponsor. Sa pop-up, piliin ang \"New visa (applicant has no current visa)\". I-click ang \"Next\".",
+       "Piliin ang Visa Type na \"Family Visit Visa\" (o gamitin ang Wizard). I-click ang \"Next\", tapos \"OK\".",
+       "Ilagay ang details ng travel document (passport) at ng applicant. Required ang fields na may *. Para sa hindi Arab na passport: isulat lahat sa English. I-click ang \"Next\".",
+       "Ilagay ang dagdag na details na hinihingi ng form. I-click ang \"Next\".",
+       "I-upload ang bawat required na document gamit ang \"Browse\". I-click ang \"Next\".",
+       "I-check lahat ng details. Gamitin ang \"Edit\" para ayusin ang mali. I-click ang \"Next\".",
+       "Basahin ang declaration at i-click ang \"OK\". Puwede kang managot sa batas kung mali ang impormasyon.",
+       "I-tick ang application at i-click ang \"Submit and pay\". I-click ang \"OK\" para pumunta sa payment page.",
+       "Ilagay ang details ng cardholder at card at i-click ang \"Pay\". (Para magbayad mamaya, i-click ang \"Cancel Order\" at gamitin ang \"Re-payment\" mamaya.)",
+       "I-download ang receipt (PDF) at itago ang Payment Transaction Reference Number. Makakatanggap ka rin ng email at SMS.",
+       "Hintayin na i-check ng ROP ang application. Makakatanggap ka ng email at SMS kapag approved, rejected, o kailangan pa ng dagdag na impormasyon.",
+       "Para makita ang status, mag-log in at i-click ang \"Find Visa Application\"."
+      ],
+      "processing": "Sabi ng ROP, pinoproseso nila ang visa sa pinakamabilis na paraan. Mag-apply nang hindi bababa sa 4 na araw bago bumiyahe.",
+      "validity": "Puwedeng manatili sa Oman ang kamag-anak mo nang hanggang 3 buwan. Puwedeng i-extend ang visa nang isang beses, hanggang 1 buwan pa. Walang opisyal na page na nabasa namin na nagsasabi kung single o multiple entry ito.",
+      "after": [
+       "Dapat umalis sa Oman ang kamag-anak mo bago matapos ang visa (o extension).",
+       "Hindi garantiya ng pagpasok ang valid na visa. Puwede pa ring tanggihan ng officers sa border ang pagpasok."
+      ],
+      "extend": [
+       "Puwede kang humiling sa ROP na i-extend ang visit visa bago ito matapos. Bayad: OMR 20.",
+       "Dapat valid ang passport nang hindi bababa sa 6 na buwan.",
+       "May multa kapag nanatili ang bisita nang higit 24 oras matapos ang visa.",
+       "Halaga ng multa: walang opisyal na page na nabasa namin na nagsasabi nito. Ipinapakita ng eVisa system ang multa bago ka magbayad."
+      ],
+      "mistakes": [
+       "Gumamit ng passport na extended ang validity. Hindi ito tinatanggap.",
+       "Maling file type o files na mas malaki sa 512 KB.",
+       "Pananatili matapos ang visa. Nagsisimula ang multa pagkalipas ng 24 oras.",
+       "Puwedeng i-reject ng ROP ang application nang walang sinasabing dahilan.",
+       "Ang pagbabayad ng fee ay hindi garantiya na makakakuha ng visa."
+      ],
+      "notes": [
+       "Ang fees sa eVisa ay puwedeng kasama ang visa fee, transaction fee at multa (halimbawa overstay fines). Makikita ang halaga sa system bago ka magbayad.",
+       "Dapat sumunod sa batas ng Oman ang visa holders.",
+       "Tulong mula sa ROP eVisa (24 oras): tumawag sa 80080011 (libre, sa loob ng Oman) o +968 22848200 (sa labas ng Oman), o mag-email sa Info-OmaneVisa@rop.gov.om."
+      ],
+      "fee_items": {
+       "Family visit visa extension": "Extension ng family visit visa"
+      }
+     }
+    }
+   }
   },
   "bh": {
    "family": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "LMRA - Dependants Residency Permit (Wife/Husband)",
@@ -5994,6 +6807,11 @@
       "item": "NPRA residence permit for parent or child over 24: renewal fee",
       "amount": 60,
       "currency": "BHD"
+     },
+     {
+      "item": "Urgent ID card service (extra)",
+      "amount": 10,
+      "currency": "BHD"
      }
     ],
     "text": {
@@ -6052,6 +6870,7 @@
       "after": [
        "Print the residence permit on bahrain.bh after your family member arrives.",
        "Apply for the ID card (CPR smart card) online on bahrain.bh or at an ID card service centre. Fee: BHD 10 (plus BHD 1 post fee if done online).",
+       "Urgent ID card service costs BHD 10 extra.",
        "For the first ID card, the sponsor books an appointment on bahrain.bh (ID Card Appointments Booking) or calls 80008001.",
        "Family members aged 10 or older who have not given fingerprints must visit a service centre for fingerprints.",
        "For the ID card bring: valid passport, valid residence permit, marriage or birth certificate (attested by MOFA if issued outside Bahrain), photo. Your address and LMRA data must be up to date.",
@@ -6144,6 +6963,7 @@
       "after": [
        "اطبع تصريح الإقامة من bahrain.bh بعد وصول فرد أسرتك.",
        "قدّم طلب البطاقة الشخصية (البطاقة الذكية CPR) عبر الإنترنت في bahrain.bh أو في مركز خدمة البطاقة الشخصية. الرسوم: BHD 10 (مع BHD 1 رسوم بريد إذا تم الطلب عبر الإنترنت).",
+       "خدمة البطاقة الذكية المستعجلة تكلف 10 BHD إضافية.",
        "للبطاقة الشخصية الأولى، يحجز الكفيل موعداً في bahrain.bh (ID Card Appointments Booking - حجز مواعيد البطاقة الشخصية) أو يتصل على 80008001.",
        "أفراد الأسرة بعمر 10 سنوات أو أكثر الذين لم يقدموا البصمات يجب أن يزوروا مركز خدمة للبصمات.",
        "للبطاقة الشخصية أحضر: جوازاً سارياً، وتصريح إقامة سارياً، وعقد الزواج أو شهادة الميلاد (مصدّقة من MOFA إذا صدرت خارج البحرين)، وصورة. يجب أن يكون عنوانك وبياناتك في LMRA محدّثة.",
@@ -6187,7 +7007,8 @@
        "NPRA visa for parent or child over 24: approval fee": "تأشيرة NPRA للوالد أو الابن فوق 24 سنة: رسوم الموافقة",
        "NPRA visa for parent or child over 24: visa issue fee": "تأشيرة NPRA للوالد أو الابن فوق 24 سنة: رسوم إصدار التأشيرة",
        "NPRA residence permit for parent or child over 24: issue fee": "تصريح إقامة NPRA للوالد أو الابن فوق 24 سنة: رسوم الإصدار",
-       "NPRA residence permit for parent or child over 24: renewal fee": "تصريح إقامة NPRA للوالد أو الابن فوق 24 سنة: رسوم التجديد"
+       "NPRA residence permit for parent or child over 24: renewal fee": "تصريح إقامة NPRA للوالد أو الابن فوق 24 سنة: رسوم التجديد",
+       "Urgent ID card service (extra)": "خدمة البطاقة الذكية المستعجلة (إضافية)"
       }
      },
      "hi": {
@@ -6245,6 +7066,7 @@
       "after": [
        "परिवार के सदस्य के आने के बाद bahrain.bh पर रेज़िडेंस परमिट प्रिंट करें।",
        "bahrain.bh पर ऑनलाइन या ID कार्ड सर्विस सेंटर पर ID कार्ड (CPR स्मार्ट कार्ड) के लिए अप्लाई करें। फीस: BHD 10 (ऑनलाइन करने पर साथ में BHD 1 डाक फीस)।",
+       "ID कार्ड की अर्जेंट सर्विस के लिए BHD 10 अतिरिक्त लगते हैं।",
        "पहले ID कार्ड के लिए स्पॉन्सर bahrain.bh पर अपॉइंटमेंट बुक करता है (ID Card Appointments Booking) या 80008001 पर कॉल करता है।",
        "10 साल या ज़्यादा उम्र के जिन सदस्यों ने फिंगरप्रिंट नहीं दिए हैं, उन्हें फिंगरप्रिंट के लिए सर्विस सेंटर जाना होगा।",
        "ID कार्ड के लिए साथ लाएँ: वैध पासपोर्ट, वैध रेज़िडेंस परमिट, शादी या जन्म प्रमाण पत्र (अगर Bahrain के बाहर बना है तो MOFA से सत्यापित), फोटो। आपका पता और LMRA की जानकारी अपडेट होनी चाहिए।",
@@ -6288,7 +7110,8 @@
        "NPRA visa for parent or child over 24: approval fee": "माता-पिता या 24 साल से ज़्यादा उम्र के बच्चे का NPRA वीज़ा: मंज़ूरी फीस",
        "NPRA visa for parent or child over 24: visa issue fee": "माता-पिता या 24 साल से ज़्यादा उम्र के बच्चे का NPRA वीज़ा: वीज़ा जारी करने की फीस",
        "NPRA residence permit for parent or child over 24: issue fee": "माता-पिता या 24 साल से ज़्यादा उम्र के बच्चे का NPRA रेज़िडेंस परमिट: जारी करने की फीस",
-       "NPRA residence permit for parent or child over 24: renewal fee": "माता-पिता या 24 साल से ज़्यादा उम्र के बच्चे का NPRA रेज़िडेंस परमिट: रिन्यू फीस"
+       "NPRA residence permit for parent or child over 24: renewal fee": "माता-पिता या 24 साल से ज़्यादा उम्र के बच्चे का NPRA रेज़िडेंस परमिट: रिन्यू फीस",
+       "Urgent ID card service (extra)": "ID कार्ड अर्जेंट सर्विस (अतिरिक्त)"
       }
      },
      "ml": {
@@ -6346,6 +7169,7 @@
       "after": [
        "കുടുംബാംഗം എത്തിയ ശേഷം bahrain.bh-ൽ റസിഡൻസ് പെർമിറ്റ് പ്രിന്റ് എടുക്കുക.",
        "ID കാർഡിന് (CPR സ്മാർട്ട് കാർഡ്) bahrain.bh-ൽ ഓൺലൈനായോ ID കാർഡ് സർവീസ് സെന്ററിലോ അപേക്ഷിക്കുക. ഫീസ്: BHD 10 (ഓൺലൈനായി ചെയ്താൽ BHD 1 പോസ്റ്റ് ഫീസ് കൂടി).",
+       "അടിയന്തര ID കാർഡ് സേവനത്തിന് BHD 10 അധികം നൽകണം.",
        "ആദ്യത്തെ ID കാർഡിന്, സ്പോൺസർ bahrain.bh-ൽ (ID Card Appointments Booking) അപ്പോയിന്റ്മെന്റ് ബുക്ക് ചെയ്യുക, അല്ലെങ്കിൽ 80008001-ൽ വിളിക്കുക.",
        "10 വയസ്സോ അതിൽ കൂടുതലോ ഉള്ള, ഇതുവരെ വിരലടയാളം കൊടുക്കാത്ത കുടുംബാംഗങ്ങൾ വിരലടയാളത്തിനായി സർവീസ് സെന്ററിൽ പോകണം.",
        "ID കാർഡിന് കൊണ്ടുപോകേണ്ടത്: വാലിഡ് പാസ്പോർട്ട്, വാലിഡ് റസിഡൻസ് പെർമിറ്റ്, കല്യാണ അല്ലെങ്കിൽ ജനന സർട്ടിഫിക്കറ്റ് (ബഹ്റൈന് പുറത്ത് നിന്നുള്ളതാണെങ്കിൽ MOFA അറ്റസ്റ്റ് ചെയ്തത്), ഫോട്ടോ. നിങ്ങളുടെ അഡ്രസ്സും LMRA വിവരങ്ങളും അപ്ഡേറ്റ് ആയിരിക്കണം.",
@@ -6389,7 +7213,8 @@
        "NPRA visa for parent or child over 24: approval fee": "രക്ഷിതാവിനോ 24-ന് മുകളിലുള്ള മക്കൾക്കോ NPRA വിസ: അപ്രൂവൽ ഫീസ്",
        "NPRA visa for parent or child over 24: visa issue fee": "രക്ഷിതാവിനോ 24-ന് മുകളിലുള്ള മക്കൾക്കോ NPRA വിസ: വിസ ഇഷ്യൂ ഫീസ്",
        "NPRA residence permit for parent or child over 24: issue fee": "രക്ഷിതാവിനോ 24-ന് മുകളിലുള്ള മക്കൾക്കോ NPRA റസിഡൻസ് പെർമിറ്റ്: ഇഷ്യൂ ഫീസ്",
-       "NPRA residence permit for parent or child over 24: renewal fee": "രക്ഷിതാവിനോ 24-ന് മുകളിലുള്ള മക്കൾക്കോ NPRA റസിഡൻസ് പെർമിറ്റ്: പുതുക്കൽ ഫീസ്"
+       "NPRA residence permit for parent or child over 24: renewal fee": "രക്ഷിതാവിനോ 24-ന് മുകളിലുള്ള മക്കൾക്കോ NPRA റസിഡൻസ് പെർമിറ്റ്: പുതുക്കൽ ഫീസ്",
+       "Urgent ID card service (extra)": "അടിയന്തര ID കാർഡ് സേവനം (അധികം)"
       }
      },
      "ne": {
@@ -6447,6 +7272,7 @@
       "after": [
        "परिवारको सदस्य आइपुगेपछि bahrain.bh मा residence permit प्रिन्ट गर्नुहोस्।",
        "परिचयपत्र (CPR smart card) को आवेदन bahrain.bh मा अनलाइन वा ID card सेवा केन्द्रमा दिनुहोस्। शुल्क: BHD 10 (अनलाइन गरे थप BHD 1 हुलाक शुल्क)।",
+       "ID कार्डको अर्जेन्ट सेवाका लागि BHD 10 थप लाग्छ।",
        "पहिलो परिचयपत्रका लागि, sponsor ले bahrain.bh (ID Card Appointments Booking) मा समय लिन्छ वा 80008001 मा फोन गर्छ।",
        "औंठाछाप नदिएका 10 वर्ष वा माथिका सदस्य औंठाछापका लागि सेवा केन्द्र जानुपर्छ।",
        "परिचयपत्रका लागि ल्याउनुहोस्: मान्य पासपोर्ट, मान्य residence permit, बिहे वा जन्म प्रमाणपत्र (बहराइन बाहिर जारी भएको भए MOFA बाट प्रमाणित), फोटो। तपाईंको ठेगाना र LMRA विवरण अपडेट भएको हुनुपर्छ।",
@@ -6490,7 +7316,8 @@
        "NPRA visa for parent or child over 24: approval fee": "आमाबुबा वा 24 वर्षभन्दा माथिका छोराछोरीको NPRA भिसा: स्वीकृति शुल्क",
        "NPRA visa for parent or child over 24: visa issue fee": "आमाबुबा वा 24 वर्षभन्दा माथिका छोराछोरीको NPRA भिसा: भिसा जारी शुल्क",
        "NPRA residence permit for parent or child over 24: issue fee": "आमाबुबा वा 24 वर्षभन्दा माथिका छोराछोरीको NPRA residence permit: जारी शुल्क",
-       "NPRA residence permit for parent or child over 24: renewal fee": "आमाबुबा वा 24 वर्षभन्दा माथिका छोराछोरीको NPRA residence permit: नवीकरण शुल्क"
+       "NPRA residence permit for parent or child over 24: renewal fee": "आमाबुबा वा 24 वर्षभन्दा माथिका छोराछोरीको NPRA residence permit: नवीकरण शुल्क",
+       "Urgent ID card service (extra)": "ID कार्ड अर्जेन्ट सेवा (थप)"
       }
      },
      "ur": {
@@ -6548,6 +7375,7 @@
       "after": [
        "گھر والے کے آنے کے بعد bahrain.bh پر رہائشی پرمٹ پرنٹ کریں۔",
        "شناختی کارڈ (CPR اسمارٹ کارڈ) کے لیے bahrain.bh پر آن لائن یا ID کارڈ سروس سینٹر پر اپلائی کریں۔ فیس: BHD 10 (آن لائن ہو تو BHD 1 ڈاک فیس اضافی)۔",
+       "ID کارڈ کی فوری (urgent) سروس کے لیے BHD 10 اضافی لگتے ہیں۔",
        "پہلے شناختی کارڈ کے لیے اسپانسر bahrain.bh پر اپائنٹمنٹ بک کرتا ہے (ID Card Appointments Booking) یا 80008001 پر کال کرتا ہے۔",
        "10 سال یا زیادہ عمر کے جن گھر والوں نے انگلیوں کے نشان نہیں دیے، انہیں سروس سینٹر جا کر نشان دینے ہوں گے۔",
        "شناختی کارڈ کے لیے لائیں: درست پاسپورٹ، درست رہائشی پرمٹ، نکاح نامہ یا پیدائش کا سرٹیفکیٹ (بحرین سے باہر بنا ہو تو MOFA سے تصدیق شدہ)، تصویر۔ آپ کا پتہ اور LMRA کا ڈیٹا اپڈیٹ ہونا چاہیے۔",
@@ -6591,7 +7419,8 @@
        "NPRA visa for parent or child over 24: approval fee": "ماں باپ یا 24 سال سے بڑے بچے کا NPRA ویزا: منظوری فیس",
        "NPRA visa for parent or child over 24: visa issue fee": "ماں باپ یا 24 سال سے بڑے بچے کا NPRA ویزا: ویزا جاری کرنے کی فیس",
        "NPRA residence permit for parent or child over 24: issue fee": "ماں باپ یا 24 سال سے بڑے بچے کا NPRA رہائشی پرمٹ: جاری کرنے کی فیس",
-       "NPRA residence permit for parent or child over 24: renewal fee": "ماں باپ یا 24 سال سے بڑے بچے کا NPRA رہائشی پرمٹ: رینیو فیس"
+       "NPRA residence permit for parent or child over 24: renewal fee": "ماں باپ یا 24 سال سے بڑے بچے کا NPRA رہائشی پرمٹ: رینیو فیس",
+       "Urgent ID card service (extra)": "ID کارڈ فوری سروس (اضافی)"
       }
      },
      "bn": {
@@ -6649,6 +7478,7 @@
       "after": [
        "পরিবারের সদস্য আসার পর bahrain.bh-এ রেসিডেন্স পারমিট প্রিন্ট করুন।",
        "bahrain.bh-এ অনলাইনে বা ID কার্ড সার্ভিস সেন্টারে ID কার্ডের (CPR স্মার্ট কার্ড) আবেদন করুন। ফি: BHD 10 (অনলাইনে করলে সাথে BHD 1 ডাক ফি)।",
+       "জরুরি ID কার্ড সেবার জন্য অতিরিক্ত BHD 10 লাগে।",
        "প্রথম ID কার্ডের জন্য স্পনসর bahrain.bh-এ (ID Card Appointments Booking) অ্যাপয়েন্টমেন্ট নেন বা 80008001-এ ফোন করেন।",
        "10 বছর বা তার বেশি বয়সী যে সদস্যরা আঙুলের ছাপ দেননি, তাদের আঙুলের ছাপ দিতে সার্ভিস সেন্টারে যেতে হবে।",
        "ID কার্ডের জন্য আনুন: মেয়াদ থাকা পাসপোর্ট, মেয়াদ থাকা রেসিডেন্স পারমিট, বিয়ে বা জন্ম সনদ (বাহরাইনের বাইরে ইস্যু হলে MOFA থেকে সত্যায়িত), ছবি। আপনার ঠিকানা আর LMRA-এর তথ্য হালনাগাদ থাকতে হবে।",
@@ -6692,7 +7522,8 @@
        "NPRA visa for parent or child over 24: approval fee": "বাবা-মা বা 24 বছরের বেশি বয়সী সন্তানের NPRA ভিসা: অনুমোদন ফি",
        "NPRA visa for parent or child over 24: visa issue fee": "বাবা-মা বা 24 বছরের বেশি বয়সী সন্তানের NPRA ভিসা: ভিসা ইস্যু ফি",
        "NPRA residence permit for parent or child over 24: issue fee": "বাবা-মা বা 24 বছরের বেশি বয়সী সন্তানের NPRA রেসিডেন্স পারমিট: ইস্যু ফি",
-       "NPRA residence permit for parent or child over 24: renewal fee": "বাবা-মা বা 24 বছরের বেশি বয়সী সন্তানের NPRA রেসিডেন্স পারমিট: নবায়ন ফি"
+       "NPRA residence permit for parent or child over 24: renewal fee": "বাবা-মা বা 24 বছরের বেশি বয়সী সন্তানের NPRA রেসিডেন্স পারমিট: নবায়ন ফি",
+       "Urgent ID card service (extra)": "জরুরি ID কার্ড সেবা (অতিরিক্ত)"
       }
      },
      "tl": {
@@ -6750,6 +7581,7 @@
       "after": [
        "I-print ang residence permit sa bahrain.bh pagdating ng miyembro ng pamilya mo.",
        "Mag-apply ng ID card (CPR smart card) online sa bahrain.bh o sa ID card service centre. Fee: BHD 10 (dagdag BHD 1 post fee kung online).",
+       "Ang urgent na serbisyo para sa ID card ay may dagdag na BHD 10.",
        "Para sa unang ID card, ang sponsor ang magbu-book ng appointment sa bahrain.bh (ID Card Appointments Booking) o tatawag sa 80008001.",
        "Ang mga miyembro ng pamilya na 10 taong gulang pataas na hindi pa nakapagbigay ng fingerprints ay dapat pumunta sa service centre para mag-fingerprints.",
        "Para sa ID card, dalhin ang: valid na passport, valid na residence permit, marriage o birth certificate (attested ng MOFA kung na-issue sa labas ng Bahrain), photo. Dapat updated ang address mo at ang LMRA data.",
@@ -6793,13 +7625,14 @@
        "NPRA visa for parent or child over 24: approval fee": "NPRA visa para sa magulang o anak na lampas 24: approval fee",
        "NPRA visa for parent or child over 24: visa issue fee": "NPRA visa para sa magulang o anak na lampas 24: visa issue fee",
        "NPRA residence permit for parent or child over 24: issue fee": "NPRA residence permit para sa magulang o anak na lampas 24: issue fee",
-       "NPRA residence permit for parent or child over 24: renewal fee": "NPRA residence permit para sa magulang o anak na lampas 24: renewal fee"
+       "NPRA residence permit for parent or child over 24: renewal fee": "NPRA residence permit para sa magulang o anak na lampas 24: renewal fee",
+       "Urgent ID card service (extra)": "Urgent na serbisyo sa ID card (dagdag)"
       }
      }
     }
    },
    "visit": {
-    "checked_at": "2026-11-14T18:07:35Z",
+    "checked_at": "2026-11-30T23:55:27Z",
     "official": [
      {
       "name": "Bahrain eVisa (official site)",
