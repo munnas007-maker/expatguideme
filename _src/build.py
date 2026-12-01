@@ -677,6 +677,38 @@ HOME = ("INR", "PKR", "BDT", "PHP", "NPR", "LKR")
 # Every Gulf currency to every home currency (36 pages).
 CONVERSIONS = [(a, b) for a in GULF for b in HOME]
 AMOUNT = 1000
+# Names people type into Google (e.g. "Omani riyal", not the official "rial") and money symbols.
+SEARCH_NAME = {"SAR": "Saudi Riyal", "AED": "UAE Dirham", "KWD": "Kuwaiti Dinar", "QAR": "Qatari Riyal",
+               "OMR": "Omani Riyal", "BHD": "Bahraini Dinar"}
+SEARCH_HOME = {"INR": "Indian Rupees", "PKR": "Pakistani Rupees", "BDT": "Bangladeshi Taka",
+               "PHP": "Philippine Peso", "NPR": "Nepali Rupees", "LKR": "Sri Lankan Rupees"}
+SYMBOL = {"INR": "₹", "PKR": "Rs ", "BDT": "৳", "PHP": "₱", "NPR": "Rs ", "LKR": "Rs "}
+LAKH = ("INR", "PKR", "BDT", "NPR")  # countries that read big numbers in lakhs
+
+
+def fmt_home(n, cur, d=0):
+    """Amount in the way people in the home country read it: ₹2,39,838 for India, ₱64,210 for the Philippines."""
+    sym = SYMBOL.get(cur, "")
+    if cur not in LAKH:
+        return sym + fmt(n, d)
+    neg, n = n < 0, abs(n)
+    whole, frac = f"{n:.{d}f}".split(".") if d else (f"{n:.0f}", "")
+    head, tail = whole[:-3], whole[-3:]
+    groups = []
+    while len(head) > 2:
+        groups.insert(0, head[-2:])
+        head = head[:-2]
+    if head:
+        groups.insert(0, head)
+    out = ",".join(groups + [tail]) if groups else tail
+    return ("-" if neg else "") + sym + out + (("." + frac) if frac else "")
+
+
+def lakh_words(n, cur):
+    """'2.40 lakh' for lakh countries when the amount is 1 lakh or more, else ''."""
+    if cur in LAKH and n >= 100000:
+        return f"{n / 100000:.2f} lakh"
+    return ""
 
 
 def _rates_file():
@@ -862,17 +894,20 @@ def conversion_page(a, b, rates, when):
     day = when.strftime("%-d %B %Y, %H:%M UTC")
     iso = when.strftime("%Y-%m-%d")
     rdig = 4 if r < 10 else 2
-    title = f"{AMOUNT:,} {a} to {b} today: {fmt(total)} {b} | ExpatGuideME"
-    desc = (f"{AMOUNT:,} {apl} = {fmt(total)} {bpl} at today's market rate (1 {a} = {fmt(r, rdig)} {b}), "
-            f"updated {day}. Table for common amounts and where to compare transfer rates.")
+    sn, hn = SEARCH_NAME[a], SEARCH_HOME[b]
+    lk = lakh_words(total, b)
+    nice = fmt_home(total, b) + (f" ({lk})" if lk else "")
+    title = f"{AMOUNT} {sn} to {hn} Today = {nice} | ExpatGuideME"
+    desc = (f"{AMOUNT:,} {sn} ({a}) = {fmt_home(total, b, 2)} {bpl} today (1 {a} = {fmt(r, rdig)} {b}), updated {day}. "
+            f"Table for 500, 2,500 and 5,000 {a}, and where to compare banks, exchanges and apps before you send.")
     rows = "".join(
-        f"<tr><td>{fmt(x, 0)} {a}</td><td>{fmt(x * r)} {b}</td></tr>" for x in (100, 500, 1000, 2000, 2500, 5000, 10000)
+        f"<tr><td>{fmt(x, 0)} {a}</td><td>{fmt_home(x * r, b, 2)} {b}</td></tr>" for x in (100, 500, 1000, 2000, 2500, 5000, 10000)
     )
     back = "".join(
         f"<tr><td>{fmt(x, 0)} {b}</td><td>{fmt(x * inv)} {a}</td></tr>" for x in (1000, 10000, 50000, 100000)
     )
     q1 = f"How much is {AMOUNT:,} {a} in {b} today?"
-    a1 = (f"At today's market rate, {AMOUNT:,} {apl} ({a}) equals {fmt(total)} {bpl} ({b}). "
+    a1 = (f"At today's market rate, {AMOUNT:,} {apl} ({a}) equals {fmt_home(total, b, 2)} {bpl} ({b}). "
           f"One {an} is worth {fmt(r, rdig)} {b}. The rate was last updated on {day}.")
     q2 = f"Will my family in {bctry} receive exactly {fmt(total)} {b}?"
     a2 = ("Usually a little less. Banks, exchange houses and transfer apps pay slightly below the market rate "
@@ -921,7 +956,13 @@ def conversion_page(a, b, rates, when):
 
     # What your family receives with providers whose rate was checked in their app.
     prov = provider_rows(a, b)
-    prov_html = ""
+    prov_html, best_line = "", ""
+    if prov:
+        bp = prov[0]
+        bfee = "" if bp[3] is None else (", no fee" if float(bp[3]) == 0 else f", fee {fmt(float(bp[3]))} {a}")
+        best_line = (f'<p class="best-line">Best app rate right now: <strong>{html_escape(bp[0])}</strong>. Your family receives '
+                     f'<strong>{fmt_home(AMOUNT * bp[2], b)}</strong> for {AMOUNT:,} {a}{bfee}. '
+                     f'<a href="#provTitle">' + (f'Compare {len(prov)} providers' if len(prov) > 1 else 'See details') + '</a></p>')
     if prov:
         best = prov[0]
         prow = []
@@ -930,12 +971,12 @@ def conversion_page(a, b, rates, when):
             atd = _parse_ts(at)
             prow.append(f'<tr><td>{html_escape(name)}<br><small>1 {a} = {fmt(pr, rdig)} {b}'
                         f"{(' · ' + atd.strftime('%-d %b %H:%M UTC')) if atd else ''}</small></td>"
-                        f"<td><strong>{fmt(AMOUNT * pr, 0)}</strong></td><td>{feet}</td></tr>")
+                        f"<td><strong>{fmt_home(AMOUNT * pr, b)}</strong></td><td>{feet}</td></tr>")
         srcs = sorted({(s1, u1) for *_, s1, u1 in prov if s1})
         src_txt = ", ".join(f'<a href="{u1}" rel="nofollow noopener" target="_blank">{html_escape(s1)}</a>' if u1 else html_escape(s1) for s1, u1 in srcs)
         q5 = f"Which provider gives the most {b} for {AMOUNT:,} {a}?"
         a5 = (f"Of the providers with a recent rate, {best[0]} paid the most: {fmt(best[2], rdig)} {b} for 1 {a}, "
-              f"so {fmt(AMOUNT * best[2])} {b} for {AMOUNT:,} {a}"
+              f"so {fmt_home(AMOUNT * best[2], b, 2)} {b} for {AMOUNT:,} {a}"
               + ("" if best[3] is None else (" with no fee" if float(best[3]) == 0 else f", with a fee of {fmt(float(best[3]))} {a}"))
               + ". A provider with a slightly lower rate but no fee can cost you less in total. Rates change during the day, so check the app before you send.")
         qa_extra.append((q5, a5))
@@ -961,6 +1002,7 @@ def conversion_page(a, b, rates, when):
     related = [(a, y) for y in HOME if y != b] + [(x, b) for x in GULF if x != a]
     others = "".join(f'<li><a href="{conv_path(x, y)}">{AMOUNT:,} {x} to {y}</a></li>' for x, y in related)
     style = ("\n  <style>.chg.up{color:#0a7a3d}.chg.down{color:#b42318}.table-scroll{overflow-x:auto}"
+             ".best-line{background:rgba(52,199,123,.12);border-radius:10px;padding:.6em .8em}.answer-sub{margin-top:-.4em}"
              ".prov-table small{color:var(--muted)}.prov-table td:nth-child(2){white-space:nowrap}</style>")
     meta = {"title": title, "description": desc, "path": conv_path(a, b), "active": "exchange", "en_only": True,
             "style": (f'<script type="application/ld+json">{json.dumps(faq, ensure_ascii=False)}</script>'
@@ -969,12 +1011,14 @@ def conversion_page(a, b, rates, when):
   <main id="main" tabindex="-1">
    <div class="wrap conv-page" data-updated="{iso}">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/exchange-rate.html">Exchange rates</a> › {a} to {b}</nav>
-    <h1>{AMOUNT:,} {a} to {b} today</h1>
+    <h1>{AMOUNT:,} {sn} ({a}) to {hn} ({b}) today</h1>
     <p class="lead">{an} to {bn} at the market rate.</p>
     <p class="rate-stamp">{stamp_html(when)}</p>
     <section class="answer-box" aria-labelledby="ansQ">
       <h2 id="ansQ">{q1}</h2>
-      <p class="answer-big"><strong>{AMOUNT:,} {a} = {fmt(total)} {b}</strong></p>
+      <p class="answer-big"><strong>{AMOUNT:,} {a} = {fmt_home(total, b, 2)} {b}</strong></p>
+      {f'<p class="answer-sub">That is about <strong>{lk} {bpl}</strong> at the market rate.</p>' if lk else ""}
+      {best_line}
       <p>{a1} {a2}</p>
       <table class="summary-table">
         <caption>{an} to {bn} · {stamp_html(when)}</caption>
