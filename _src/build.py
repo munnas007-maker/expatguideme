@@ -236,6 +236,20 @@ def _links(items):
     )
 
 
+POPULAR = [("/1000-sar-to-inr.html", "1000 SAR to INR"), ("/1000-aed-to-inr.html", "1000 AED to INR"),
+           ("/1000-omr-to-inr.html", "1000 OMR to INR"), ("/1000-qar-to-inr.html", "1000 QAR to INR"),
+           ("/1000-kwd-to-inr.html", "1000 KWD to INR"), ("/1000-bhd-to-inr.html", "1000 BHD to INR"),
+           ("/1000-sar-to-pkr.html", "1000 SAR to PKR"), ("/1000-aed-to-pkr.html", "1000 AED to PKR"),
+           ("/1000-aed-to-bdt.html", "1000 AED to BDT"), ("/1000-sar-to-bdt.html", "1000 SAR to BDT"),
+           ("/1000-aed-to-php.html", "1000 AED to PHP"), ("/1000-sar-to-php.html", "1000 SAR to PHP"),
+           ("/1000-sar-to-npr.html", "1000 SAR to NPR"), ("/1000-qar-to-npr.html", "1000 QAR to NPR"),
+           ("/family-visa-saudi-arabia.html", "Saudi family visa"), ("/family-visa-uae.html", "UAE family visa"),
+           ("/family-visa-qatar.html", "Qatar family visa"), ("/family-visa-kuwait.html", "Kuwait family visa"),
+           ("/family-visa-oman.html", "Oman family visa"), ("/family-visa-bahrain.html", "Bahrain family visa"),
+           ("/end-of-service-saudi-arabia.html", "Saudi end of service"), ("/end-of-service-uae.html", "UAE gratuity")]
+POPULAR_LINKS = " · ".join(f'<a href="{h}">{t}</a>' for h, t in POPULAR)
+
+
 def footer(credit):
     credit_html = (
         '\n      <p class="credit"><a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a></p>'
@@ -273,6 +287,10 @@ def footer(credit):
           </nav>
         </div>
       </div>
+      <nav class="footer-popular" aria-label="Popular">
+        <h3>Popular</h3>
+        <p>{POPULAR_LINKS}</p>
+      </nav>
 {ESSENTIALS}
       <div class="footer-app">
         <h3 data-s="appGet"></h3>
@@ -626,7 +644,15 @@ def build():
         check=True,
         env=dict(os.environ, TZ="UTC"),  # baked timestamps in UTC; visitors' browsers show their own time zone
     )
-    sitemap(public, conversion_pages() + eos_country_pages())
+    extra = conversion_pages() + eos_country_pages() + visa_country_pages()
+    for e in extra:
+        e.setdefault("file", e["path"].lstrip("/"))
+    subprocess.run(
+        ["node", os.path.join(SRC, "..", "prerender.cjs"), json.dumps([{"file": e["file"], "path": e["path"], "enOnly": True} for e in extra])],
+        check=True,
+        env=dict(os.environ, TZ="UTC"),
+    )
+    sitemap(public, extra)
     provider_list()
     latest_json()
     service_worker()
@@ -1253,6 +1279,135 @@ def eos_country_pages():
             f.write(static_forms(html))
         out.append({"path": meta["path"], "lastmod": datetime.date.today().isoformat()})
     print("built", len(out), "end-of-service country pages")
+    return out
+
+
+# ---------------------------------------------------------------------------
+# One static English page per country for the family visa guide, built from
+# _src/data/family_visa.json, so search engines can read the full guide
+# (the main family-visa.html page loads it with JavaScript).
+# ---------------------------------------------------------------------------
+def visa_path(cc):
+    return f"/family-visa-{EOS[cc]['slug']}.html"
+
+
+def _li(items, tag="ul"):
+    items = [x for x in (items or []) if x]
+    if not items:
+        return ""
+    return f"<{tag}>" + "".join(f"<li>{html_escape(x)}</li>" for x in items) + f"</{tag}>"
+
+
+def visa_section(cc, kind, e, nm):
+    t = (e.get("text") or {}).get("en") or {}
+    label = "Family residence visa" if kind == "family" else "Family visit visa"
+    sid = kind
+    parts = [f'<section class="visa-block" aria-labelledby="{sid}T"><h2 id="{sid}T">{label} in {nm}</h2>']
+    if t.get("summary"):
+        parts.append(f'<p class="answer-big-sm"><strong>{html_escape(t["summary"])}</strong></p>')
+    blocks = [("Checklist: have these ready", _li(t.get("checklist"))), ("Who can apply", _li(t.get("who"))),
+              ("Documents", _li(t.get("documents"))), ("Step by step", _li(t.get("steps"), "ol"))]
+    if t.get("processing"):
+        blocks.append(("Processing time", f"<p>{html_escape(t['processing'])}</p>"))
+    if t.get("validity"):
+        blocks.append(("How long it is valid", f"<p>{html_escape(t['validity'])}</p>"))
+    blocks += [("After your family arrives", _li(t.get("after"), "ol")), ("Extension, renewal and overstay fines", _li(t.get("extend"))),
+               ("Common mistakes", _li(t.get("mistakes"))), ("Good to know", _li(t.get("notes")))]
+    fees = e.get("fees") or []
+    if fees:
+        rows = "".join(f"<tr><td>{html_escape(f['item'])}</td><td>{fmt(f['amount'], 0 if float(f['amount']).is_integer() else 2)} {f['currency']}</td></tr>" for f in fees)
+        blocks.append(("Official government fees", f'<div class="table-scroll"><table class="summary-table"><thead><tr><th scope="col">Fee</th><th scope="col">Amount</th></tr></thead><tbody>{rows}</tbody></table></div>'))
+    for h, b in blocks:
+        if b:
+            parts.append(f"<h3>{h}</h3>{b}")
+    off = e.get("official") or []
+    if off:
+        parts.append("<h3>Where to apply (official)</h3><ul>" + "".join(
+            f'<li><a href="{html_escape(o["url"])}" rel="noopener" target="_blank">{html_escape(o["name"])}</a></li>' for o in off) + "</ul>")
+    when = _parse_ts(e.get("checked_at", ""))
+    if when:
+        parts.append(f'<p class="disclaimer-note">Checked against official government sources on {when.strftime("%-d %B %Y")}.</p>')
+    parts.append("</section>")
+    return "".join(parts), t
+
+
+def visa_country_page(cc, year, data):
+    nm, adj = EOS[cc]["name"], EOS[cc]["adj"]
+    the = "the UAE" if cc == "ae" else nm
+    disp = "UAE" if cc == "ae" else nm
+    path = visa_path(cc)
+    c = (data.get("countries") or {}).get(cc) or {}
+    secs, qa = [], []
+    for kind in ("family", "visit"):
+        e = c.get(kind)
+        if not e:
+            continue
+        h, t = visa_section(cc, kind, e, the)
+        secs.append(h)
+        lab = "family visa" if kind == "family" else "family visit visa"
+        if t.get("steps"):
+            qa.append((f"How do I apply for a {lab} in {the}?", " ".join(f"{i + 1}. {x}" for i, x in enumerate(t["steps"][:8]))))
+        if t.get("documents"):
+            qa.append((f"What documents are needed for a {lab} in {the}?", " ".join(t["documents"][:8])))
+        if t.get("who"):
+            qa.append((f"Who can get a {lab} in {the}?", " ".join(t["who"][:6])))
+    if not secs:
+        return None, None
+    title = f"{disp} Family Visa {year}: Documents, Steps & Fees (Residence + Visit) | ExpatGuideME"
+    first = ((c.get("family") or c.get("visit") or {}).get("text") or {}).get("en", {}).get("summary", "")
+    desc = (f"How to bring your family to {the} in {year}: who can apply, documents, step-by-step process, official fees, "
+            "and the family visit visa. Simple English, from official government sources.")[:300]
+    faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Family visa", "item": SITE_URL + "/family-visa.html"},
+        {"@type": "ListItem", "position": 3, "name": disp, "item": SITE_URL + path}]}
+    others = "".join(f'<li><a href="{visa_path(k)}">Family visa in {"the UAE" if k == "ae" else v["name"]}</a></li>' for k, v in EOS.items() if k != cc)
+    toc = "".join(f'<a class="btn" href="#{k}T">{"Family residence visa" if k == "family" else "Family visit visa"}</a>' for k in ("family", "visit") if c.get(k))
+    meta = {"title": title, "description": html_escape(desc), "path": path, "active": "visa", "en_only": True,
+            "style": (f'<script type="application/ld+json">{json.dumps(faq, ensure_ascii=False)}</script>'
+                      f'\n  <script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>'
+                      "\n  <style>.table-scroll{overflow-x:auto}.visa-block{margin-top:28px}.visa-block h3{margin-top:20px}"
+                      ".visa-block li{margin:6px 0}</style>")}
+    body = f"""
+  <main id="main" tabindex="-1">
+   <div class="wrap conv-page" data-updated="{datetime.date.today().isoformat()}">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/family-visa.html">Family visa</a> › {disp}</nav>
+    <h1>{disp} family visa and family visit visa guide ({year})</h1>
+    <p class="lead">How an expat worker can bring a wife or husband, children or parents to {the}: who can apply, documents, steps, official fees and what to do after arrival. Written in simple English from official government sources.</p>
+    <section class="answer-box" aria-labelledby="sumT">
+      <h2 id="sumT">In short</h2>
+      <p>{html_escape(first)}</p>
+      <div class="cta-row">{toc}<a class="btn btn-primary" href="/family-visa.html">Read this guide in your language</a></div>
+    </section>
+    {"".join(secs)}
+    <section aria-labelledby="moreTitle">
+      <h2 id="moreTitle">Other Gulf countries</h2>
+      <ul class="conv-links">{others}</ul>
+      <p><a href="/family-cost.html">Monthly cost of living for a family</a> · <a href="/end-of-service-{EOS[cc]['slug']}.html">End of service in {the}</a> · <a href="/id-residency.html">ID and residency</a></p>
+    </section>
+    <p class="disclaimer-note">Information only, not legal advice. Rules and fees change; always confirm on the official portal before you pay.</p>
+   </div>
+  </main>"""
+    return meta, body
+
+
+def visa_country_pages():
+    year = datetime.datetime.now(datetime.timezone.utc).year
+    data = visa_data() if callable(globals().get("visa_data")) else {}
+    out = []
+    for cc in EOS:
+        meta, body = visa_country_page(cc, year, data)
+        if not meta:
+            continue
+        html = (head(meta) + "\n" + header(meta["active"]) + "\n" + body + "\n" + footer(True)
+                + '\n  <script src="/assets/site.js"></script>\n</body>\n</html>\n')
+        name = meta["path"].lstrip("/")
+        with open(os.path.join(ROOT, "site", name), "w", encoding="utf-8") as f:
+            f.write(static_forms(html))
+        out.append({"file": name, "path": meta["path"], "lastmod": datetime.date.today().isoformat()})
+    print("built", len(out), "family visa country pages")
     return out
 
 

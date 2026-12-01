@@ -52,7 +52,7 @@ function shorten(text, max) {
   return (sp > max * 0.6 ? cut.slice(0, sp) : cut) + "…";
 }
 
-async function render(file, pagePath, lang) {
+async function render(file, pagePath, lang, enOnly) {
   const raw = fs.readFileSync(path.join(SITE, file), "utf8");
   const clean = new JSDOM(raw);
   const A = clean.window.document;
@@ -94,8 +94,8 @@ async function render(file, pagePath, lang) {
   });
   A.querySelectorAll("[data-pr]").forEach((el) => el.removeAttribute("data-pr"));
 
-  faqSchema(A);
-  if (A.querySelector(".answer-box")) {
+  if (!enOnly) faqSchema(A);
+  if (!enOnly && A.querySelector(".answer-box")) {
     const h1t = ((B.querySelector("h1") || {}).textContent || "").trim();
     const leadT = ((B.querySelector(".lead") || {}).textContent || "").replace(/\s+/g, " ").trim();
     addJson(A, {
@@ -129,7 +129,7 @@ async function render(file, pagePath, lang) {
 
     A.querySelectorAll("a[href^='/']").forEach((a) => {
       const h = a.getAttribute("href");
-      if (/^\/(assets|api)\//.test(h) || /\.(xml|txt|png|svg|ico|webmanifest)$/.test(h) || /^\/\d+-[a-z]{3}-to-[a-z]{3}\.html/.test(h)) return;
+      if (/^\/(assets|api)\//.test(h) || /\.(xml|txt|png|svg|ico|webmanifest)$/.test(h) || /^\/\d+-[a-z]{3}-to-[a-z]{3}\.html/.test(h) || /^\/(family-visa|end-of-service)-[a-z-]+\.html/.test(h)) return;
       a.setAttribute("href", "/" + lang + h);
     });
 
@@ -143,6 +143,10 @@ async function render(file, pagePath, lang) {
 
 (async () => {
   for (const p of pages) {
+    if (p.enOnly) {
+      await render(p.file, p.path, "en", true);
+      continue;
+    }
     for (const lang of LANGS) await render(p.file, p.path, lang);
     await render(p.file, p.path, "en");
     console.log("translated", p.file, "→", LANGS.join(", "), "+ en");
