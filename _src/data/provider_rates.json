@@ -111,9 +111,9 @@
     },
     "AED-INR": {
       "orient": {
-        "rate": 24.88,
+        "rate": 25.04,
         "fee": null,
-        "checked_at": "2026-12-01T06:24:34Z",
+        "checked_at": "2026-12-01T10:24:43Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       }
