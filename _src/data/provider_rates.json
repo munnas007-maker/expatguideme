@@ -6,7 +6,7 @@
       "tiqmo": {
         "rate": 24.51,
         "fee": 0.0,
-        "checked_at": "2026-12-03T10:58:19Z",
+        "checked_at": "2026-12-03T13:27:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -20,49 +20,49 @@
       "stcbank": {
         "rate": 24.599,
         "fee": 15.0,
-        "checked_at": "2026-12-03T11:58:19Z",
+        "checked_at": "2026-12-03T14:27:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "tahweel": {
         "rate": 24.535,
         "fee": 13.0,
-        "checked_at": "2026-12-03T12:58:19Z",
+        "checked_at": "2026-12-03T15:27:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "enbdksa": {
-        "rate": 24.6,
+        "rate": 24.588,
         "fee": null,
-        "checked_at": "2026-12-03T03:11:44Z",
+        "checked_at": "2026-12-03T05:27:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "alinmapay": {
         "rate": 24.551,
         "fee": null,
-        "checked_at": "2026-12-03T11:58:19Z",
+        "checked_at": "2026-12-03T14:27:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "snbquickpay": {
         "rate": 24.66,
         "fee": 0.0,
-        "checked_at": "2026-12-03T12:58:19Z",
+        "checked_at": "2026-12-03T15:27:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "enjaz": {
         "rate": 24.63,
         "fee": 14.0,
-        "checked_at": "2026-12-03T12:58:19Z",
+        "checked_at": "2026-12-03T15:27:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "mobilypay": {
         "rate": 24.57,
         "fee": 9.0,
-        "checked_at": "2026-12-03T10:58:19Z",
+        "checked_at": "2026-12-03T13:27:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -76,21 +76,21 @@
       "d360": {
         "rate": 24.6,
         "fee": 0.0,
-        "checked_at": "2026-12-03T11:58:19Z",
+        "checked_at": "2026-12-03T14:27:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "urpay": {
         "rate": 24.599,
         "fee": 0.0,
-        "checked_at": "2026-12-03T11:58:19Z",
+        "checked_at": "2026-12-03T14:27:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "barq": {
         "rate": 24.63,
         "fee": 0.0,
-        "checked_at": "2026-12-03T13:08:19Z",
+        "checked_at": "2026-12-03T15:37:50Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -106,28 +106,28 @@
       "orient": {
         "rate": 25.17,
         "fee": null,
-        "checked_at": "2026-12-03T11:58:19Z",
+        "checked_at": "2026-12-03T16:24:50Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "lulu": {
         "rate": 25.33,
         "fee": null,
-        "checked_at": "2026-12-03T11:58:19Z",
+        "checked_at": "2026-12-03T16:09:50Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alansari": {
         "rate": 25.25,
         "fee": null,
-        "checked_at": "2026-12-03T11:58:19Z",
+        "checked_at": "2026-12-03T15:59:50Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alfardan": {
         "rate": 25.0,
         "fee": null,
-        "checked_at": "2026-12-03T11:58:19Z",
+        "checked_at": "2026-12-03T16:14:50Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       }
