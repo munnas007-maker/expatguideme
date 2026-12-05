@@ -4,16 +4,16 @@
   "rates": {
     "SAR-INR": {
       "tiqmo": {
-        "rate": 24.61,
+        "rate": 24.6004,
         "fee": 0.0,
-        "checked_at": "2026-12-04T20:45:51Z",
+        "checked_at": "2026-12-04T21:44:30Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "binyalla": {
         "rate": 24.61,
         "fee": null,
-        "checked_at": "2026-12-04T06:44:53Z",
+        "checked_at": "2026-12-04T08:44:30Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -41,14 +41,14 @@
       "snbquickpay": {
         "rate": 24.6239,
         "fee": 0.0,
-        "checked_at": "2026-12-04T20:44:53Z",
+        "checked_at": "2026-12-04T22:44:30Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "enjaz": {
         "rate": 24.634,
         "fee": 14.0,
-        "checked_at": "2026-12-05T14:44:53Z",
+        "checked_at": "2026-12-05T16:44:30Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -62,7 +62,7 @@
       "d360": {
         "rate": 24.61,
         "fee": 0.0,
-        "checked_at": "2026-12-04T20:44:53Z",
+        "checked_at": "2026-12-04T22:44:30Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -90,14 +90,14 @@
       "friendipay": {
         "rate": 24.54,
         "fee": 0.0,
-        "checked_at": "2026-12-04T19:44:53Z",
+        "checked_at": "2026-12-04T21:44:30Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "fawri": {
         "rate": 24.4188,
         "fee": 7.0,
-        "checked_at": "2026-12-04T06:44:53Z",
+        "checked_at": "2026-12-04T08:44:30Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       }
