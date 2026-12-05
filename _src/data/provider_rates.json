@@ -46,9 +46,9 @@
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "enjaz": {
-        "rate": 24.628,
+        "rate": 24.634,
         "fee": 14.0,
-        "checked_at": "2026-12-04T18:45:51Z",
+        "checked_at": "2026-12-05T06:50:30Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -86,34 +86,48 @@
         "checked_at": "2026-12-04T00:08:20Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
+      },
+      "friendipay": {
+        "rate": 24.54,
+        "fee": 0.0,
+        "checked_at": "2026-12-04T11:50:30Z",
+        "src": "indianinsaudiarabia.com",
+        "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
+      },
+      "fawri": {
+        "rate": 24.4188,
+        "fee": 7.0,
+        "checked_at": "2026-12-03T22:50:30Z",
+        "src": "indianinsaudiarabia.com",
+        "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       }
     },
     "AED-INR": {
       "orient": {
         "rate": 25.17,
         "fee": null,
-        "checked_at": "2026-12-05T08:24:51Z",
+        "checked_at": "2026-12-05T10:25:30Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "lulu": {
         "rate": 25.33,
         "fee": null,
-        "checked_at": "2026-12-05T08:09:51Z",
+        "checked_at": "2026-12-05T10:10:30Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alansari": {
         "rate": 25.25,
         "fee": null,
-        "checked_at": "2026-12-05T07:59:51Z",
+        "checked_at": "2026-12-05T10:00:30Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alfardan": {
         "rate": 25.0,
         "fee": null,
-        "checked_at": "2026-12-05T08:14:51Z",
+        "checked_at": "2026-12-05T10:15:30Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       }
