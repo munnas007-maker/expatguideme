@@ -6,14 +6,14 @@
       "tiqmo": {
         "rate": 24.6004,
         "fee": 0.0,
-        "checked_at": "2026-12-04T21:44:30Z",
+        "checked_at": "2026-12-04T23:41:34Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "binyalla": {
         "rate": 24.61,
         "fee": null,
-        "checked_at": "2026-12-04T08:44:30Z",
+        "checked_at": "2026-12-04T10:41:34Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -41,14 +41,14 @@
       "snbquickpay": {
         "rate": 24.6239,
         "fee": 0.0,
-        "checked_at": "2026-12-04T22:44:30Z",
+        "checked_at": "2026-12-05T00:41:34Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "enjaz": {
         "rate": 24.634,
         "fee": 14.0,
-        "checked_at": "2026-12-05T16:44:30Z",
+        "checked_at": "2026-12-05T18:41:34Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -62,14 +62,7 @@
       "d360": {
         "rate": 24.61,
         "fee": 0.0,
-        "checked_at": "2026-12-04T22:44:30Z",
-        "src": "indianinsaudiarabia.com",
-        "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
-      },
-      "urpay": {
-        "rate": 24.599,
-        "fee": 0.0,
-        "checked_at": "2026-12-03T22:08:20Z",
+        "checked_at": "2026-12-05T00:41:34Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -90,14 +83,14 @@
       "friendipay": {
         "rate": 24.54,
         "fee": 0.0,
-        "checked_at": "2026-12-04T21:44:30Z",
+        "checked_at": "2026-12-04T23:41:34Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "fawri": {
         "rate": 24.4188,
         "fee": 7.0,
-        "checked_at": "2026-12-04T08:44:30Z",
+        "checked_at": "2026-12-04T10:41:34Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       }
