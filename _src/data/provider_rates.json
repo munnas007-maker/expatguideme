@@ -6,7 +6,7 @@
       "tiqmo": {
         "rate": 24.61,
         "fee": 0.0,
-        "checked_at": "2026-12-04T18:59:56Z",
+        "checked_at": "2026-12-04T20:45:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -20,7 +20,7 @@
       "stcbank": {
         "rate": 24.6,
         "fee": 15.0,
-        "checked_at": "2026-12-04T20:59:56Z",
+        "checked_at": "2026-12-04T22:45:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -41,28 +41,28 @@
       "snbquickpay": {
         "rate": 24.59,
         "fee": 0.0,
-        "checked_at": "2026-12-04T12:59:56Z",
+        "checked_at": "2026-12-04T14:45:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "enjaz": {
         "rate": 24.628,
         "fee": 14.0,
-        "checked_at": "2026-12-04T16:59:56Z",
+        "checked_at": "2026-12-04T18:45:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "mobilypay": {
         "rate": 24.58,
         "fee": 9.0,
-        "checked_at": "2026-12-04T10:59:56Z",
+        "checked_at": "2026-12-04T12:45:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "d360": {
         "rate": 24.6,
         "fee": 0.0,
-        "checked_at": "2026-12-04T16:59:56Z",
+        "checked_at": "2026-12-04T18:45:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -76,7 +76,7 @@
       "barq": {
         "rate": 24.53,
         "fee": 0.0,
-        "checked_at": "2026-12-04T15:59:56Z",
+        "checked_at": "2026-12-04T17:45:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -92,28 +92,28 @@
       "orient": {
         "rate": 25.17,
         "fee": null,
-        "checked_at": "2026-12-05T06:24:56Z",
+        "checked_at": "2026-12-05T08:24:51Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "lulu": {
         "rate": 25.33,
         "fee": null,
-        "checked_at": "2026-12-05T06:09:56Z",
+        "checked_at": "2026-12-05T08:09:51Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alansari": {
         "rate": 25.25,
         "fee": null,
-        "checked_at": "2026-12-05T05:59:56Z",
+        "checked_at": "2026-12-05T07:59:51Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alfardan": {
         "rate": 25.0,
         "fee": null,
-        "checked_at": "2026-12-05T06:14:56Z",
+        "checked_at": "2026-12-05T08:14:51Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       }
