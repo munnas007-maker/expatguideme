@@ -1,8 +1,8 @@
 {
   "source": "currencyfreaks.com",
   "base": "USD",
-  "time_last_update_unix": 1796428740,
-  "time_last_update_utc": "Fri, 04 Dec 2026 23:59:00 +0000",
+  "time_last_update_unix": 1796515140,
+  "time_last_update_utc": "Sat, 05 Dec 2026 23:59:00 +0000",
   "rates": {
     "AED": 3.6725,
     "AFN": 64.4596,
@@ -36,12 +36,12 @@
     "NZD": 1.85891,
     "OMR": 0.38504,
     "PHP": 64.0385,
-    "PKR": 276.25,
+    "PKR": 276.026716,
     "QAR": 3.645,
     "SAR": 3.75355,
     "SDG": 600.191,
     "SGD": 1.29545,
-    "SYP": 122.355531927,
+    "SYP": 122.368315976,
     "THB": 33.98,
     "TND": 3.0934,
     "TRY": 50.9667,
@@ -55,7 +55,7 @@
   "gold": {
     "usd_per_troy_ounce": 3796.01,
     "usd_per_gram_24k": 122.0445,
-    "updated_at": "2026-12-04T23:59:00Z",
+    "updated_at": "2026-12-05T23:59:00Z",
     "source": "currencyfreaks.com"
   }
 }
