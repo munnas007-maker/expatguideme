@@ -1,6 +1,6 @@
 {
  "_help": "SIM and internet offers shown on sim-internet.html. Updated weekly by a scheduled Claude task that reads each company's official website. Every plan must come from the company's own site: name, price (number, as shown by the company), currency, data, calls, validity, kind (prepaid|postpaid|data|home|esim), url (the official page it was read from), note (e.g. 'incl. VAT'). checked_at: UTC time the company's site was last checked. Never estimate a price. affiliate_url: only a real referral link the Manager has received from that company's programme.",
- "updated_at": "2026-12-06T00:50:00Z",
+ "updated_at": "2026-12-13T00:20:59Z",
  "countries": {
   "sa": [
    {
@@ -15,7 +15,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "baity fiber prepaid 6/12-month packages: 1-2 extra months free, free modem and installation",
      "url": "https://www.stc.com.sa/en/personal/homepackages/baity-fiber-packages.html"
@@ -102,10 +102,10 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
-     "text": "Home Fiber Postpaid 400: SAR 207/month for the first 3 months for new subscribers (then SAR 345), until 11 Dec 2026",
-     "url": "https://mobily.com.sa/web/en/personal/home/fiber-postpaid/fiber-postpaid-400"
+     "text": "Prepaid 75: free 15GB local data + 35GB social media with each bundle until 25 Dec 2026",
+     "url": "https://mobily.com.sa/web/en/personal/mobile/prepaid/voice-prepaid-plans/prepaid-75/prepaid-75"
     },
     "affiliate_url": null,
     "plans": [
@@ -162,7 +162,7 @@
       "validity": "monthly, 12-cycle contract",
       "kind": "home",
       "url": "https://mobily.com.sa/web/en/personal/home/fiber-postpaid/fiber-postpaid-400",
-      "note": "incl. 15% VAT; SAR 207/month first 3 months for new subscribers"
+      "note": "incl. 15% VAT; free router, installation and activation; free Mobily TV + Amazon Prime"
      }
     ]
    },
@@ -177,8 +177,11 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
-    "offer": null,
+    "checked_at": "2026-12-13T00:30:00Z",
+    "offer": {
+     "text": "End-of-year offer: 5G+ Home Basic SAR 199/month (was SAR 239), 5G+ Home SAR 239 (was 299)",
+     "url": "https://shop.sa.zain.com/en/home-plans/5g/postpaid-5g-home-plans"
+    },
     "affiliate_url": null,
     "plans": [
      {
@@ -186,7 +189,7 @@
       "price": 49,
       "currency": "SAR",
       "data": "2GB + 2GB social",
-      "calls": "250 local minutes",
+      "calls": "100+150 local minutes",
       "validity": "4 weeks",
       "kind": "prepaid",
       "url": "https://shop.sa.zain.com/en/product/prepaid-voice-shabab-digital",
@@ -238,14 +241,14 @@
      },
      {
       "name": "5G+ Home Basic",
-      "price": 239,
+      "price": 199,
       "currency": "SAR",
       "data": "Unlimited, up to 100Mbps",
       "calls": "",
       "validity": "monthly",
       "kind": "home",
       "url": "https://shop.sa.zain.com/en/home-plans/5g/postpaid-5g-home-plans",
-      "note": "15% VAT included; free 5G router; postpaid"
+      "note": "15% VAT included; end-of-year offer price (regular SAR 239); free 5G router; postpaid"
      }
     ]
    },
@@ -260,7 +263,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -331,7 +334,7 @@
      "postpaid",
      "data"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -414,7 +417,7 @@
      "data",
      "esim"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -433,8 +436,8 @@
       "name": "Yalla 70",
       "price": 80.5,
       "currency": "SAR",
-      "data": "15GB + 20GB social",
-      "calls": "350 local minutes",
+      "data": "20GB + 20GB social",
+      "calls": "200 local minutes",
       "validity": "30 days",
       "kind": "prepaid",
       "url": "https://lebara.sa/en/bundle_category/latest-bundle",
@@ -497,7 +500,7 @@
      "data",
      "esim"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -561,7 +564,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "Prepaid SIM for AED 40 (was AED 55) with AED 40 credit included; 25% off for 6 months on selected New Freedom postpaid plans plus 6 months free STARZPLAY",
      "url": "https://www.eand.ae/eshop/mobile-plans/postpaid/plans/postpaid-plans?subCategory=cat1970015&category=cat1970020&lang=en"
@@ -648,9 +651,9 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
-     "text": "Up to 40% off selected Power Plans for 6 months; 50% off yearly Prepaid Flexi plans plus a free special number",
+     "text": "Up to 40% off selected Power Plans for 6 months; 50% off yearly Prepaid Flexi plans plus a free special number (Eid Al Etihad offer: extra 55GB data on yearly Prepaid Flexi plans)",
      "url": "https://shop.du.ae/en/personal/s-du-postpaid-plans"
     },
     "affiliate_url": null,
@@ -735,7 +738,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "Save 50% on 12-month mobile plans (30% on 6-month); free data upgrade when you buy online",
      "url": "https://www.virginmobile.ae/monthly-plans"
@@ -823,7 +826,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "Shahry+ exclusive online offer for new lines and prepaid-to-postpaid migrations: save up to QR40/month for the first 4 months (e.g. Shahry+ Go QR130 instead of QR140)",
      "url": "https://www.ooredoo.qa/web/en/postpaid-plans/shahry/"
@@ -909,7 +912,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "Vodafone Home 1 Gbps fibre: buy online for QR 290/month (was QR 350)",
      "url": "https://www.vodafone.qa/en/services/home/gigahome"
@@ -1070,7 +1073,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "Limited-time offer: unlimited 5G Advanced home internet (5G Outdoor) from KD 12.5/month on 24-month commitment",
      "url": "https://www.ooredoo.com.kw/en/homeinternet-5g"
@@ -1156,7 +1159,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -1236,7 +1239,7 @@
     "kinds": [
      "prepaid"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -1261,7 +1264,7 @@
     "kinds": [
      "prepaid"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -1336,7 +1339,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "Talk more add-on: pay OMR 3 and get OMR 9 in talk time",
      "url": "https://www.omantel.om/en/personal/mobile-prepaid"
@@ -1422,7 +1425,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -1505,7 +1508,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": null,
     "affiliate_url": null,
     "plans": [
@@ -1586,7 +1589,7 @@
      "prepaid",
      "data"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "5% bonus credit when you recharge online via the Friendi Mobile App or website",
      "url": "https://friendi.om/en/offers/"
@@ -1755,7 +1758,7 @@
      "home",
      "esim"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "Free Red Box Premium Wi-Fi with new Ultra Home fiber activations/upgrades of 300 Mbps+ (orders 1 Oct - 31 Dec 2026)",
      "url": "https://www.batelco.com/ultra-home/"
@@ -1841,7 +1844,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "Double data on Wiyana postpaid plans (e.g. Wiyana Intl: 30GB + 30GB additional)",
      "url": "https://www.bh.zain.com/instant-activation/mobile/postpaid/wiyana-plans"
@@ -1912,7 +1915,7 @@
       "validity": "Monthly",
       "kind": "home",
       "url": "https://www.bh.zain.com/instant-activation/broadband/fiber/fiber-plans?utm_ref=broadband",
-      "note": "page states 10% VAT inclusive; 300/60 Mbps; 3 mesh routers free; connection BD11 with commitment / BD22 without"
+      "note": "page states 10% VAT inclusive; 300/60 Mbps; 3 mesh routers free; connection BD11 with commitment / BD22 without; plan card shows 'Enjoy 3 Months Free' promo badge"
      }
     ]
    },
@@ -1927,7 +1930,7 @@
      "data",
      "home"
     ],
-    "checked_at": "2026-12-06T00:30:00Z",
+    "checked_at": "2026-12-13T00:30:00Z",
     "offer": {
      "text": "Fiber 19.15 plan includes BD100 cashback or a free/discounted device (24-month contract)",
      "url": "https://shop.stc.com.bh/index.php?route=product%2Fhbbplans"
@@ -1976,7 +1979,7 @@
       "validity": "Monthly, 12-month contract",
       "kind": "postpaid",
       "url": "https://shop.stc.com.bh/index.php?route=product%2Fcategory&path=65",
-      "note": "page says VAT inclusive; BD5.5 one-time connection fee (waived on digital channels during promo); hotspot add-on BD2/month"
+      "note": "page says VAT inclusive; BD5.5 one-time connection fee (waived on digital channels during promo); hotspot add-on BD2/month; card shows double data 'national day offer' (+30GB, e-shop/app, 12-month contract, 6 months)"
      },
      {
       "name": "fiber 17.5",
