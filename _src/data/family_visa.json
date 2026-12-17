@@ -622,11 +622,15 @@
     }
    },
    "visit": {
-    "checked_at": "2026-11-30T23:55:27Z",
+    "checked_at": "2026-12-17T13:00:00Z",
     "official": [
      {
       "name": "Ministry of Foreign Affairs - Family Visit Request",
       "url": "https://www.mofa.gov.sa/en/eservices/Pages/svc13.aspx"
+     },
+     {
+      "name": "KSA Visa - Family and Friends visit visa",
+      "url": "https://ksavisa.sa/visa/family/details"
      },
      {
       "name": "KSA Visa - Saudi visa platform",
@@ -646,7 +650,9 @@
      "https://www.spa.gov.sa/en/N2633091",
      "https://www.spa.gov.sa/en/N2303510",
      "https://www.spa.gov.sa/en/N2368339",
-     "https://bd.saudiembassy.sa/en/eServices/Pages/default.aspx"
+     "https://bd.saudiembassy.sa/en/eServices/Pages/default.aspx",
+     "https://ksavisa.sa/visa/family/details",
+     "https://haj.gov.sa/en/Media-Center/Ministry-News/2026/Ministry-of-Hajj-and-Umrah-Announces-the-Umrah-Season-Calendar-for-1448-AH"
     ],
     "fees": [],
     "text": {
@@ -683,7 +689,7 @@
        "Your relative then gets the visa in their home country. No official page we could open explains this step. Ask the Saudi embassy in that country."
       ],
       "processing": "The Ministry of Foreign Affairs says 3 working days for the request. Some cases take longer.",
-      "validity": "You can extend a visit visa on Absher. The total stay with extensions cannot be more than 180 days. No official page we could open states the first stay length or the single and multiple entry options.",
+      "validity": "The KSA Visa platform lists two choices: single entry (valid 90 days, stay up to 90 days) and multiple entry (valid 1 year, stay up to 90 days each visit). You can extend a visit on Absher, but the total stay with extensions cannot be more than 180 days.",
       "after": [
        "The visitor must keep valid medical insurance. It is needed to extend the visa.",
        "Note the visa end date. Extend it on time or the visitor must leave before it ends."
@@ -708,8 +714,10 @@
        "No medical insurance or unpaid traffic fines when extending."
       ],
       "notes": [
+       "Indian citizens: news reports in December 2026 say the 1-year multiple-entry family visit visa is open again for Indians. We found no official announcement, so choose it only if the application form shows 'Multiple Entry'.",
        "We could not confirm the extension fee on an official page. Absher shows it before you pay.",
        "We could not confirm the visa fee itself on an official page. The platform shows it.",
+       "Umrah visa dates before Hajj 2027 (Ministry of Hajj and Umrah): last day to issue Umrah visas is 9 March 2027 (1 Shawwal 1448), last day to enter Saudi Arabia is 23 March 2027 (15 Shawwal), last day to leave is 7 April 2027 (30 Shawwal).",
        "To report people who break residency rules, call 911 in Makkah, Madinah, Riyadh and the Eastern region, or 999 in other regions."
       ],
       "fee_items": {}
@@ -747,7 +755,7 @@
        "بعد ذلك يحصل قريبك على التأشيرة في بلده. لم نجد صفحة رسمية تشرح هذه الخطوة. اسأل السفارة السعودية في ذلك البلد."
       ],
       "processing": "تقول وزارة الخارجية إن الطلب يستغرق 3 أيام عمل. بعض الحالات تأخذ وقتاً أطول.",
-      "validity": "يمكنك تمديد تأشيرة الزيارة عبر Absher. مجموع مدة البقاء مع التمديدات لا يمكن أن يزيد عن 180 يوماً. لم نجد صفحة رسمية تذكر مدة البقاء الأولى أو خيارات الدخول لمرة واحدة أو لعدة مرات.",
+      "validity": "تعرض منصة KSA Visa خيارين: دخول لمرة واحدة (صالحة 90 يوماً، والبقاء حتى 90 يوماً) ودخول متعدد (صالحة سنة واحدة، والبقاء حتى 90 يوماً في كل زيارة). يمكنك تمديد الزيارة عبر Absher، لكن مجموع مدة البقاء مع التمديدات لا يمكن أن يزيد عن 180 يوماً.",
       "after": [
        "يجب أن يكون لدى الزائر تأمين طبي ساري. هو مطلوب لتمديد التأشيرة.",
        "انتبه لتاريخ انتهاء التأشيرة. مددها في الوقت المناسب وإلا يجب أن يغادر الزائر قبل انتهائها."
@@ -772,8 +780,10 @@
        "عدم وجود تأمين طبي أو وجود مخالفات مرورية غير مدفوعة عند التمديد."
       ],
       "notes": [
+       "المواطنون الهنود: تقول تقارير إخبارية في ديسمبر 2026 إن تأشيرة الزيارة العائلية متعددة الدخول لمدة سنة فُتحت من جديد للهنود. لم نجد إعلاناً رسمياً، لذلك اختر هذا النوع فقط إذا ظهر خيار 'دخول متعدد' في نموذج الطلب.",
        "لم نتمكن من تأكيد رسوم التمديد من صفحة رسمية. Absher يعرضها قبل الدفع.",
        "لم نتمكن من تأكيد رسوم التأشيرة نفسها من صفحة رسمية. المنصة تعرضها.",
+       "مواعيد تأشيرة العمرة قبل حج 2027 (وزارة الحج والعمرة): آخر يوم لإصدار تأشيرات العمرة 9 مارس 2027 (1 شوال 1448)، آخر يوم للدخول إلى المملكة 23 مارس 2027 (15 شوال)، آخر يوم للمغادرة 7 أبريل 2027 (30 شوال).",
        "للإبلاغ عن مخالفي أنظمة الإقامة، اتصل على 911 في مكة والمدينة والرياض والمنطقة الشرقية، أو 999 في المناطق الأخرى."
       ],
       "fee_items": {}
@@ -811,7 +821,7 @@
        "फिर आपका रिश्तेदार अपने देश में वीज़ा लेता है। जो सरकारी पेज हम खोल पाए, उनमें यह कदम नहीं समझाया गया। उस देश में सऊदी दूतावास से पूछें।"
       ],
       "processing": "विदेश मंत्रालय (Ministry of Foreign Affairs) के अनुसार रिक्वेस्ट में 3 कामकाजी दिन लगते हैं। कुछ मामलों में ज़्यादा समय लगता है।",
-      "validity": "आप Absher पर विज़िट वीज़ा बढ़ा सकते हैं। बढ़ाने के बाद भी कुल रुकना 180 दिन से ज़्यादा नहीं हो सकता। जो सरकारी पेज हम खोल पाए, उनमें पहली बार रुकने की अवधि और सिंगल या मल्टीपल एंट्री के विकल्प नहीं लिखे हैं।",
+      "validity": "KSA Visa प्लेटफ़ॉर्म पर दो विकल्प हैं: सिंगल एंट्री (90 दिन मान्य, 90 दिन तक रुक सकते हैं) और मल्टीपल एंट्री (1 साल मान्य, हर बार 90 दिन तक रुक सकते हैं)। आप Absher पर विज़िट बढ़ा सकते हैं, लेकिन बढ़ाने के बाद भी कुल रुकना 180 दिन से ज़्यादा नहीं हो सकता।",
       "after": [
        "विज़िटर के पास वैध मेडिकल इंश्योरेंस होना चाहिए। वीज़ा बढ़ाने के लिए यह ज़रूरी है।",
        "वीज़ा खत्म होने की तारीख याद रखें। समय पर बढ़ाएँ, नहीं तो विज़िटर को उससे पहले देश छोड़ना होगा।"
@@ -836,8 +846,10 @@
        "बढ़ाते समय मेडिकल इंश्योरेंस न होना या ट्रैफिक जुर्माना बाकी होना।"
       ],
       "notes": [
+       "भारतीय नागरिक: दिसंबर 2026 की खबरों के अनुसार 1 साल का मल्टीपल एंट्री फ़ैमिली विज़िट वीज़ा भारतीयों के लिए फिर से खुल गया है। हमें कोई सरकारी घोषणा नहीं मिली, इसलिए इसे तभी चुनें जब आवेदन फ़ॉर्म में 'Multiple Entry' दिखे।",
        "हम सरकारी पेज पर वीज़ा बढ़ाने की फीस पक्की नहीं कर पाए। फीस भरने से पहले Absher इसे दिखाता है।",
        "हम सरकारी पेज पर वीज़ा की फीस भी पक्की नहीं कर पाए। प्लेटफॉर्म इसे दिखाता है।",
+       "हज 2027 से पहले उमरा वीज़ा की तारीखें (Ministry of Hajj and Umrah): उमरा वीज़ा जारी होने का आखिरी दिन 9 मार्च 2027 (1 शव्वाल 1448), सऊदी अरब में आने का आखिरी दिन 23 मार्च 2027 (15 शव्वाल), निकलने का आखिरी दिन 7 अप्रैल 2027 (30 शव्वाल)।",
        "रेज़िडेंसी नियम तोड़ने वालों की शिकायत के लिए Makkah, Madinah, Riyadh और Eastern region में 911 पर, और बाकी इलाकों में 999 पर कॉल करें।"
       ],
       "fee_items": {}
@@ -875,7 +887,7 @@
        "അതിന് ശേഷം നിങ്ങളുടെ ബന്ധു സ്വന്തം നാട്ടിൽ നിന്ന് വിസ എടുക്കണം. ഈ ഘട്ടം ഞങ്ങൾ തുറന്നുനോക്കിയ ഒരു ഔദ്യോഗിക പേജിലും വിശദീകരിക്കുന്നില്ല. ആ രാജ്യത്തെ സൗദി എംബസിയോട് ചോദിക്കുക."
       ],
       "processing": "അപേക്ഷയ്ക്ക് 3 പ്രവൃത്തി ദിവസം എടുക്കും എന്ന് വിദേശകാര്യ മന്ത്രാലയം പറയുന്നു. ചില കേസുകളിൽ കൂടുതൽ സമയം എടുക്കും.",
-      "validity": "വിസിറ്റ് വിസ Absher-ൽ നീട്ടാം. നീട്ടിയതടക്കം ആകെ താമസം 180 ദിവസത്തിൽ കൂടാൻ പാടില്ല. ആദ്യം എത്ര ദിവസം താമസിക്കാം, സിംഗിൾ എൻട്രിയോ മൾട്ടിപ്പിൾ എൻട്രിയോ എന്നൊന്നും ഞങ്ങൾ തുറന്നുനോക്കിയ ഒരു ഔദ്യോഗിക പേജിലും പറയുന്നില്ല.",
+      "validity": "KSA Visa പ്ലാറ്റ്‌ഫോമിൽ രണ്ട് തരം ഉണ്ട്: സിംഗിൾ എൻട്രി (90 ദിവസം കാലാവധി, 90 ദിവസം വരെ താമസം), മൾട്ടിപ്പിൾ എൻട്രി (1 വർഷം കാലാവധി, ഓരോ വരവിലും 90 ദിവസം വരെ താമസം). Absher-ൽ വിസിറ്റ് നീട്ടാം, പക്ഷേ നീട്ടിയതടക്കം ആകെ താമസം 180 ദിവസത്തിൽ കൂടാൻ പാടില്ല.",
       "after": [
        "സന്ദർശകന് എപ്പോഴും വാലിഡ് മെഡിക്കൽ ഇൻഷുറൻസ് ഉണ്ടായിരിക്കണം. വിസ നീട്ടാൻ അത് വേണം.",
        "വിസ തീരുന്ന തീയതി ഓർത്തുവെക്കുക. സമയത്ത് നീട്ടുക, അല്ലെങ്കിൽ തീരുന്നതിന് മുമ്പ് സന്ദർശകൻ രാജ്യം വിടണം."
@@ -900,8 +912,10 @@
        "നീട്ടുമ്പോൾ മെഡിക്കൽ ഇൻഷുറൻസ് ഇല്ലാത്തത്, അല്ലെങ്കിൽ അടയ്ക്കാത്ത ട്രാഫിക് ഫൈൻ ഉള്ളത്."
       ],
       "notes": [
+       "ഇന്ത്യക്കാർ: 1 വർഷത്തെ മൾട്ടിപ്പിൾ എൻട്രി ഫാമിലി വിസിറ്റ് വിസ ഇന്ത്യക്കാർക്ക് വീണ്ടും തുറന്നതായി 2026 ഡിസംബറിലെ വാർത്തകൾ പറയുന്നു. ഔദ്യോഗിക അറിയിപ്പ് ഞങ്ങൾ കണ്ടില്ല. അതിനാൽ അപേക്ഷാ ഫോമിൽ 'Multiple Entry' കാണുന്നുണ്ടെങ്കിൽ മാത്രം അത് തിരഞ്ഞെടുക്കുക.",
        "നീട്ടാനുള്ള ഫീസ് ഒരു ഔദ്യോഗിക പേജിൽ ഉറപ്പാക്കാൻ ഞങ്ങൾക്ക് കഴിഞ്ഞില്ല. പണം അടയ്ക്കുന്നതിന് മുമ്പ് Absher അത് കാണിക്കും.",
        "വിസ ഫീസും ഒരു ഔദ്യോഗിക പേജിൽ ഉറപ്പാക്കാൻ ഞങ്ങൾക്ക് കഴിഞ്ഞില്ല. പ്ലാറ്റ്ഫോം അത് കാണിക്കും.",
+       "ഹജ്ജ് 2027-ന് മുമ്പുള്ള ഉംറ വിസ തീയതികൾ (Ministry of Hajj and Umrah): ഉംറ വിസ നൽകുന്ന അവസാന ദിവസം 2027 മാർച്ച് 9 (ശവ്വാൽ 1, 1448), സൗദിയിൽ പ്രവേശിക്കാനുള്ള അവസാന ദിവസം 2027 മാർച്ച് 23 (ശവ്വാൽ 15), തിരിച്ചുപോകാനുള്ള അവസാന ദിവസം 2027 ഏപ്രിൽ 7 (ശവ്വാൽ 30).",
        "റസിഡൻസി നിയമം ലംഘിക്കുന്നവരെ കുറിച്ച് അറിയിക്കാൻ മക്ക, മദീന, റിയാദ്, ഈസ്റ്റേൺ പ്രവിശ്യ എന്നിവിടങ്ങളിൽ 911-ലും മറ്റ് സ്ഥലങ്ങളിൽ 999-ലും വിളിക്കുക."
       ],
       "fee_items": {}
@@ -939,7 +953,7 @@
        "त्यसपछि तपाईंको नातेदारले आफ्नै देशमा भिसा पाउँछ। यो चरण कुनै सरकारी पेजमा बुझाइएको भेटिएन। त्यो देशको साउदी दूतावासलाई सोध्नुहोस्।"
       ],
       "processing": "विदेश मन्त्रालयका अनुसार अनुरोधका लागि 3 कार्य दिन लाग्छ। कहिलेकाहीं बढी समय लाग्छ।",
-      "validity": "भेट भिसाको म्याद Absher मा थप्न सकिन्छ। म्याद थपेर जम्मा बसाइ 180 दिनभन्दा बढी हुन सक्दैन। पहिलो बसाइ कति दिनको हो, र एकपटक वा धेरैपटक प्रवेशको विकल्प कुनै सरकारी पेजमा भेटिएन।",
+      "validity": "KSA Visa प्लेटफर्ममा दुई विकल्प छन्: एकपटक प्रवेश (90 दिन मान्य, 90 दिनसम्म बस्न पाइने) र धेरैपटक प्रवेश (1 वर्ष मान्य, हरेक पटक 90 दिनसम्म बस्न पाइने)। Absher मा भेटको म्याद थप्न सकिन्छ, तर म्याद थपेर जम्मा बसाइ 180 दिनभन्दा बढी हुन सक्दैन।",
       "after": [
        "आगन्तुकसँग मान्य स्वास्थ्य बीमा हुनैपर्छ। भिसाको म्याद थप्न यो चाहिन्छ।",
        "भिसा सकिने मिति याद राख्नुहोस्। समयमै म्याद थप्नुहोस्, नत्र आगन्तुक भिसा सकिनुअघि नै जानुपर्छ।"
@@ -964,8 +978,10 @@
        "म्याद थप्दा स्वास्थ्य बीमा नहुनु वा ट्राफिक जरिवाना बाँकी हुनु।"
       ],
       "notes": [
+       "भारतीय नागरिक: डिसेम्बर 2026 का समाचार अनुसार 1 वर्षे धेरैपटक प्रवेश पारिवारिक भेट भिसा भारतीयका लागि फेरि खुलेको छ। हामीले सरकारी घोषणा भेटेनौं, त्यसैले आवेदन फारममा 'Multiple Entry' देखिएमा मात्र रोज्नुहोस्।",
        "म्याद थप्ने शुल्क सरकारी पेजमा पक्का गर्न सकिएन। तिर्नुअघि Absher ले देखाउँछ।",
        "भिसाको आफ्नै शुल्क सरकारी पेजमा पक्का गर्न सकिएन। प्लेटफर्मले देखाउँछ।",
+       "हज 2027 अघि उमरा भिसाका मितिहरू (Ministry of Hajj and Umrah): उमरा भिसा जारी हुने अन्तिम दिन 9 मार्च 2027 (1 शव्वाल 1448), साउदी अरबमा प्रवेशको अन्तिम दिन 23 मार्च 2027 (15 शव्वाल), बाहिरिने अन्तिम दिन 7 अप्रिल 2027 (30 शव्वाल)।",
        "बसोबास नियम तोड्नेको उजुरी गर्न Makkah, Madinah, Riyadh र Eastern क्षेत्रमा 911, अरू क्षेत्रमा 999 मा फोन गर्नुहोस्।"
       ],
       "fee_items": {}
@@ -1003,7 +1019,7 @@
        "پھر آپ کا رشتہ دار اپنے ملک میں ویزا لیتا ہے۔ ہمیں کوئی سرکاری صفحہ نہیں ملا جو یہ مرحلہ سمجھائے۔ اس ملک میں سعودی سفارت خانے سے پوچھیں۔"
       ],
       "processing": "وزارتِ خارجہ کے مطابق درخواست میں 3 کام کے دن لگتے ہیں۔ کچھ کیسوں میں زیادہ وقت لگتا ہے۔",
-      "validity": "آپ Absher پر وزٹ ویزا بڑھا سکتے ہیں۔ بڑھانے کے ساتھ کل قیام 180 دن سے زیادہ نہیں ہو سکتا۔ ہمیں کوئی سرکاری صفحہ نہیں ملا جو پہلے قیام کی مدت یا سنگل اور ملٹیپل انٹری کے آپشن بتائے۔",
+      "validity": "KSA Visa پلیٹ فارم پر دو آپشن ہیں: سنگل انٹری (90 دن کے لیے کارآمد، 90 دن تک قیام) اور ملٹیپل انٹری (1 سال کے لیے کارآمد، ہر بار 90 دن تک قیام)۔ آپ Absher پر وزٹ بڑھا سکتے ہیں، لیکن بڑھانے کے ساتھ کل قیام 180 دن سے زیادہ نہیں ہو سکتا۔",
       "after": [
        "مہمان کا میڈیکل انشورنس درست رہنا چاہیے۔ ویزا بڑھانے کے لیے یہ ضروری ہے۔",
        "ویزا ختم ہونے کی تاریخ یاد رکھیں۔ وقت پر بڑھائیں ورنہ مہمان کو ختم ہونے سے پہلے جانا ہوگا۔"
@@ -1028,8 +1044,10 @@
        "بڑھاتے وقت میڈیکل انشورنس نہ ہونا یا ٹریفک جرمانے باقی ہونا۔"
       ],
       "notes": [
+       "بھارتی شہری: دسمبر 2026 کی خبروں کے مطابق 1 سال کا ملٹیپل انٹری فیملی وزٹ ویزا بھارتیوں کے لیے دوبارہ کھل گیا ہے۔ ہمیں کوئی سرکاری اعلان نہیں ملا، اس لیے اسے صرف تب چنیں جب درخواست فارم میں 'Multiple Entry' نظر آئے۔",
        "ہم کسی سرکاری صفحے پر ویزا بڑھانے کی فیس کی تصدیق نہیں کر سکے۔ ادائیگی سے پہلے Absher فیس دکھاتا ہے۔",
        "ہم کسی سرکاری صفحے پر ویزا کی اپنی فیس کی تصدیق نہیں کر سکے۔ پلیٹ فارم فیس دکھاتا ہے۔",
+       "حج 2027 سے پہلے عمرہ ویزا کی تاریخیں (Ministry of Hajj and Umrah): عمرہ ویزا جاری ہونے کا آخری دن 9 مارچ 2027 (1 شوال 1448)، سعودی عرب میں داخلے کا آخری دن 23 مارچ 2027 (15 شوال)، واپسی کا آخری دن 7 اپریل 2027 (30 شوال)۔",
        "رہائشی قانون توڑنے والوں کی شکایت کے لیے مکہ، مدینہ، ریاض اور مشرقی علاقے میں 911 پر، اور باقی علاقوں میں 999 پر کال کریں۔"
       ],
       "fee_items": {}
@@ -1067,7 +1085,7 @@
        "এরপর আপনার আত্মীয় নিজের দেশে ভিসা নেন। আমরা যে সরকারি পেজ খুলতে পেরেছি, তাতে এই ধাপের ব্যাখ্যা নেই। ওই দেশের সৌদি দূতাবাসে জিজ্ঞেস করুন।"
       ],
       "processing": "পররাষ্ট্র মন্ত্রণালয় বলে আবেদনের জন্য 3 কর্মদিবস লাগে। কিছু ক্ষেত্রে বেশি সময় লাগে।",
-      "validity": "Absher-এ ভিজিট ভিসার মেয়াদ বাড়ানো যায়। মেয়াদ বাড়ানোসহ মোট থাকা 180 দিনের বেশি হতে পারবে না। আমরা যে সরকারি পেজ খুলতে পেরেছি, তাতে প্রথমবার কত দিন থাকা যায় বা সিঙ্গেল আর মাল্টিপল এন্ট্রির কথা লেখা নেই।",
+      "validity": "KSA Visa প্ল্যাটফর্মে দুটি বিকল্প আছে: সিঙ্গেল এন্ট্রি (90 দিন মেয়াদ, 90 দিন পর্যন্ত থাকা যায়) আর মাল্টিপল এন্ট্রি (1 বছর মেয়াদ, প্রতিবার 90 দিন পর্যন্ত থাকা যায়)। Absher-এ ভিজিটের মেয়াদ বাড়ানো যায়, তবে মেয়াদ বাড়ানোসহ মোট থাকা 180 দিনের বেশি হতে পারবে না।",
       "after": [
        "অতিথির মেডিকেল ইনস্যুরেন্স সবসময় চালু রাখতে হবে। ভিসার মেয়াদ বাড়াতে এটা লাগে।",
        "ভিসা শেষ হওয়ার তারিখ মনে রাখুন। সময়মতো মেয়াদ বাড়ান, না হলে মেয়াদ শেষের আগেই অতিথিকে চলে যেতে হবে।"
@@ -1092,8 +1110,10 @@
        "মেয়াদ বাড়ানোর সময় মেডিকেল ইনস্যুরেন্স না থাকা বা ট্রাফিক জরিমানা বাকি থাকা।"
       ],
       "notes": [
+       "ভারতীয় নাগরিক: ডিসেম্বর 2026-এর খবর অনুযায়ী 1 বছরের মাল্টিপল এন্ট্রি ফ্যামিলি ভিজিট ভিসা ভারতীয়দের জন্য আবার খুলেছে। আমরা কোনো সরকারি ঘোষণা পাইনি, তাই আবেদন ফর্মে 'Multiple Entry' দেখালে তবেই সেটি বেছে নিন।",
        "আমরা সরকারি পেজে মেয়াদ বাড়ানোর ফি নিশ্চিত করতে পারিনি। টাকা দেওয়ার আগে Absher তা দেখায়।",
        "আমরা সরকারি পেজে ভিসার নিজের ফি নিশ্চিত করতে পারিনি। প্ল্যাটফর্ম তা দেখায়।",
+       "হজ 2027-এর আগে উমরাহ ভিসার তারিখ (Ministry of Hajj and Umrah): উমরাহ ভিসা দেওয়ার শেষ দিন 9 মার্চ 2027 (1 শাওয়াল 1448), সৌদি আরবে ঢোকার শেষ দিন 23 মার্চ 2027 (15 শাওয়াল), বের হওয়ার শেষ দিন 7 এপ্রিল 2027 (30 শাওয়াল)।",
        "যারা থাকার নিয়ম ভাঙে তাদের কথা জানাতে মক্কা, মদিনা, রিয়াদ আর পূর্বাঞ্চলে (Eastern region) 911-এ, আর অন্য অঞ্চলে 999-এ ফোন করুন।"
       ],
       "fee_items": {}
@@ -1131,7 +1151,7 @@
        "Pagkatapos, kukunin ng kamag-anak mo ang visa sa bansa nila. Wala kaming nabuksang official page na nagpapaliwanag ng step na ito. Magtanong sa Saudi embassy sa bansang iyon."
       ],
       "processing": "Sabi ng Ministry of Foreign Affairs, 3 working days para sa request. Mas matagal ang ibang kaso.",
-      "validity": "Puwedeng i-extend ang visit visa sa Absher. Ang kabuuang stay kasama ang extensions ay hindi puwedeng lumampas sa 180 araw. Wala kaming nabuksang official page na nagsasabi ng haba ng unang stay o ng single at multiple entry options.",
+      "validity": "May dalawang pagpipilian sa KSA Visa platform: single entry (valid 90 araw, puwedeng manatili hanggang 90 araw) at multiple entry (valid 1 taon, hanggang 90 araw bawat bisita). Puwedeng i-extend ang visit sa Absher, pero ang kabuuang stay kasama ang extensions ay hindi puwedeng lumampas sa 180 araw.",
       "after": [
        "Dapat may valid na medical insurance ang bisita. Kailangan ito para ma-extend ang visa.",
        "Tandaan ang end date ng visa. I-extend ito sa tamang oras, o dapat umalis ang bisita bago ito mag-expire."
@@ -1156,8 +1176,10 @@
        "Walang medical insurance o may hindi pa bayad na traffic fines nang mag-extend."
       ],
       "notes": [
+       "Indian citizens: ayon sa mga balita noong Disyembre 2026, bukas na ulit para sa mga Indian ang 1-year multiple-entry family visit visa. Wala kaming nakitang official announcement, kaya piliin lang ito kung may 'Multiple Entry' sa application form.",
        "Hindi namin na-confirm ang extension fee sa official page. Ipapakita ito ng Absher bago ka magbayad.",
        "Hindi namin na-confirm ang visa fee mismo sa official page. Ipapakita ito ng platform.",
+       "Mga petsa ng Umrah visa bago ang Hajj 2027 (Ministry of Hajj and Umrah): huling araw ng pag-issue ng Umrah visa ay 9 Marso 2027 (1 Shawwal 1448), huling araw ng pagpasok sa Saudi Arabia ay 23 Marso 2027 (15 Shawwal), huling araw ng pag-alis ay 7 Abril 2027 (30 Shawwal).",
        "Para mag-report ng mga lumalabag sa residency rules, tumawag sa 911 sa Makkah, Madinah, Riyadh at Eastern region, o 999 sa ibang regions."
       ],
       "fee_items": {}
