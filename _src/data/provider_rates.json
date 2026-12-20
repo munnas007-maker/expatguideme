@@ -4,9 +4,9 @@
   "rates": {
     "SAR-INR": {
       "tiqmo": {
-        "rate": 24.427,
+        "rate": 24.47,
         "fee": 0.0,
-        "checked_at": "2026-12-19T14:43:04Z",
+        "checked_at": "2026-12-20T06:11:09Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -81,16 +81,23 @@
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "enjaz": {
-        "rate": 24.52,
+        "rate": 24.48,
         "fee": 14.0,
-        "checked_at": "2026-12-19T11:43:04Z",
+        "checked_at": "2026-12-20T07:11:09Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "alinmapay": {
-        "rate": 24.46,
+        "rate": 24.41,
         "fee": null,
-        "checked_at": "2026-12-18T19:43:04Z",
+        "checked_at": "2026-12-20T08:11:09Z",
+        "src": "indianinsaudiarabia.com",
+        "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
+      },
+      "d360": {
+        "rate": 24.43,
+        "fee": 0.0,
+        "checked_at": "2026-12-20T08:11:09Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       }
@@ -99,7 +106,7 @@
       "orient": {
         "rate": 24.99,
         "fee": null,
-        "checked_at": "2026-12-20T06:43:04Z",
+        "checked_at": "2026-12-20T08:11:09Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
@@ -113,14 +120,14 @@
       "alansari": {
         "rate": 25.06,
         "fee": null,
-        "checked_at": "2026-12-20T05:43:04Z",
+        "checked_at": "2026-12-20T10:00:09Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alfardan": {
         "rate": 25.0,
         "fee": null,
-        "checked_at": "2026-12-20T06:43:04Z",
+        "checked_at": "2026-12-20T08:11:09Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       }
