@@ -4,37 +4,23 @@
   "rates": {
     "SAR-INR": {
       "tiqmo": {
-        "rate": 24.47,
+        "rate": 24.43,
         "fee": 0.0,
-        "checked_at": "2026-12-21T00:30:55Z",
+        "checked_at": "2026-12-21T18:51:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "friendipay": {
-        "rate": 24.371,
+        "rate": 24.3,
         "fee": 0.0,
-        "checked_at": "2026-12-20T06:30:55Z",
-        "src": "indianinsaudiarabia.com",
-        "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
-      },
-      "binyalla": {
-        "rate": 24.45,
-        "fee": null,
-        "checked_at": "2026-12-19T21:33:19Z",
-        "src": "indianinsaudiarabia.com",
-        "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
-      },
-      "mobilypay": {
-        "rate": 24.396,
-        "fee": 9.0,
-        "checked_at": "2026-12-19T18:33:19Z",
+        "checked_at": "2026-12-21T22:06:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "enjaz": {
-        "rate": 24.48,
+        "rate": 24.44,
         "fee": 14.0,
-        "checked_at": "2026-12-21T01:30:55Z",
+        "checked_at": "2026-12-21T21:51:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -46,9 +32,9 @@
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "d360": {
-        "rate": 24.43,
+        "rate": 24.44,
         "fee": 0.0,
-        "checked_at": "2026-12-21T02:30:55Z",
+        "checked_at": "2026-12-21T18:51:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -67,9 +53,9 @@
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "barq": {
-        "rate": 24.38,
+        "rate": 24.405,
         "fee": 0.0,
-        "checked_at": "2026-12-20T18:30:19Z",
+        "checked_at": "2026-12-21T18:51:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -98,6 +84,20 @@
         "rate": 24.287,
         "fee": 7.0,
         "checked_at": "2026-12-20T18:30:19Z",
+        "src": "indianinsaudiarabia.com",
+        "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
+      },
+      "enbdksa": {
+        "rate": 24.44,
+        "fee": null,
+        "checked_at": "2026-12-21T19:51:51Z",
+        "src": "indianinsaudiarabia.com",
+        "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
+      },
+      "mobilypay": {
+        "rate": 24.414,
+        "fee": 9.0,
+        "checked_at": "2026-12-21T22:28:51Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       }
