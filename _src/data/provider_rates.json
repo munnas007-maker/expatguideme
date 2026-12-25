@@ -6,7 +6,7 @@
       "tiqmo": {
         "rate": 24.62,
         "fee": 0.0,
-        "checked_at": "2026-12-25T05:34:41Z",
+        "checked_at": "2026-12-25T07:15:06Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -34,7 +34,7 @@
       "snbquickpay": {
         "rate": 24.5921,
         "fee": 0.0,
-        "checked_at": "2026-12-25T09:34:41Z",
+        "checked_at": "2026-12-25T11:15:06Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -69,7 +69,7 @@
       "fawri": {
         "rate": 24.55,
         "fee": 7.0,
-        "checked_at": "2026-12-24T15:34:41Z",
+        "checked_at": "2026-12-24T17:15:06Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -83,35 +83,35 @@
       "alinma": {
         "rate": 24.58,
         "fee": 0.0,
-        "checked_at": "2026-12-23T23:34:41Z",
+        "checked_at": "2026-12-24T01:15:06Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "enbdksa": {
         "rate": 24.57,
         "fee": null,
-        "checked_at": "2026-12-25T04:34:41Z",
+        "checked_at": "2026-12-25T06:15:06Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "mobilypay": {
         "rate": 24.55,
         "fee": 9.0,
-        "checked_at": "2026-12-24T17:34:41Z",
+        "checked_at": "2026-12-24T19:15:06Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "urpay": {
         "rate": 24.53,
         "fee": 0.0,
-        "checked_at": "2026-12-25T09:34:41Z",
+        "checked_at": "2026-12-25T11:15:06Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "tahweel": {
         "rate": 24.45,
         "fee": 13.0,
-        "checked_at": "2026-12-25T02:34:41Z",
+        "checked_at": "2026-12-25T04:15:06Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       }
@@ -120,28 +120,28 @@
       "orient": {
         "rate": 25.16,
         "fee": null,
-        "checked_at": "2026-12-25T10:34:41Z",
+        "checked_at": "2026-12-25T12:25:06Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "lulu": {
         "rate": 25.33,
         "fee": null,
-        "checked_at": "2026-12-25T10:34:41Z",
+        "checked_at": "2026-12-25T12:15:06Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alansari": {
         "rate": 25.25,
         "fee": null,
-        "checked_at": "2026-12-25T09:34:41Z",
+        "checked_at": "2026-12-25T12:15:06Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alfardan": {
         "rate": 25.0,
         "fee": null,
-        "checked_at": "2026-12-25T10:34:41Z",
+        "checked_at": "2026-12-25T12:15:06Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       }
