@@ -6,7 +6,7 @@
       "tiqmo": {
         "rate": 24.622,
         "fee": 0.0,
-        "checked_at": "2026-12-25T15:37:01Z",
+        "checked_at": "2026-12-25T19:44:41Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -20,7 +20,7 @@
       "enjaz": {
         "rate": 24.598,
         "fee": 14.0,
-        "checked_at": "2026-12-25T08:37:01Z",
+        "checked_at": "2026-12-25T12:44:41Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -34,7 +34,7 @@
       "snbquickpay": {
         "rate": 24.5921,
         "fee": 0.0,
-        "checked_at": "2026-12-25T11:15:06Z",
+        "checked_at": "2026-12-25T14:44:41Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -53,9 +53,9 @@
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "binyalla": {
-        "rate": 24.567,
+        "rate": 24.58,
         "fee": null,
-        "checked_at": "2026-12-25T01:39:10Z",
+        "checked_at": "2026-12-25T02:44:41Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -90,7 +90,7 @@
       "enbdksa": {
         "rate": 24.57,
         "fee": null,
-        "checked_at": "2026-12-25T06:37:01Z",
+        "checked_at": "2026-12-25T10:44:41Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -104,14 +104,14 @@
       "urpay": {
         "rate": 24.53,
         "fee": 0.0,
-        "checked_at": "2026-12-25T11:15:06Z",
+        "checked_at": "2026-12-25T14:44:41Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
       "tahweel": {
         "rate": 24.19,
         "fee": 13.0,
-        "checked_at": "2026-12-25T16:37:01Z",
+        "checked_at": "2026-12-25T20:44:41Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       }
