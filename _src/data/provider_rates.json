@@ -6,14 +6,7 @@
       "tiqmo": {
         "rate": 24.57,
         "fee": 0.0,
-        "checked_at": "2026-12-25T19:57:36Z",
-        "src": "indianinsaudiarabia.com",
-        "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
-      },
-      "friendipay": {
-        "rate": 24.5104,
-        "fee": 0.0,
-        "checked_at": "2026-12-24T10:39:10Z",
+        "checked_at": "2026-12-25T20:00:12Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -69,7 +62,7 @@
       "fawri": {
         "rate": 24.55,
         "fee": 7.0,
-        "checked_at": "2026-12-24T17:15:06Z",
+        "checked_at": "2026-12-24T23:00:12Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -90,7 +83,7 @@
       "mobilypay": {
         "rate": 24.55,
         "fee": 9.0,
-        "checked_at": "2026-12-24T19:15:06Z",
+        "checked_at": "2026-12-24T23:00:12Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -113,28 +106,28 @@
       "orient": {
         "rate": 25.16,
         "fee": null,
-        "checked_at": "2026-12-25T16:37:01Z",
+        "checked_at": "2026-12-26T10:25:12Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "lulu": {
         "rate": 25.33,
         "fee": null,
-        "checked_at": "2026-12-25T16:37:01Z",
+        "checked_at": "2026-12-26T10:10:12Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alansari": {
         "rate": 25.25,
         "fee": null,
-        "checked_at": "2026-12-25T12:15:06Z",
+        "checked_at": "2026-12-26T10:00:12Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       },
       "alfardan": {
         "rate": 25.0,
         "fee": null,
-        "checked_at": "2026-12-25T16:37:01Z",
+        "checked_at": "2026-12-26T10:15:12Z",
         "src": "aedtoinr.online",
         "src_url": "https://aedtoinr.online/"
       }
