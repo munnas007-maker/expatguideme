@@ -4,9 +4,9 @@
   "rates": {
     "SAR-INR": {
       "tiqmo": {
-        "rate": 24.622,
+        "rate": 24.57,
         "fee": 0.0,
-        "checked_at": "2026-12-25T19:44:41Z",
+        "checked_at": "2026-12-25T19:57:36Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
@@ -77,13 +77,6 @@
         "rate": 24.56,
         "fee": null,
         "checked_at": "2026-12-25T05:22:10Z",
-        "src": "indianinsaudiarabia.com",
-        "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
-      },
-      "alinma": {
-        "rate": 24.58,
-        "fee": 0.0,
-        "checked_at": "2026-12-24T01:15:06Z",
         "src": "indianinsaudiarabia.com",
         "src_url": "https://indianinsaudiarabia.com/sar-to-inr/"
       },
