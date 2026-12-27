@@ -1,8 +1,8 @@
 {
   "source": "currencyfreaks.com",
   "base": "USD",
-  "time_last_update_unix": 1798243200,
-  "time_last_update_utc": "Sat, 26 Dec 2026 00:00:00 +0000",
+  "time_last_update_unix": 1798329540,
+  "time_last_update_utc": "Sat, 26 Dec 2026 23:59:00 +0000",
   "rates": {
     "AED": 3.6727,
     "AFN": 67.0739,
@@ -41,7 +41,7 @@
     "SAR": 3.7519,
     "SDG": 600.171,
     "SGD": 1.29875,
-    "SYP": 122.115091714,
+    "SYP": 122.115058612,
     "THB": 33.9755,
     "TND": 3.125,
     "TRY": 51.6148,
@@ -53,9 +53,9 @@
     "ZAR": 17.7344
   },
   "gold": {
-    "usd_per_troy_ounce": 3637.16,
-    "usd_per_gram_24k": 116.9373,
-    "updated_at": "2026-12-26T00:00:00Z",
+    "usd_per_troy_ounce": 3637.12,
+    "usd_per_gram_24k": 116.936,
+    "updated_at": "2026-12-26T23:59:00Z",
     "source": "currencyfreaks.com"
   }
 }
